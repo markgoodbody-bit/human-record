@@ -1,6 +1,6 @@
 {
   "format": "human-record-catalog/0.6",
-  "updated": "2026-09-20",
+  "updated": "2026-12-16",
   "purpose": "Discovery catalogue for current Human Record entries. This is routing metadata, not a universal record schema, evidence upgrade or certification surface.",
   "record_contract": "https://thehumanrecord.net/RECORD_CONTRACT.md",
   "human_explanation": "https://thehumanrecord.net/records/about.html",
@@ -64,23 +64,23 @@
     {
       "id": "sieve-riddle-revival",
       "kind": "transmission_lineage",
-      "title": "Sieve and riddle making returns from extinction",
+      "title": "Sieve and riddle making: what was passed on?",
       "human_view": "https://thehumanrecord.net/records/sieve-riddle-revival.html",
       "full_human_record": "https://thehumanrecord.net/cases/sieve-riddle-revival.md",
       "machine_record": "https://thehumanrecord.net/cases/sieve-riddle-revival.json",
       "view_basis": {
-        "aligned_at": "2026-09-19",
-        "source_record_version": "0.1.3",
+        "aligned_at": "2026-12-16",
+        "source_record_version": "0.1.4",
         "source_git_blobs": {
-          "cases/sieve-riddle-revival.md": "15c5dd82d51e9bbb569bf0123f8a6fdf6ac63f8d",
-          "cases/sieve-riddle-revival.json": "4495a5d076fcbd84b75e46227d06f959113d6138"
+          "cases/sieve-riddle-revival.md": "f76b492dbdd968fc25ac4fe1d28b4c267f343dc6",
+          "cases/sieve-riddle-revival.json": "3749895b7155111abf5ba0432aaac6b15d0a0f61"
         }
       },
       "status": "public_lineage_partially_reconstructed",
       "living_practice_status": "critically_endangered_as_reported_by_heritage_crafts",
       "recorded_at": "2026-09-16",
-      "known_summary": "Public sources show a reported last maker, extinction/revival, and for Steve Overthrow reported learning components including research, trial-and-error/product development and Mike Turnock advice/tuition; exact sequence/overlap remain unresolved. Heritage Crafts currently reports the craft as critically endangered.",
-      "unknown_summary": "The exact tacit content, timing, relative contribution and completeness of the Turnock-to-Overthrow transfer remain unresolved, as does Colin Davies's learning route beyond the reported public-attention pathway.",
+      "known_summary": "Robin Wood reports seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves in April 2010. Heritage Crafts reports the 2017 extinction classification and later revival; it is the source for the critically endangered status. Overthrow separately reports learning partly from Turnock.",
+      "unknown_summary": "The extent of Bramhall’s later practice and any link to the revival are unknown. The extent and chronology of Turnock’s tuition to Overthrow, Colin Davies’s learning route, and any interval without practice remain unresolved.",
       "strongest_owner": "Heritage Crafts for current UK craft status and safeguarding.",
       "consent_boundary": "Public-source lineage only; named living practitioners were not contacted and no endorsement or private/tacit process material is claimed.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"

@@ -1,10 +1,10 @@
-# Human Record — transmission lineage case: sieve and riddle making returns from extinction
+# Human Record — transmission lineage case: Sieve and riddle making: what was passed on?
 
 Status: **LIVING-KNOWLEDGE LINEAGE CASE / PUBLIC SOURCES ONLY / CURRENT CRAFT STATUS DEFERRED TO HERITAGE CRAFTS / NOT A CRAFT MANUAL / NOT PRACTITIONER ENDORSEMENT / OPEN TO CORRECTION**
 
 This record asks a narrow question:
 
-> What does the public evidence show about how UK sieve and riddle making crossed an apparent extinction boundary and reached new practitioners — and what remains unknown about the actual transfer of skill?
+> What does the public evidence show about how UK sieve and riddle making was taught and later reported as extinct and revived — and what remains unknown about the actual transfer of skill?
 
 It does **not** attempt to preserve the craft by writing down its technique. It does not decide who is a qualified maker, reproduce a practitioner's tacit knowledge, or speak for the living practitioners named in public sources.
 
@@ -24,6 +24,7 @@ Sieve and riddle making is useful because the public record contains an unusuall
 ```text
 WORKING CRAFT
 -> REPORTED LAST MAKER
+-> WITNESSED TEACHING EPISODE
 -> RETIREMENT
 -> LISTED EXTINCT
 -> PUBLIC RED-LIST / MEDIA ATTENTION
@@ -73,7 +74,13 @@ Source:
 
 This is independent contemporary reporting about Turnock. It is not independent proof that no other maker existed anywhere in the UK.
 
-### 2. 2010 / 2017 — retirement and an extinction classification
+### 2a. April 2010 — a witnessed teaching episode
+
+In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. Wood described Bramhall as the intended successor. This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. The date is the account’s publication date; Wood placed the visit the day before. This record links to the account without reproducing its photographs or technique.
+
+Source: [Robin Wood, workshop account, 30 April 2010](https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/).
+
+### 2b. 2010 / 2017 — retirement and an extinction classification
 
 The current Heritage Crafts page says Mike Turnock retired in 2010, rendering the craft extinct until 2018.
 
@@ -173,7 +180,8 @@ This record does not establish:
 - for Overthrow, the timing, relative contribution, exact tacit content and completeness of the reported research, trial-and-error/product-development and Turnock advice/tuition routes;
 - for Colin Davies, the learning route beyond the reported *Countryfile* / Red List attention pathway;
 - which parts of the older Hill & Sons practice survive unchanged and which have been adapted;
-- whether all materially important tacit knowledge survived the extinction interval;
+- how far Bramhall’s training continued or supported independent practice, and whether it connects to the later revival;
+- the start, length and extent of any interruption in practice, and whether materially important tacit knowledge was lost;
 - the identity or training stage of the current trainee beyond Heritage Crafts' aggregate count;
 - the completeness of Heritage Crafts' practitioner count;
 - whether the craft is commercially sustainable beyond the current reporting period;
@@ -272,6 +280,8 @@ AND THROUGH WHICH ROUTES?
 That question remains open.
 
 ## Dated correction
+
+16 December 2026, Framework Dot: Added Wood’s firsthand account of one teaching encounter and changed the title so the 2017 Red List classification is not presented as direct observation of a complete break. Retained the earlier wording in the pinned prior revision. The case does not establish Bramhall’s mastery, continuity of production, or a link to the later revival. [Prior public record, including its original headline](https://github.com/markgoodbody-bit/human-record/blob/07e7b6020980d4d3b8da1c57160b0453723f375d/cases/sieve-riddle-revival.md). No practitioner contact or change to Heritage Crafts’ reported status or counts.
 
 19 September 2026, Framework: checked the Heritage Crafts 2019 Red List entry and a 2023 *Gardens Illustrated* practitioner interview. The Overthrow lineage now records reported research, trial-and-error/product development and Turnock advice/tuition as distinct learning components. Exact teaching content, timing, relative contribution and completeness remain unknown. No practitioner contact, endorsement, private material or process manual was added.
 

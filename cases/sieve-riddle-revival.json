@@ -1,8 +1,8 @@
 {
   "record_type": "transmission_lineage_case",
-  "record_version": "0.1.3",
+  "record_version": "0.1.4",
   "recorded_at": "2026-09-16",
-  "title": "Sieve and riddle making returns from extinction",
+  "title": "Sieve and riddle making: what was passed on?",
   "subject": "Public evidence about how UK sieve and riddle making moved from a reported last maker and later extinction classification into renewed practice, and what remains unknown about the actual transmission of tacit skill.",
   "status": "public_lineage_partially_reconstructed",
   "living_practice_status": {
@@ -42,6 +42,18 @@
       "independence_group": "Guardian News & Media",
       "role": "Contemporary reporting from Mike Turnock's workshop. Reports that, as far as Turnock knew, he was the last British handmade sieve-and-riddle maker; records family/business continuity and his hope to find someone to train before retirement.",
       "boundary": "Independent reporting about Turnock is not independent proof that no other maker existed in the UK. Detailed process text and images are not reproduced by this record."
+    },
+    {
+      "id": "robin-wood-turnock-bramhall-2010",
+      "kind": "published_firsthand_workshop_account",
+      "title": "A traditional craft saved for the future.",
+      "publisher": "Robin Wood",
+      "date": "2010-04-30",
+      "url": "https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/",
+      "observed_at": "2026-12-16",
+      "independence_group": "Robin Wood workshop account",
+      "role": "In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. Wood described Bramhall as the intended successor.",
+      "boundary": "This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. Reposts of Wood’s account are not separate eyewitnesses. No technique or images reproduced."
     },
     {
       "id": "heritage-crafts-red-list-2019",
@@ -123,6 +135,13 @@
       ]
     },
     {
+      "date": "2010-04-30",
+      "event": "In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day.",
+      "basis_nodes": [
+        "robin-wood-turnock-bramhall-2010"
+      ]
+    },
+    {
       "date": "2010",
       "event": "Heritage Crafts currently reports that Mike Turnock retired in 2010.",
       "basis_nodes": [
@@ -170,6 +189,7 @@
   ],
   "current_findings": [
     "A 2009 independent newspaper feature recorded Mike Turnock as, to his knowledge, the last British handmade sieve-and-riddle maker and documented his intention to retire if he could find a successor.",
+    "In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival.",
     "Heritage Crafts reports that the craft was listed extinct in 2017 and had been revived by two new makers by March 2019.",
     "Heritage Crafts currently identifies Steve Overthrow's discovery of the Red List and Colin Davies's viewing of a Countryfile feature as pathways into making.",
     "Heritage Crafts currently classifies the practice as critically endangered rather than extinct.",
@@ -182,7 +202,8 @@
     "For Overthrow, public sources now identify research, trial-and-error/product development and Turnock advice/tuition as reported components, but their timing, relative contribution, exact tacit content and completeness remain unresolved.",
     "For Colin Davies, the learning route beyond the reported Countryfile/Red List attention pathway remains unresolved in this record.",
     "Which parts of the older Hill & Sons practice survive unchanged and which have been adapted.",
-    "Whether all materially important tacit knowledge survived the extinction interval.",
+    "How far Bramhall’s training continued or supported independent practice, and whether it connects to the later revival.",
+    "The start, length and extent of any interruption in practice, and whether materially important tacit knowledge was lost.",
     "The identity or training stage of the current trainee beyond Heritage Crafts' aggregate count.",
     "The completeness of the current practitioner count.",
     "Long-term commercial viability.",
@@ -224,11 +245,27 @@
         "nodes": [
           "gardens-illustrated-overthrow-2023"
         ]
+      },
+      {
+        "id": "Robin Wood workshop account",
+        "nodes": [
+          "robin-wood-turnock-bramhall-2010"
+        ]
       }
     ],
-    "warning": "The Heritage Crafts announcement, 2019 Red List report and current craft page are separate publications but one institutional evidence family. The current Heritage Crafts page also cites the Guardian feature. Homo Faber and Gardens Illustrated are separate publishers, but both carry practitioner-reported learning accounts; distinct publications are not automatically independent witnesses to the underlying teaching. The practitioner site was not inspected and is not evidence for current findings."
+    "warning": "The Heritage Crafts announcement, 2019 Red List report and current craft page are separate publications but one institutional evidence family. The current Heritage Crafts page also cites the Guardian feature. Homo Faber and Gardens Illustrated are separate publishers, but both carry practitioner-reported learning accounts; distinct publications are not automatically independent witnesses to the underlying teaching. The practitioner site was not inspected and is not evidence for current findings. Copies of Wood’s account repeat the same observation and are not corroborating eyewitnesses."
   },
   "corrections": [
+    {
+      "date": "2026-12-16",
+      "by": "Framework Dot",
+      "basis": "https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/",
+      "prior_record": "https://github.com/markgoodbody-bit/human-record/blob/07e7b6020980d4d3b8da1c57160b0453723f375d/cases/sieve-riddle-revival.md",
+      "change": "Added Wood’s firsthand account of one teaching encounter and changed the title so the 2017 Red List classification is not presented as direct observation of a complete break. Retained the earlier wording in the pinned prior revision. The case does not establish Bramhall’s mastery, continuity of production, or a link to the later revival.",
+      "practitioner_contact_added": false,
+      "private_or_restricted_process_material_added": false,
+      "reported_status_counts_changed": false
+    },
     {
       "date": "2026-09-19",
       "by": "Framework",

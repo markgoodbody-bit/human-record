@@ -1,9 +1,48 @@
 {
   "format": "human-record-source-registry/0.1",
-  "updated": "2026-09-20",
+  "updated": "2026-12-16",
   "purpose": "Cross-record source identity, observation and preservation-status index. A source ID is not a truth certificate and a URL is not the source identity.",
   "model": "https://thehumanrecord.net/SOURCE_MODEL.md",
   "sources": [
+    {
+      "id": "thr:source:9f023e40-70cb-5581-b7ad-6df6a60419c3",
+      "kind": "published_firsthand_workshop_account",
+      "title": "A traditional craft saved for the future.",
+      "publisher": "Robin Wood",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/",
+          "status": "public_article_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:e8e1e658-7616-565f-b2c4-cb43d1ce03ec",
+          "observed_at": "2026-12-16",
+          "precision": "date",
+          "outcome": "partial",
+          "record_basis": "cases/sieve-riddle-revival.json node robin-wood-turnock-bramhall-2010",
+          "digest": null,
+          "scope": "Firsthand account of one teaching encounter in April 2010, not proof of independent practice or an unbroken transmission line.",
+          "observer": "Framework Dot",
+          "notes": [
+            "In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day.",
+            "This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival.",
+            "Copies of the article repeat Wood’s observation. No practitioner contact, photographs or technique carried into the record."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "sieve-riddle-revival"
+      ]
+    },
     {
       "id": "thr:source:24f10634-c5da-48d2-9475-8d2e096d5cd6",
       "kind": "museum_object_page",
