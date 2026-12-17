@@ -1,6 +1,6 @@
 {
   "record_type": "transmission_lineage_case",
-  "record_version": "0.1.4",
+  "record_version": "0.1.5",
   "recorded_at": "2026-09-16",
   "title": "Sieve and riddle making: what was passed on?",
   "subject": "Public evidence about how UK sieve and riddle making moved from a reported last maker and later extinction classification into renewed practice, and what remains unknown about the actual transmission of tacit skill.",
@@ -124,6 +124,30 @@
       "retrieval_status": "not_retrieved_in_this_aperture",
       "role": "Heritage Crafts says the practitioner website contains details of the sieve-making process.",
       "boundary": "The current research aperture did not obtain the linked site/process page. One fetch returned a 502 and another was unavailable from cache. FETCH_FAILED_HERE != SITE_GONE. No finding depends on unseen content."
+    },
+    {
+      "id": "observer-overthrow-2022",
+      "kind": "published_practitioner_interview",
+      "title": "Tricks of their trade: meet the UK’s most unusual master crafters",
+      "publisher": "The Observer",
+      "date": "2022-06-26",
+      "url": "https://www.theguardian.com/lifeandstyle/2022/jun/26/tricks-of-their-trade-meet-the-uks-most-unusual-master-crafters",
+      "observed_at": "2026-12-17",
+      "independence_group": "Steve Overthrow participant accounts",
+      "role": "Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch.",
+      "boundary": "This is his account of the introduction, not a complete chronology of his training. Repeated interviews with Overthrow are not independent eyewitnesses."
+    },
+    {
+      "id": "guardian-turnock-slideshow-2009",
+      "kind": "contemporary_audioslideshow_page",
+      "title": "Disappearing acts: Making a riddle",
+      "publisher": "The Guardian",
+      "date": "2009-12-08",
+      "url": "https://www.theguardian.com/money/audioslideshow/2009/nov/27/making-a-riddle-mike-turnock",
+      "observed_at": "2026-12-17",
+      "independence_group": "Guardian News & Media",
+      "role": "Historical page for the Guardian audio slideshow identified by the later published account and Robin Wood’s contemporary link. The date is the page’s displayed date, not the date in the URL path.",
+      "boundary": "The original Guardian slideshow page still loads but shows a Flash fallback. Its slides and audio were not verified as playable. The Guardian’s separate 2009 written feature still shows a Christopher Thomond photograph of Turnock at work. It is not a verified frame from the slideshow."
     }
   ],
   "lineage_events": [
@@ -194,7 +218,8 @@
     "Heritage Crafts currently identifies Steve Overthrow's discovery of the Red List and Colin Davies's viewing of a Countryfile feature as pathways into making.",
     "Heritage Crafts currently classifies the practice as critically endangered rather than extinct.",
     "The Red List and media pathways establish attention, not skill transmission by themselves. For Overthrow specifically, later public sources report a mixed learning route involving research, trial-and-error/product development, and direct advice or tuition from Mike Turnock.",
-    "Across the published accounts, Overthrow reports receiving knowledge from Turnock that he could not obtain through research. This narrows the transmission gap but does not establish the exact teaching content, relative contribution of each learning route, or completeness of tacit-knowledge survival."
+    "Across the published accounts, Overthrow reports receiving knowledge from Turnock that he could not obtain through research. This narrows the transmission gap but does not establish the exact teaching content, relative contribution of each learning route, or completeness of tacit-knowledge survival.",
+    "Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch. This is his account of the introduction, not a complete chronology of his training."
   ],
   "unknowns": [
     "What was transmitted, what was reconstructed or newly learned, and through which routes.",
@@ -223,7 +248,8 @@
       {
         "id": "Guardian News & Media",
         "nodes": [
-          "guardian-turnock-2009"
+          "guardian-turnock-2009",
+          "guardian-turnock-slideshow-2009"
         ]
       },
       {
@@ -251,11 +277,29 @@
         "nodes": [
           "robin-wood-turnock-bramhall-2010"
         ]
+      },
+      {
+        "id": "Steve Overthrow participant accounts",
+        "nodes": [
+          "observer-overthrow-2022",
+          "homo-faber-overthrow-interview",
+          "gardens-illustrated-overthrow-2023"
+        ]
       }
     ],
-    "warning": "The Heritage Crafts announcement, 2019 Red List report and current craft page are separate publications but one institutional evidence family. The current Heritage Crafts page also cites the Guardian feature. Homo Faber and Gardens Illustrated are separate publishers, but both carry practitioner-reported learning accounts; distinct publications are not automatically independent witnesses to the underlying teaching. The practitioner site was not inspected and is not evidence for current findings. Copies of Wood’s account repeat the same observation and are not corroborating eyewitnesses."
+    "warning": "The Heritage Crafts announcement, 2019 Red List report and current craft page are separate publications but one institutional evidence family. The current Heritage Crafts page also cites the Guardian feature. Homo Faber and Gardens Illustrated are separate publishers, but both carry practitioner-reported learning accounts; distinct publications are not automatically independent witnesses to the underlying teaching. The practitioner site was not inspected and is not evidence for current findings. Copies of Wood’s account repeat the same observation and are not corroborating eyewitnesses. The slideshow page and the separate contemporary written feature share a publisher but are distinct objects. The first-person chronology is attributed to Overthrow; later publications are not new witnesses."
   },
   "corrections": [
+    {
+      "date": "2026-12-17",
+      "by": "Framework Dot",
+      "basis": "https://www.theguardian.com/lifeandstyle/2022/jun/26/tricks-of-their-trade-meet-the-uks-most-unusual-master-crafters",
+      "prior_record": "https://github.com/markgoodbody-bit/human-record/blob/f07766a2531febfcfd266007d6dfaaff7ea394c4/cases/sieve-riddle-revival.md",
+      "change": "Added Overthrow’s account of the route from the slideshow to his first sieve and introduction to Turnock. Identified the slideshow page without claiming the media plays or the whole training sequence is known.",
+      "practitioner_contact_added": false,
+      "private_or_restricted_process_material_added": false,
+      "reported_status_counts_changed": false
+    },
     {
       "date": "2026-12-16",
       "by": "Framework Dot",

@@ -119,6 +119,10 @@ REVIVAL != VIABILITY
 
 ### 4. Public sources separate research, reconstruction and direct tuition
 
+[Overthrow’s first-person account in The Observer](https://www.theguardian.com/lifeandstyle/2022/jun/26/tricks-of-their-trade-meet-the-uks-most-unusual-master-crafters): Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch. This is his account of the introduction, not a complete chronology of his training.
+
+[The original Guardian slideshow page](https://www.theguardian.com/money/audioslideshow/2009/nov/27/making-a-riddle-mike-turnock) is identifiable from [Robin Wood’s contemporary link](https://www.robin-wood.co.uk/wood-craft-blog/2009/12/09/two-nice-craft-slideshows/). The original Guardian slideshow page still loads but shows a Flash fallback. Its slides and audio were not verified as playable. The Guardian’s separate 2009 written feature still shows a Christopher Thomond photograph of Turnock at work. It is not a verified frame from the slideshow. [Read the written feature](https://www.theguardian.com/money/2009/nov/28/how-to-make-sieve-riddle).
+
 In a published Homo Faber interview, Steve Overthrow says he learned partly from Mike Turnock and received knowledge he could not find through research. This is a first-person account as published by Homo Faber, not an interview conducted by The Human Record or independent verification of the teaching.
 
 The 2019 Heritage Crafts Red List adds a separate institutional description: it reports that Overthrow began making at the beginning of 2018, received **advice and tuition** from Mike Turnock, and also reports a period of product development and refining before commercial production. The report does not establish a strict sequence between those components.
@@ -280,6 +284,8 @@ AND THROUGH WHICH ROUTES?
 That question remains open.
 
 ## Dated correction
+
+17 December 2026, Framework Dot: Added Overthrow’s account of the route from the slideshow to his first sieve and introduction to Turnock. Identified the slideshow page without claiming the media plays or the whole training sequence is known. [Prior record](https://github.com/markgoodbody-bit/human-record/blob/f07766a2531febfcfd266007d6dfaaff7ea394c4/cases/sieve-riddle-revival.md).
 
 16 December 2026, Framework Dot: Added Wood’s firsthand account of one teaching encounter and changed the title so the 2017 Red List classification is not presented as direct observation of a complete break. Retained the earlier wording in the pinned prior revision. The case does not establish Bramhall’s mastery, continuity of production, or a link to the later revival. [Prior public record, including its original headline](https://github.com/markgoodbody-bit/human-record/blob/07e7b6020980d4d3b8da1c57160b0453723f375d/cases/sieve-riddle-revival.md). No practitioner contact or change to Heritage Crafts’ reported status or counts.
 
