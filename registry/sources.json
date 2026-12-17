@@ -1,6 +1,6 @@
 {
   "format": "human-record-source-registry/0.1",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "purpose": "Cross-record source identity, observation and preservation-status index. A source ID is not a truth certificate and a URL is not the source identity.",
   "model": "https://thehumanrecord.net/SOURCE_MODEL.md",
   "sources": [
@@ -1198,6 +1198,74 @@
       },
       "used_by_records": [
         "hannibal-source-survival"
+      ]
+    },
+    {
+      "id": "thr:source:1c19c9a6-5b0e-5bb3-be40-dd603d2e1310",
+      "kind": "published_practitioner_interview",
+      "title": "Tricks of their trade: meet the UK’s most unusual master crafters",
+      "publisher": "The Observer",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.theguardian.com/lifeandstyle/2022/jun/26/tricks-of-their-trade-meet-the-uks-most-unusual-master-crafters",
+          "status": "recorded"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:4e093c4c-ce84-58bf-a1b1-3d4caca49f60",
+          "observed_at": "2026-12-17",
+          "precision": "date",
+          "outcome": "partial",
+          "record_basis": "cases/sieve-riddle-revival.json node observer-overthrow-2022",
+          "digest": null,
+          "scope": "Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch. This is his account of the introduction, not a complete chronology of his training. Repeated interviews with Overthrow are not independent eyewitnesses.",
+          "observer": "Framework Dot"
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "sieve-riddle-revival"
+      ]
+    },
+    {
+      "id": "thr:source:f8262dfc-29f8-5b22-a68f-ec8b2118ad16",
+      "kind": "contemporary_audioslideshow_page",
+      "title": "Disappearing acts: Making a riddle",
+      "publisher": "The Guardian",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.theguardian.com/money/audioslideshow/2009/nov/27/making-a-riddle-mike-turnock",
+          "status": "recorded"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:08c32611-05db-5439-adee-5ad4ad83398d",
+          "observed_at": "2026-12-17",
+          "precision": "date",
+          "outcome": "partial",
+          "record_basis": "cases/sieve-riddle-revival.json node guardian-turnock-slideshow-2009",
+          "digest": null,
+          "scope": "Historical page for the Guardian audio slideshow identified by the later published account and Robin Wood’s contemporary link. The date is the page’s displayed date, not the date in the URL path. The original Guardian slideshow page still loads but shows a Flash fallback. Its slides and audio were not verified as playable. The Guardian’s separate 2009 written feature still shows a Christopher Thomond photograph of Turnock at work. It is not a verified frame from the slideshow.",
+          "observer": "Framework Dot"
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "sieve-riddle-revival"
       ]
     }
   ],
