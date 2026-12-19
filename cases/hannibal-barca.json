@@ -1,7 +1,7 @@
 {
   "format": "human-record-historical-person-source-survival/0.1",
   "record_id": "hannibal-source-survival",
-  "record_version": "0.1.3",
+  "record_version": "0.1.4",
   "title": "Hannibal: the person and the accounts that remain",
   "record_type": "historical_person_source_survival",
   "recorded_at": "2026-09-18",
@@ -193,6 +193,44 @@
       "used_by_records": [
         "hannibal-source-survival"
       ]
+    },
+    {
+      "id": "thr:source:f203d4d9-2640-4cac-aa7f-7d4d71668145",
+      "kind": "web_page",
+      "title": "Würzburg University Library: Sosylos-Papyrus (P.Würzb.Inv.1)",
+      "publisher": "Würzburg University Library",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=2"
+        },
+        {
+          "scheme": "url",
+          "value": "https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=11"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:0ef66260-8132-47bc-8721-8f10ed823eeb",
+          "observed_at": "2026-12-19",
+          "outcome": "partial",
+          "scope": "Library catalogue PDF: photograph of the fragment on page 2 and identification and dating on page 11. The two pages point to one carrier. No physical inspection or independent transcription.",
+          "observer": "Dot",
+          "notes": [
+            "Anagnosis (https://epikur-wuerzburg.de/anagnosis/) identifies the digital edition of the same fragment, encoded by Holger Essler (TM 62778). The edition URL is https://papyri.info/current/62778; the host showed an automated access challenge in this check. No second witness counted."
+          ]
+        }
+      ],
+      "relations": [],
+      "used_by_records": [
+        "hannibal-source-survival"
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "rights_boundary": "Links only. The library holds the papyrus; THR does not rehost its photograph or assert preservation of the exact catalogue PDF.",
+        "last_checked_at": null
+      }
     }
   ],
   "mentions": [
@@ -381,7 +419,7 @@
     "checked_text_count": 2,
     "independence_status": "not_counted_as_two_independent_witnesses_to_one_event",
     "direct_dependence_between_checked_surfaces": "not_established_by_this_record",
-    "current_aperture": "Greek/Roman-mediated and incomplete; includes two ancient-text reading surfaces plus one derived Perseus passage-vocabulary index for Polybius 3.33.17-18.",
+    "current_aperture": "Greek/Roman-mediated and incomplete; includes two ancient-text reading surfaces plus one derived Perseus passage-vocabulary index for Polybius 3.33.17-18; a separate catalogue and photograph provide a route to one Sosylus fragment, not a checked additional narrative passage.",
     "ceiling": "SURVIVING_SOURCE != COMPLETE_HISTORY",
     "derived_index_surface_count": 1
   },
@@ -389,6 +427,7 @@
     "Two bounded ancient-text reading surfaces make attributed reports about Hannibal and their own source world inspectable.",
     "Polybius' reports about a Lacinium tablet and his own investigative method remain reports by Polybius, not direct THR observations.",
     "Nepos attests Silenus and Sosylus as companions/historians; their complete works are not represented as inspected THR source objects.",
+    "Würzburg University Library identifies a second-century BCE papyrus (P.Würzb.Inv.1) as preserving part of book four of Sosylus’s Greek account. The date is for the copy. Neither the photograph nor the catalogue is Hannibal’s testimony or establishes that Sosylus witnessed the episode.",
     "The checked aperture is asymmetric and incomplete; later repetition is not counted as independent corroboration by default.",
     "A Perseus passage-vocabulary index associates Polybius 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'; this is lemma-level indexing, not direct inspection of the inflected Greek source-text spelling, manuscript verification or identity proof."
   ],
@@ -407,7 +446,8 @@
     "punic_or_carthaginian_archives": "not_established_absent",
     "ancient_tablet": "reported_by_polybius_not_directly_observed_by_thr",
     "lacinium_carrier_identity": "The relationship or physical identity between the bronze tablet described at 3.33.17-18 and the column/inscription described at 3.56.4 is not established by this fixture.",
-    "polybius_greek_literal": "Perseus passage-vocabulary lists associate 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. Framework did not directly inspect the inflected Greek source-text spelling, full Greek passage, manuscript witnesses or the other THR-cited Polybius sections through this source."
+    "polybius_greek_literal": "Perseus passage-vocabulary lists associate 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. Framework did not directly inspect the inflected Greek source-text spelling, full Greek passage, manuscript witnesses or the other THR-cited Polybius sections through this source.",
+    "sosylus_fragment": "One papyrus copy identified through catalogue and photograph. No independent Greek transcription, eyewitness claim, or attribution to Hannibal."
   },
   "strongest_owner": "Classical source criticism, critical editions and specialist ancient-history scholarship own historical reconstruction. THR adds only a cross-record public evidence route and correction surface.",
   "rights_and_custody": {
@@ -442,6 +482,14 @@
       "change": "Identified the Internet Archive / New York Public Library Volume II carrier as a public institutional recovery route for the printed-edition family named by the Thayer Book III reading surface, while leaving exact printing/reprint state and Thayer HTML identity unresolved.",
       "historical_finding_changed": false,
       "ceiling": "PRINTED EDITION ROUTE IDENTIFIED != EXACT WEB REPRESENTATION PRESERVED"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "source_survival_route_added",
+      "source_id": "thr:source:f203d4d9-2640-4cac-aa7f-7d4d71668145",
+      "change": "Added a route to the surviving Sosylus fragment from the University Library photograph and description. Version 0.1.3 stopped at later testimony. The digital edition is identified by Anagnosis; in this check its host presented an automated access challenge.",
+      "historical_finding_changed": false,
+      "ceiling": "ONE PHYSICAL WITNESS; NO EPISODE OR EYEWITNESS CLAIM ADDED"
     }
   ]
 }

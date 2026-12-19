@@ -28,7 +28,7 @@ class HannibalPublicRecordTests(unittest.TestCase):
 
     def test_machine_record_keeps_two_source_mentions_separate(self):
         self.assertEqual(self.machine["record_id"], RECORD_ID)
-        self.assertEqual(self.machine["record_version"], "0.1.3")
+        self.assertEqual(self.machine["record_version"], "0.1.4")
         self.assertEqual(len(self.machine["mentions"]), 2)
         self.assertEqual({m["literal"] for m in self.machine["mentions"]}, {"Hannibal"})
         self.assertEqual({m["source_id"] for m in self.machine["mentions"]}, {NEPOS_SOURCE, POLYBIUS_SOURCE})
@@ -60,6 +60,16 @@ class HannibalPublicRecordTests(unittest.TestCase):
         self.assertEqual(len(relevant), 2)
         self.assertEqual({c["outcome"] for c in relevant}, {"live_locator_retrieved"})
         self.assertEqual({c["record_evidence_promoted"] for c in relevant}, {False})
+
+    def test_reader_and_machine_expose_the_same_fragment_route(self):
+        page = (ROOT / "records/hannibal.html").read_text(encoding="utf-8")
+        full = (ROOT / "cases/hannibal-barca.md").read_text(encoding="utf-8")
+        fragment = next(s for s in self.machine["sources"] if "P.Würzb.Inv.1" in s["title"])
+        self.assertEqual(len(fragment["locators"]), 2)
+        self.assertEqual(len(fragment["observations"]), 1)
+        for locator in fragment["locators"]:
+            self.assertIn(locator["value"], page)
+            self.assertIn(locator["value"], full)
 
     def test_human_page_is_public_not_proposal_and_has_view_basis(self):
         page = (ROOT / "records/hannibal.html").read_text(encoding="utf-8")

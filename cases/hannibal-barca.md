@@ -3,7 +3,7 @@
 Status: **PUBLIC RECORD 4 / HISTORICAL-PERSON SOURCE-SURVIVAL / PUBLIC SOURCES / NOT BIOGRAPHICAL CANON / OPEN TO CORRECTION**
 
 Record ID: `hannibal-source-survival`  
-Record version: **0.1.3**  
+Record version: **0.1.4**<br>
 Recorded: 18 September 2026.
 
 ## Purpose
@@ -121,6 +121,22 @@ Public Latin/commentary surface:
 Nepos reports that Silenus and Sosylus lived with Hannibal in camp and wrote about the war, and identifies Sosylus as Hannibal's teacher of Greek literature.
 
 This record records that **Nepos reports this relationship**. It does not create Silenus' or Sosylus' lost/fragmentary works as inspected THR sources merely because later authors attest them.
+
+### Sosylus, *On the Deeds of Hannibal*, book four (fragment)
+
+Würzburg University Library identifies a second-century BCE papyrus (P.Würzb.Inv.1) as preserving part of book four of Sosylus’s Greek account. The date is for the copy. Neither the photograph nor the catalogue is Hannibal’s testimony or establishes that Sosylus witnessed the episode.
+
+- [See the papyrus photograph](https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=2) and
+  [read Würzburg University Library’s catalogue description](https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=11).
+  These are routes to one physical witness, not independent corroboration.
+- [Anagnosis](https://epikur-wuerzburg.de/anagnosis/) identifies the [digital Greek edition](https://papyri.info/current/62778)
+  as TM 62778, encoded by Holger Essler. The edition host showed an automated
+  access challenge in this check. The date and book identification here rely on
+  the library’s description; THR did not make an independent transcription.
+
+**19 December 2026:** Version 0.1.3 stopped at later testimony. This revision
+adds a path to a surviving fragment, not a judgement on the episode it recounts
+or a new claim about Silenus.
 
 ## Source-survival pressure
 
@@ -261,7 +277,7 @@ This record does not establish:
 - exact birth or death dates;
 - the exact Alpine pass;
 - a complete source genealogy between Polybius, Livy and other surviving writers;
-- the contents of all surviving Sosylus/Silenus fragments;
+- a complete survey or independent reading of the surviving Sosylus/Silenus fragments;
 - the full Punic/Carthaginian documentary record;
 - Hannibal's appearance;
 - the exact wording/historicity of the childhood oath;

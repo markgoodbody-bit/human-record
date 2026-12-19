@@ -1267,6 +1267,44 @@
       "used_by_records": [
         "sieve-riddle-revival"
       ]
+    },
+    {
+      "id": "thr:source:f203d4d9-2640-4cac-aa7f-7d4d71668145",
+      "kind": "web_page",
+      "title": "Würzburg University Library: Sosylos-Papyrus (P.Würzb.Inv.1)",
+      "publisher": "Würzburg University Library",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=2"
+        },
+        {
+          "scheme": "url",
+          "value": "https://www.bibliothek.uni-wuerzburg.de/fileadmin/ub/pdf-Dateien/UBW_Papyrus_eBook.pdf#page=11"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:0ef66260-8132-47bc-8721-8f10ed823eeb",
+          "observed_at": "2026-12-19",
+          "outcome": "partial",
+          "scope": "Library catalogue PDF: photograph of the fragment on page 2 and identification and dating on page 11. The two pages point to one carrier. No physical inspection or independent transcription.",
+          "observer": "Dot",
+          "notes": [
+            "Anagnosis (https://epikur-wuerzburg.de/anagnosis/) identifies the digital edition of the same fragment, encoded by Holger Essler (TM 62778). The edition URL is https://papyri.info/current/62778; the host showed an automated access challenge in this check. No second witness counted."
+          ]
+        }
+      ],
+      "relations": [],
+      "used_by_records": [
+        "hannibal-source-survival"
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "rights_boundary": "Links only. The library holds the papyrus; THR does not rehost its photograph or assert preservation of the exact catalogue PDF.",
+        "last_checked_at": null
+      }
     }
   ],
   "ceilings": [
