@@ -1,6 +1,6 @@
 {
   "record_type": "transmission_lineage_case",
-  "record_version": "0.1.5",
+  "record_version": "0.1.6",
   "recorded_at": "2026-09-16",
   "title": "Sieve and riddle making: what was passed on?",
   "subject": "Public evidence about how UK sieve and riddle making moved from a reported last maker and later extinction classification into renewed practice, and what remains unknown about the actual transmission of tacit skill.",
@@ -14,7 +14,8 @@
       "side_income_professionals": 1,
       "trainees": 1
     },
-    "boundary": "These are Heritage Crafts' published research claims on a page naming the 2025 Red List review cycle. The 2026 check date is a source-read date, not a new census. The Human Record did not independently count practitioners or adjudicate craft viability."
+    "boundary": "These are Heritage Crafts' published research claims on a page naming the 2025 Red List review cycle. The 2026 check date is a source-read date, not a new census. The Human Record did not independently count practitioners or adjudicate craft viability.",
+    "rechecked_at": "2026-12-22"
   },
   "selection": {
     "date": "2026-09-16",
@@ -53,7 +54,11 @@
       "observed_at": "2026-12-16",
       "independence_group": "Robin Wood workshop account",
       "role": "In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. Wood described Bramhall as the intended successor.",
-      "boundary": "This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. Reposts of Wood’s account are not separate eyewitnesses. No technique or images reproduced."
+      "boundary": "This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. Reposts of Wood’s account are not separate eyewitnesses. No technique or images reproduced.",
+      "later_observation": {
+        "observed_at": "2026-12-22",
+        "scope": "Wood also reported that Bramhall had approached Turnock after seeing a story in the Buxton Advertiser, that training had already begun, and that Turnock hoped for a handover at the end of August 2010. This is Wood's account of the route into learning and an intended handover, not independent evidence of completion."
+      }
     },
     {
       "id": "heritage-crafts-red-list-2019",
@@ -77,7 +82,12 @@
       "review_cycle": "2025 Red List reviewers named on page",
       "independence_group": "Heritage Crafts",
       "role": "Current craft-status owner used by this record. Reports critically endangered status; 0 main-income professionals, 1 side-income professional, 1 trainee; says Mike Turnock retired in 2010 and the craft was extinct until 2018; identifies Steve Overthrow and Colin Davies as current makers and describes public-attention pathways into the craft.",
-      "boundary": "The Human Record defers current status and practitioner-count claims to Heritage Crafts rather than independently verifying them."
+      "boundary": "The Human Record defers current status and practitioner-count claims to Heritage Crafts rather than independently verifying them.",
+      "later_observation": {
+        "observed_at": "2026-12-22",
+        "scope": "At the 22 December 2026 source check, Heritage Crafts reported that Steve Overthrow was focusing on training a new maker to pass on his skills and was not taking orders. This was its dated report, not an independent observation or a current ordering guide; see the source for updates. It did not identify whether that new maker was the one trainee in its aggregate count, nor assign either named maker to an income category.",
+        "source_review_cycle": "2025 Red List reviewers named on page"
+      }
     },
     {
       "id": "heritage-crafts-red-list-2019-report",
@@ -166,6 +176,13 @@
       ]
     },
     {
+      "date": "2010-04-30",
+      "event": "Wood also reported that Bramhall had approached Turnock after seeing a story in the Buxton Advertiser, that training had already begun, and that Turnock hoped for a handover at the end of August 2010. This is Wood's account of the route into learning and an intended handover, not independent evidence of completion.",
+      "basis_nodes": [
+        "robin-wood-turnock-bramhall-2010"
+      ]
+    },
+    {
       "date": "2010",
       "event": "Heritage Crafts currently reports that Mike Turnock retired in 2010.",
       "basis_nodes": [
@@ -209,6 +226,13 @@
       "basis_nodes": [
         "heritage-crafts-current"
       ]
+    },
+    {
+      "date": "source_read_2026-12-22",
+      "event": "At the 22 December 2026 source check, Heritage Crafts reported that Steve Overthrow was focusing on training a new maker to pass on his skills and was not taking orders. This was its dated report, not an independent observation or a current ordering guide; see the source for updates. It did not identify whether that new maker was the one trainee in its aggregate count, nor assign either named maker to an income category.",
+      "basis_nodes": [
+        "heritage-crafts-current"
+      ]
     }
   ],
   "current_findings": [
@@ -219,7 +243,9 @@
     "Heritage Crafts currently classifies the practice as critically endangered rather than extinct.",
     "The Red List and media pathways establish attention, not skill transmission by themselves. For Overthrow specifically, later public sources report a mixed learning route involving research, trial-and-error/product development, and direct advice or tuition from Mike Turnock.",
     "Across the published accounts, Overthrow reports receiving knowledge from Turnock that he could not obtain through research. This narrows the transmission gap but does not establish the exact teaching content, relative contribution of each learning route, or completeness of tacit-knowledge survival.",
-    "Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch. This is his account of the introduction, not a complete chronology of his training."
+    "Overthrow says he repeatedly studied a short slideshow of Turnock at work. He made his first sieve in 2018 and posted a photograph of it; Turnock’s sister then put them in touch. This is his account of the introduction, not a complete chronology of his training.",
+    "Wood also reported that Bramhall had approached Turnock after seeing a story in the Buxton Advertiser, that training had already begun, and that Turnock hoped for a handover at the end of August 2010. This is Wood's account of the route into learning and an intended handover, not independent evidence of completion.",
+    "At the 22 December 2026 source check, Heritage Crafts reported that Steve Overthrow was focusing on training a new maker to pass on his skills and was not taking orders. This was its dated report, not an independent observation or a current ordering guide; see the source for updates. It did not identify whether that new maker was the one trainee in its aggregate count, nor assign either named maker to an income category."
   ],
   "unknowns": [
     "What was transmitted, what was reconstructed or newly learned, and through which routes.",
@@ -290,6 +316,22 @@
     "warning": "The Heritage Crafts announcement, 2019 Red List report and current craft page are separate publications but one institutional evidence family. The current Heritage Crafts page also cites the Guardian feature. Homo Faber and Gardens Illustrated are separate publishers, but both carry practitioner-reported learning accounts; distinct publications are not automatically independent witnesses to the underlying teaching. The practitioner site was not inspected and is not evidence for current findings. Copies of Wood’s account repeat the same observation and are not corroborating eyewitnesses. The slideshow page and the separate contemporary written feature share a publisher but are distinct objects. The first-person chronology is attributed to Overthrow; later publications are not new witnesses."
   },
   "corrections": [
+    {
+      "date": "2026-12-22",
+      "by": "Framework Dot",
+      "discovery_credit": "Claude Code",
+      "basis": "https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7963987928",
+      "sources_rechecked": [
+        "https://heritagecrafts.org.uk/craft/sieve-and-riddle-making/",
+        "https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/"
+      ],
+      "disposition": "accepted_with_dated_availability_boundary",
+      "prior_record": "https://github.com/markgoodbody-bit/human-record/blob/dbacde07e88651d655d9d858ef1d7b9b3e9a36b3/cases/sieve-riddle-revival.md",
+      "change": "Accepted Claude Code’s independent receiver challenge after rechecking both linked sources on 22 December: the earlier human view omitted the reported present teaching route, while both underlying records omitted the source’s reported order status; Wood’s account also supplies a pre-Red-List route into learning and an intended handover. Retain the earlier source observations. No actual current availability, trainee identity, completed handover, mastery or continuous practice is established. The archived-copy dates in CC’s return were not independently rechecked.",
+      "practitioner_contact_added": false,
+      "private_or_restricted_process_material_added": false,
+      "reported_status_counts_changed": false
+    },
     {
       "date": "2026-12-17",
       "by": "Framework Dot",

@@ -31,6 +31,23 @@
             "This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival.",
             "Copies of the article repeat Wood’s observation. No practitioner contact, photographs or technique carried into the record."
           ]
+        },
+        {
+          "id": "thr:observation:98962306-1444-467f-a5e7-7e06ef436469",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/sieve-riddle-revival.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "0c30f651c35001e15eb841be849ff8afb0278ef1d73f29c5bad6cb9421c3aa41"
+          },
+          "preserved_bytes_in_thr": false,
+          "scope": "Wood also reported that Bramhall had approached Turnock after seeing a story in the Buxton Advertiser, that training had already begun, and that Turnock hoped for a handover at the end of August 2010. This is Wood's account of the route into learning and an intended handover, not independent evidence of completion.",
+          "observer": "Framework Dot (independent source recheck; Claude Code challenge)",
+          "notes": [
+            "Live HTTP 200 response; digest identifies the retrieved HTML bytes, not independent testimony or archival preservation."
+          ]
         }
       ],
       "relations": [],
@@ -641,6 +658,23 @@
           "record_basis": "cases/sieve-riddle-revival.json node heritage-crafts-current",
           "digest": null,
           "source_reported_review_cycle": "2025 Red List reviewers named on page"
+        },
+        {
+          "id": "thr:observation:f5e613a0-f7af-448c-98cc-6e6b1a954b69",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/sieve-riddle-revival.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "d873dd25790125d049d51408455719523dcf0e1545c560dc2219a5f9507df6a4"
+          },
+          "preserved_bytes_in_thr": false,
+          "scope": "At the 22 December 2026 source check, Heritage Crafts reported that Steve Overthrow was focusing on training a new maker to pass on his skills and was not taking orders. This was its dated report, not an independent observation or a current ordering guide; see the source for updates. It did not identify whether that new maker was the one trainee in its aggregate count, nor assign either named maker to an income category.",
+          "observer": "Framework Dot (independent source recheck; Claude Code challenge)",
+          "notes": [
+            "Live HTTP 200 response; digest identifies the retrieved HTML bytes, not independent testimony or archival preservation."
+          ]
         }
       ],
       "relations": [
@@ -1342,6 +1376,312 @@
       },
       "used_by_records": [
         "hannibal-source-survival"
+      ]
+    },
+    {
+      "id": "thr:source:1acdb9fb-43b8-427e-9cc6-36ff222d0402",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "La fée aux choux",
+      "publisher": "Gaumont",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.gaumont.com/en/movie/la-fee-aux-choux",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:2b92b474-bebf-4b7d-ab6a-434497aea0ee",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Gaumont labels its item 1900 and reproduces Alice Guy’s recollection that her first film had this title. The excerpt is not an original production document; the catalogue does not establish that its item is the one she recalled.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:673c01a8-206e-48f4-8eec-2ede255262ff",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Programme, 1 July 2023, Salle Henri Langlois",
+      "publisher": "Cinémathèque française",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.cinematheque.fr/seance/39382",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:8ee88dcb-03d0-450c-9118-44f972f51ca3",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Lists a one-minute DCP as La Fée aux choux, Alice Guy, 1896, describing a fairy producing babies in a garden. No original carrier identification is supplied by this programme.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:bf74a44f-2e6d-486f-988c-22dd772e687f",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "A poesia de cada dia",
+      "publisher": "Cinemateca Portuguesa – Museu do Cinema",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/2024-06-27_la-fee-aux-choux.pdf#page=1",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:0088256a-7b00-48e0-bb7c-0825daf11b75",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Lists a one-minute DCP of La Fée aux choux, ou la naissance des enfants, credits Guy, labels the screened item 1900, and describes earlier (1896) and later (1902) versions. This is the institution’s account, not independent authentication of all three versions.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:cab7e16d-a70e-4bca-8f2f-2141f64cf2d0",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Gaumont catalogue item 379",
+      "publisher": "GRIMH",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.grimh.org/index.php?Itemid=713&catid=37&id=790%3A1896-1906-films-gau-c0379&lang=fr&option=com_content&view=article",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:dd5bf7ce-8ca5-4dee-a904-339f1649c2e7",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Transcribes the July 1901 Gaumont catalogue entry for catalogue no. 379 and a London advertisement in The Era (10 November 1900, p. 30). Also transcribes a Gaumont invoice dated 3 November 1900 held by Filmoteca Española (MAR/04/163), listing film 379. The underlying original catalogue, newspaper and invoice have not been inspected directly here. These are leads for dating the item, not a director credit.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Alice Guy, early cinema research",
+      "publisher": "GRIMH",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://grimh.org/index.php?Itemid=716&catid=62&id=791:1896-1906-figures-guy-alice&lang=fr&option=com_content&view=article",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:4ccfda00-6c2b-4a41-9614-8ac0a73656a8",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Distinguishes catalogue 379 from Sage-femme de première classe and leaves the director of the 1900 item unresolved. Quotes Guy’s 15 April 1953 letter to Louis Gaumont, describing a couple choosing a child, and her 5 January 1954 letter about a photograph (Cinémathèque française LG 365 350). These reproductions of her later testimony are not the original letters or direct observations by THR.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:2f5c24bf-d82b-48df-aa6a-351c558cc3e7",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "2020 festival catalogue, chapter 2, pp. 56–57",
+      "publisher": "Il Cinema Ritrovato / Cineteca di Bologna",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://festival.ilcinemaritrovato.it/wp-content/uploads/CR2020_CATALOGO.pdf#page=29",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:fd8bd006-8f9c-47a9-bf23-b98b2f95077d",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Credits Swedish Film Institute for the Sieurins franska bilder compilation (35 mm, 392 m); describes a 2008 print made from a 1985 colour duplicate negative of an untitled nitrate-print reel. The titles were added in restoration. It lists La Fée aux choux (1900) among the films. This is evidence of an identified preservation process, not direct THR inspection of the reel or proof of authorship. The separate Swedish-filmed compilation in the same programme has its own preservation history.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:e05e9dd5-4507-4d39-bf15-0f2caabb8913",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Alice Guy-Blaché moving-image holdings finding aid",
+      "publisher": "Library of Congress",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy-Blache.pdf#page=5",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:6a119fbc-e558-4403-9ed0-81308a849442",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Lists Sage-femme de première classe (Gaumont, 1902), alternative title Babies from Cabbages; Northeast Historic Film Collection, access print FYA 0783, DVD 9910, digitized MAVIS 1203369. This is a holding/access route, not an inspection or comparison of the copies.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:f215f3eb-8fb0-4ffe-bffa-b85de2680305",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Sage-femme de première classe",
+      "publisher": "Cinémathèque française",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.cinematheque.fr/film/105886.html",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:45fcd675-7a2f-4f9a-8df6-fccc832c30e8",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": null,
+          "scope": "Lists Sage-femme de première classe separately as Alice Guy, France, 1902. This is the institution’s attribution and date.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:673c01a8-206e-48f4-8eec-2ede255262ff"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
       ]
     }
   ],

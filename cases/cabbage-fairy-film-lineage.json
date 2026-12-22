@@ -1,0 +1,158 @@
+{
+  "format": "human-record-film-lineage/0.1",
+  "record_id": "cabbage-fairy-film-lineage",
+  "record_version": "0.1.0",
+  "record_type": "audiovisual_item_lineage",
+  "recorded_at": "2026-12-22",
+  "title": "The Cabbage Fairy: what film survives?",
+  "subject": "The relationship between the title La Fée aux choux, attributed recollections of a first film, and later labelled film items.",
+  "status": "bounded_catalogue_and_carrier_lineage",
+  "selection": "Selected 22 December 2026 by Framework Dot after considering three potential subjects: the Q’eswachaka bridge (community-held specialist knowledge and established preservation owners), the Harold-at-Hastings image and later accounts (well-established museum and scholarship routes; no new specific gap established), and this film. The film was selected because contemporary institutions apply different date labels to apparently similarly described items, while a preservation programme identifies a source reel whose titles were supplied in restoration. A cross-owner route helps an ordinary reader avoid treating a later label as original metadata. This is not a ranking of human importance or a claim of novelty in film scholarship. Stop or narrow if stronger owners already provide this exact cross-catalogue reconciliation or if no legitimate public evidence remains.",
+  "current_state": "Public labels differ; the relationship between the remembered film and the surviving items is not established here.",
+  "sources": [
+    {
+      "id": "gaumont",
+      "publisher": "Gaumont",
+      "title": "La fée aux choux",
+      "url": "https://www.gaumont.com/en/movie/la-fee-aux-choux",
+      "source_date": "undated live catalogue",
+      "kind": "Production company catalogue and recollection excerpt",
+      "observed_at": "2026-12-22",
+      "observation": "Gaumont labels its item 1900 and reproduces Alice Guy’s recollection that her first film had this title. The excerpt is not an original production document; the catalogue does not establish that its item is the one she recalled.",
+      "source_registry_id": "thr:source:1acdb9fb-43b8-427e-9cc6-36ff222d0402",
+      "observation_id": "thr:observation:2b92b474-bebf-4b7d-ab6a-434497aea0ee"
+    },
+    {
+      "id": "fr",
+      "publisher": "Cinémathèque française",
+      "title": "Programme, 1 July 2023, Salle Henri Langlois",
+      "url": "https://www.cinematheque.fr/seance/39382",
+      "source_date": "2023-07-01",
+      "kind": "Exhibitor programme",
+      "observed_at": "2026-12-22",
+      "observation": "Lists a one-minute DCP as La Fée aux choux, Alice Guy, 1896, describing a fairy producing babies in a garden. No original carrier identification is supplied by this programme.",
+      "source_registry_id": "thr:source:673c01a8-206e-48f4-8eec-2ede255262ff",
+      "observation_id": "thr:observation:8ee88dcb-03d0-450c-9118-44f972f51ca3"
+    },
+    {
+      "id": "pt",
+      "publisher": "Cinemateca Portuguesa – Museu do Cinema",
+      "title": "A poesia de cada dia",
+      "url": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/2024-06-27_la-fee-aux-choux.pdf#page=1",
+      "source_date": "2024-06-27",
+      "kind": "Exhibitor programme, page 1",
+      "observed_at": "2026-12-22",
+      "observation": "Lists a one-minute DCP of La Fée aux choux, ou la naissance des enfants, credits Guy, labels the screened item 1900, and describes earlier (1896) and later (1902) versions. This is the institution’s account, not independent authentication of all three versions.",
+      "source_registry_id": "thr:source:bf74a44f-2e6d-486f-988c-22dd772e687f",
+      "observation_id": "thr:observation:0088256a-7b00-48e0-bb7c-0825daf11b75"
+    },
+    {
+      "id": "grimh379",
+      "publisher": "GRIMH",
+      "title": "Gaumont catalogue item 379",
+      "url": "https://www.grimh.org/index.php?Itemid=713&catid=37&id=790%3A1896-1906-films-gau-c0379&lang=fr&option=com_content&view=article",
+      "source_date": "updated 2025-08-30",
+      "kind": "Research transcription and source index",
+      "observed_at": "2026-12-22",
+      "observation": "Transcribes the July 1901 Gaumont catalogue entry for catalogue no. 379 and a London advertisement in The Era (10 November 1900, p. 30). Also transcribes a Gaumont invoice dated 3 November 1900 held by Filmoteca Española (MAR/04/163), listing film 379. The underlying original catalogue, newspaper and invoice have not been inspected directly here. These are leads for dating the item, not a director credit.",
+      "source_registry_id": "thr:source:cab7e16d-a70e-4bca-8f2f-2141f64cf2d0",
+      "observation_id": "thr:observation:dd5bf7ce-8ca5-4dee-a904-339f1649c2e7"
+    },
+    {
+      "id": "grimhguy",
+      "publisher": "GRIMH",
+      "title": "Alice Guy, early cinema research",
+      "url": "https://grimh.org/index.php?Itemid=716&catid=62&id=791:1896-1906-figures-guy-alice&lang=fr&option=com_content&view=article",
+      "source_date": "undated live research page",
+      "kind": "Research and quotations from archival correspondence",
+      "observed_at": "2026-12-22",
+      "observation": "Distinguishes catalogue 379 from Sage-femme de première classe and leaves the director of the 1900 item unresolved. Quotes Guy’s 15 April 1953 letter to Louis Gaumont, describing a couple choosing a child, and her 5 January 1954 letter about a photograph (Cinémathèque française LG 365 350). These reproductions of her later testimony are not the original letters or direct observations by THR.",
+      "source_registry_id": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a",
+      "observation_id": "thr:observation:4ccfda00-6c2b-4a41-9614-8ac0a73656a8"
+    },
+    {
+      "id": "bologna",
+      "publisher": "Il Cinema Ritrovato / Cineteca di Bologna",
+      "title": "2020 festival catalogue, chapter 2, pp. 56–57",
+      "url": "https://festival.ilcinemaritrovato.it/wp-content/uploads/CR2020_CATALOGO.pdf#page=29",
+      "source_date": "2020",
+      "kind": "Preservation programme statement, printed pp. 56–57",
+      "observed_at": "2026-12-22",
+      "observation": "Credits Swedish Film Institute for the Sieurins franska bilder compilation (35 mm, 392 m); describes a 2008 print made from a 1985 colour duplicate negative of an untitled nitrate-print reel. The titles were added in restoration. It lists La Fée aux choux (1900) among the films. This is evidence of an identified preservation process, not direct THR inspection of the reel or proof of authorship. The separate Swedish-filmed compilation in the same programme has its own preservation history.",
+      "source_registry_id": "thr:source:2f5c24bf-d82b-48df-aa6a-351c558cc3e7",
+      "observation_id": "thr:observation:fd8bd006-8f9c-47a9-bf23-b98b2f95077d"
+    },
+    {
+      "id": "loc",
+      "publisher": "Library of Congress",
+      "title": "Alice Guy-Blaché moving-image holdings finding aid",
+      "url": "https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy-Blache.pdf#page=5",
+      "source_date": "undated PDF, accessed 2026-12-22",
+      "kind": "Archival finding aid, PDF p. 5",
+      "observed_at": "2026-12-22",
+      "observation": "Lists Sage-femme de première classe (Gaumont, 1902), alternative title Babies from Cabbages; Northeast Historic Film Collection, access print FYA 0783, DVD 9910, digitized MAVIS 1203369. This is a holding/access route, not an inspection or comparison of the copies.",
+      "source_registry_id": "thr:source:e05e9dd5-4507-4d39-bf15-0f2caabb8913",
+      "observation_id": "thr:observation:6a119fbc-e558-4403-9ed0-81308a849442"
+    },
+    {
+      "id": "cf1902",
+      "publisher": "Cinémathèque française",
+      "title": "Sage-femme de première classe",
+      "url": "https://www.cinematheque.fr/film/105886.html",
+      "source_date": "undated live listing",
+      "kind": "Film catalogue",
+      "observed_at": "2026-12-22",
+      "observation": "Lists Sage-femme de première classe separately as Alice Guy, France, 1902. This is the institution’s attribution and date.",
+      "source_registry_id": "thr:source:f215f3eb-8fb0-4ffe-bffa-b85de2680305",
+      "observation_id": "thr:observation:45fcd675-7a2f-4f9a-8df6-fccc832c30e8"
+    }
+  ],
+  "current_findings": [
+    {
+      "title": "What a person remembered is not a dated surviving print",
+      "finding": "Guy’s later recollection identifies her first production by title; GRIMH cites her memoir (1976, p. 73) dating it to 1896. The memoir has not been inspected directly here. GRIMH reports a later letter about a couple choosing a baby and finds it resembles the separately catalogued 1902 film more closely. That is a scholar’s comparison, not a THR identification. A label of 1896 cannot on its own establish that a screening copy descends from a film made that year.",
+      "basis_sources": [
+        "gaumont",
+        "grimhguy",
+        "loc",
+        "cf1902"
+      ]
+    },
+    {
+      "title": "A catalogue date describes the catalogue’s item",
+      "finding": "The French and Portuguese programmes both list a one-minute digital cinema package but differ in year. Their summaries are comparable; the content identity of the two DCPs has not been checked. Gaumont’s current catalogue calls its item 1900. GRIMH points to a dated trade advertisement and a numbered invoice before the 1901 catalogue. These remain mediated access routes, not direct inspection of originals.",
+      "basis_sources": [
+        "fr",
+        "pt",
+        "gaumont",
+        "grimh379"
+      ]
+    },
+    {
+      "title": "A title can be recoverable and still not be original",
+      "finding": "The Bologna programme attributes the restored French-images reel to the Swedish Film Institute and gives a specific restoration genealogy: untitled nitrate prints, 1985 duplicate negative, 2008 print, supplied titles. La Fée aux choux (1900) appears in the programme list. Restored titles can help readers identify footage without constituting contemporary author credits. The programme does not establish that any later digital copy is descended from that print, nor the maker of the original film.",
+      "basis_sources": [
+        "bologna"
+      ]
+    },
+    {
+      "title": "A second surviving route is not a second witness to the first film",
+      "finding": "The Library of Congress finding aid gives holding identifiers for the separately titled 1902 film; the Cinémathèque française has its own catalogue entry. A repository’s print and a derivative DVD or digital copy need not be different witnesses. We have not authenticated the relationship between the holdings or viewed the films.",
+      "basis_sources": [
+        "loc",
+        "cf1902"
+      ]
+    }
+  ],
+  "source_independence": "Gaumont, exhibition programmes and finding aids establish the reporting of each institution, not independent witnesses of the production. The two Cinémathèque pages share an institutional owner. GRIMH pages share a research owner; its transcriptions and the documents transcribed are not separate contemporary witnesses. The original authorship and relationships among prints remain open.",
+  "unknowns": "Whether the remembered first film was made in 1896; whether a copy survives; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
+  "not_checked": [
+    "Original film reels, frames, exact DCP bytes and carrier IDs; uninspected historical records referenced by GRIMH (catalogue, The Era and Filmoteca invoice, Guy correspondence); rights for reproducing footage; contemporary date and proven attribution of the film described in recollection."
+  ],
+  "authority_and_consent": "Film archives, historians and collection owners retain authority over carrier preservation, catalogue correction, rights and scholarly attribution. THR provides an English-language, cross-institution reading route, not a new film catalogue or restoration. Only public metadata and short original summaries are reproduced; no film footage, stills, complete articles, correspondence, copyright licence or practitioner endorsement is claimed.",
+  "corrections": [],
+  "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md",
+  "view": "https://thehumanrecord.net/records/cabbage-fairy.html",
+  "human_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.md",
+  "machine_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json"
+}

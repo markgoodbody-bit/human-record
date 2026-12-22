@@ -69,17 +69,17 @@
       "full_human_record": "https://thehumanrecord.net/cases/sieve-riddle-revival.md",
       "machine_record": "https://thehumanrecord.net/cases/sieve-riddle-revival.json",
       "view_basis": {
-        "aligned_at": "2026-12-17",
-        "source_record_version": "0.1.5",
+        "aligned_at": "2026-12-22",
+        "source_record_version": "0.1.6",
         "source_git_blobs": {
-          "cases/sieve-riddle-revival.md": "9c2ce9ab71a9299321a9af7bd7ef5aa03cad6dd9",
-          "cases/sieve-riddle-revival.json": "9642ba2a54b05318200fca777c3094bdcb0f2698"
+          "cases/sieve-riddle-revival.md": "9f1c331c6f24bb8785e41ba3370d2b3f970200b0",
+          "cases/sieve-riddle-revival.json": "3ea1c6bc3962b604d3456141d2c78e5675a401bc"
         }
       },
       "status": "public_lineage_partially_reconstructed",
       "living_practice_status": "critically_endangered_as_reported_by_heritage_crafts",
       "recorded_at": "2026-09-16",
-      "known_summary": "Robin Wood reports seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves in April 2010. Heritage Crafts reports the 2017 extinction classification and later revival; it is the source for the critically endangered status. Overthrow reports that studying a slideshow preceded making his first sieve, and that sharing a photograph led to an introduction to Turnock.",
+      "known_summary": "Robin Wood reports seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves in April 2010. Heritage Crafts reports the 2017 extinction classification and later revival; it is the source for the critically endangered status. Overthrow reports that studying a slideshow preceded making his first sieve, and that sharing a photograph led to an introduction to Turnock. A 22 December recheck records Heritage Crafts’ report of Overthrow training a new maker; Wood’s 2010 account also reports a local press route into Bramhall’s initial training and a hoped-for handover.",
       "unknown_summary": "The extent of Bramhall’s later practice and any link to the revival are unknown. The extent and chronology of Turnock’s tuition to Overthrow, Colin Davies’s learning route, and any interval without practice remain unresolved.",
       "strongest_owner": "Heritage Crafts for current UK craft status and safeguarding.",
       "consent_boundary": "Public-source lineage only; named living practitioners were not contacted and no endorsement or private/tacit process material is claimed.",
@@ -106,6 +106,28 @@
       "known_summary": "The Perseus Greek text reads Ἀννίβου twice at Polybius 3.33.17–18. Its vocabulary index gives the lemma Ἀννίβας. The English translation conveys the same account. Würzburg provides a separate route to one fragment of Sosylus’s book four; no additional narrative passage or eyewitness claim is established.",
       "unknown_summary": "Complete source genealogy, much Carthaginian/Punic evidence, manuscript-level verification, a full Greek critical comparison, the exact Alpine pass and many biographical disputes remain outside this bounded record.",
       "strongest_owner": "Classical source criticism, critical editions and specialist ancient-history scholarship own historical reconstruction; THR preserves a cross-record evidence route and correction surface only.",
+      "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
+    },
+    {
+      "id": "cabbage-fairy-film-lineage",
+      "kind": "audiovisual_item_lineage",
+      "title": "The Cabbage Fairy: what film survives?",
+      "human_view": "https://thehumanrecord.net/records/cabbage-fairy.html",
+      "full_human_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.md",
+      "machine_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json",
+      "view_basis": {
+        "aligned_at": "2026-12-22",
+        "source_record_version": "0.1.0",
+        "source_git_blobs": {
+          "cases/cabbage-fairy-film-lineage.md": "792d9f62de6b7b39946a8431ec1053d050a5faaf",
+          "cases/cabbage-fairy-film-lineage.json": "85694aa5a20bb08404220464ccc2084083688d24"
+        }
+      },
+      "status": "bounded_catalogue_and_carrier_lineage",
+      "recorded_at": "2026-12-22",
+      "known_summary": "A 2023 French programme labels a one-minute DCP 1896; a 2024 Portuguese programme labels a one-minute DCP 1900. The 2020 Bologna catalogue identifies a Swedish restored 1900 item and says titles were added in restoration.",
+      "unknown_summary": "Whether the remembered first film was made in 1896; whether a copy survives; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
+      "strongest_owner": "Film archives and specialist film historians for carrier custody and attribution.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     }
   ],

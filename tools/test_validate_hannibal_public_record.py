@@ -22,8 +22,9 @@ class HannibalPublicRecordTests(unittest.TestCase):
         cls.assertions = json.loads((ROOT / "registry/assertions.json").read_text(encoding="utf-8"))
         cls.checks = json.loads((ROOT / "registry/source-checks.json").read_text(encoding="utf-8"))
 
-    def test_catalogue_has_exactly_four_public_records_and_hannibal_route(self):
-        self.assertEqual(len(self.catalog["records"]), 4)
+    def test_catalogue_has_exactly_five_public_records_and_hannibal_route(self):
+        self.assertEqual(len(self.catalog["records"]), 5)
+        self.assertEqual({r["id"] for r in self.catalog["records"]}, {"camp-fire-1880", "viral-flak-claim", "sieve-riddle-revival", "hannibal-source-survival", "cabbage-fairy-film-lineage"})
         row = next(r for r in self.catalog["records"] if r["id"] == RECORD_ID)
         self.assertEqual(row["machine_record"], "https://thehumanrecord.net/cases/hannibal-barca.json")
         self.assertEqual(row["human_view"], "https://thehumanrecord.net/records/hannibal.html")
