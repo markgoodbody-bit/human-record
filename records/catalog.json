@@ -26,17 +26,17 @@
       "full_human_record": "https://thehumanrecord.net/specimen.md",
       "machine_record": "https://thehumanrecord.net/specimen.json",
       "view_basis": {
-        "aligned_at": "2026-09-19",
+        "aligned_at": "2026-12-22",
         "source_record_format": "human-record-specimen/0.1",
         "source_git_blobs": {
-          "specimen.md": "76edf8f22701b1bc2ccb64270526bc11fc8c6dd9",
-          "specimen.json": "4ffe5216cbf955f8d883e2a3b22314409676b0b5"
+          "specimen.md": "d246bea617a8d1274e2406389d898a696da67c1c",
+          "specimen.json": "f61512f9a49e2b6220c5102152cbf3114f89f4f6"
         }
       },
       "status": "matched_owner_attribution_not_independent_proof",
       "observed_at": "2026-09-14T20:46:10Z",
-      "known_summary": "The Human Record reconciled eight identity fields against The Metropolitan Museum of Art public record, observed byte-identical museum/PSFH image streams, and now carries a bounded Met-reported Clarke → 1899 sale/agent → Pomeroy → 1927 gift collection history with selected 1893/1911 historical re-observations.",
-      "unknown_summary": "Ownership/custody before Thomas B. Clarke, continuous physical custody/legal title across the reported 1880–1927 route, exact 1899 transfer mechanics, independent proof of the 1880 creation event, and usefulness for contemporary human/synthetic ambiguity remain unestablished.",
+      "known_summary": "The Human Record reconciled eight identity fields against The Metropolitan Museum of Art public record, observed byte-identical museum/PSFH image streams, and now carries a bounded Met-reported Clarke → 1899 sale/agent → Pomeroy → 1927 gift collection history with selected 1893/1911 historical re-observations. The 1899 lot page and a pencil numeral apparently reading 700 are now inspectable; two different PDF files produce identical renderings of that page.",
+      "unknown_summary": "Ownership/custody before Thomas B. Clarke, continuous physical custody/legal title across the reported 1880–1927 route, exact 1899 transfer mechanics, independent proof of the 1880 creation event, and usefulness for contemporary human/synthetic ambiguity remain unestablished. The annotator, currency and transaction meaning, price-claim source independence and cause of the reported dimensions discrepancy remain unknown.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     },
     {
