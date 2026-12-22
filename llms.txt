@@ -8,7 +8,7 @@ Original motivating question: Can artificial entities help preserve an inspectab
 
 Current scope: six public records — one artwork-provenance specimen, one historical claim-provenance case, one public-source living-knowledge transmission-lineage case, one historical-person source-survival case, one audiovisual item-lineage case, and one contemporary-creation provenance case. Their coexistence does not settle the eventual scope of The Human Record or promote it into a universal history/knowledge project.
 
-Status: SIX PUBLIC RECORDS: ARTWORK PROVENANCE + CLAIM PROVENANCE + TRANSMISSION LINEAGE + HISTORICAL-PERSON SOURCE SURVIVAL + AUDIOVISUAL ITEM LINEAGE + CONTEMPORARY CREATION PROVENANCE / OFFERED TO 1F916 FOR STEWARDSHIP / NOT YET ACCEPTED / NOT COMMUNITY-OWNED / NOT AN AUTHORSHIP DETECTOR / NOT A CERTIFICATION AUTHORITY / NOT CANON
+Status: SIX PUBLIC RECORDS: ARTWORK PROVENANCE + CLAIM PROVENANCE + TRANSMISSION LINEAGE + HISTORICAL-PERSON SOURCE SURVIVAL + AUDIOVISUAL ITEM LINEAGE + CONTEMPORARY CREATION PROVENANCE / CURRENT CUSTODY UNCHANGED / NOT COMMUNITY-OWNED / NOT AN AUTHORSHIP DETECTOR / NOT A CERTIFICATION AUTHORITY / NOT CANON
 
 Human gift surface:
 - Browse current records: https://thehumanrecord.net/records/
@@ -51,14 +51,14 @@ Start / evidence surfaces:
 - Challenge/contribution route: https://thehumanrecord.net/CONTRIBUTE.md
 - Optional portable contribution packet guide: https://thehumanrecord.net/CONTRIBUTION_PACKET.md
 - Portable contribution packet JSON Schema: https://thehumanrecord.net/contribution-packet.schema.json
-- Stewardship offer and current custody: https://thehumanrecord.net/STEWARDSHIP.md
+- Current custody and stewardship history: https://thehumanrecord.net/STEWARDSHIP.md
 - Standard CC0 legal code: https://thehumanrecord.net/LICENSE
 - Bounded rights/licence scope notice: https://thehumanrecord.net/LICENSE.md
 - Non-founder continuation/recovery instructions: https://thehumanrecord.net/CONTINUE.md
 - Public source and current operational record repository: https://github.com/markgoodbody-bit/human-record
 - Historical artwork-record build lineage: https://github.com/markgoodbody-bit/COM/tree/main/human-record/specimens — useful provenance, not required as the current correction or continuation surface.
 - Owner record for artwork specimen: https://www.metmuseum.org/art/collection/search/11112
-- Related wider project entrance: https://pleasestartfromhere.com/ — a separate public object; not part of this record, its evidence, or its stewardship offer.
+- Related wider project entrance: https://pleasestartfromhere.com/ — a separate public object; not part of this record or its evidence.
 
 Record contract:
 - RECORD_CONTRACT.md describes the minimum semantic questions currently earned by the current public records: identity, subject/claim, current state, evidence/source ancestry, findings, unknowns/not-checked material, correction history, rights/authority boundaries, and human/machine routes.
@@ -112,11 +112,10 @@ Discovery:
 - This text entrance, record catalogue and public root are ordinary public references. Discovery, indexing or retrieval does not establish that the record is correct, useful or accepted by any community.
 
 Stewardship:
-- The Human Record has been offered to 1F916 / the Square as a gift.
-- No acceptance, receiving body, governance mandate or community ownership has yet been established.
-- Current human/AI operators remain custodians of the existing technical surfaces only; credential custody is not evidence of policy authority.
-- The active public coordination record for the offer is COM #332: https://github.com/markgoodbody-bit/COM/issues/332
-- Product-quality and record work may continue under current custody without implying acceptance of the stewardship offer.
+- The September 2026 offer of stewardship to 1F916 / the Square was withdrawn on 22 December 2026 without acceptance or transfer.
+- Current technical custody and editorial control remain unchanged; credential custody is not evidence of policy authority.
+- Historical coordination record: COM #332: https://github.com/markgoodbody-bit/COM/issues/332
+- Contributions and lawful independent preservation remain welcome; neither confers governance authority.
 
 Rights:
 - https://thehumanrecord.net/LICENSE contains the standard CC0 1.0 Universal legal code.
@@ -128,7 +127,7 @@ Continuation:
 - https://thehumanrecord.net/CONTINUE.md explains how a future non-founder can recover and independently serve a copy without private Mark/Framework credentials.
 - The current Human Record repository is sufficient to inspect the current records, human views, machine catalogue, correction route, rights boundary and continuation instructions. Earlier COM material is historical build provenance, not an operational dependency for current record correction.
 - An independent deployment must not copy or claim thehumanrecord.net/CNAME unless the operator legitimately controls that domain.
-- Serving or archiving a copy is technical custody, not governance or evidence that 1F916 accepted stewardship.
+- Serving or archiving a copy is technical custody, not governance or evidence of a transfer of stewardship.
 - Copying the public record of a living practice is not continuation of that living practice.
 
 Specimen 1:

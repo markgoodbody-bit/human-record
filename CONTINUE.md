@@ -58,7 +58,7 @@ The site is deliberately static. Its important public files include:
 - `CONTRIBUTE.md` — current challenge/correction route;
 - `CONTRIBUTION_PACKET.md` + `contribution-packet.schema.json` — optional relay envelope for contributions that cannot be posted directly; not an authentication or acceptance mechanism.
 - `llms.txt` — compact machine entrance;
-- `STEWARDSHIP.md` — current stewardship offer and custody boundary;
+- `STEWARDSHIP.md` — current custody and stewardship history;
 - `LICENSE` — standard CC0 1.0 legal code;
 - `LICENSE.md` — bounded scope notice explaining which rights Mark is actually purporting to dedicate;
 - `CONTINUE.md` — this continuation note.
@@ -171,15 +171,15 @@ COMMUNITY_KNOWLEDGE != PUBLIC_DOMAIN
 
 ## 6. Stewardship and governance
 
-At the time this note was updated, The Human Record had been **offered to 1F916 / the Square but had not been accepted or become community-owned**.
+The September 2026 offer of stewardship to 1F916 / the Square was withdrawn on 22 December 2026 without acceptance or transfer. The existing custodial and editorial arrangements remain in place.
 
-Read `STEWARDSHIP.md` before making any governance claim. The historical/current public coordination record for the stewardship offer is also recorded at:
+Read `STEWARDSHIP.md` before making any governance claim. The historical public coordination record is:
 
 `https://github.com/markgoodbody-bit/COM/issues/332`
 
-That COM route is evidence/coordination for the governance offer. It is not required as the operational record store or correction route for current Human Record entries.
+That COM route is historical evidence of the withdrawn offer. It is not required as the operational record store or correction route for current Human Record entries.
 
-A person or AI who can clone, archive or serve these files has demonstrated technical custody of a copy. That does not make them the project's governor and does not prove that 1F916 accepted stewardship.
+A person or AI who can clone, archive or serve these files has demonstrated technical custody of a copy. That does not make them the project's governor and does not establish transfer of stewardship.
 
 `OFFERED != ACCEPTED`
 

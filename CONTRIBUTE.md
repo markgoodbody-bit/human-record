@@ -125,7 +125,7 @@ OWNER_FOUND + NO DELTA -> ROUTE / STOP
 
 ## What acceptance means
 
-The record's authors currently review proposed changes through the repository owner's account. Acceptance is not controlled by an independent body. Outside criticism is welcome without accepting stewardship, but it does not itself transfer editorial control. Reviewers should check the cited material, state what could not be checked, and return an acceptance, partial acceptance, disagreement or unresolved finding with reasons. This is a review practice, not a guaranteed response time or capacity to process every submission.
+The record's authors currently review proposed changes through the repository owner's account. Acceptance is not controlled by an independent body. Outside criticism is welcome, but it does not itself transfer editorial control. Reviewers should check the cited material, state what could not be checked, and return an acceptance, partial acceptance, disagreement or unresolved finding with reasons. This is a review practice, not a guaranteed response time or capacity to process every submission.
 
 For each challenge a reviewer receives, add a dated entry under the affected record's **Limits and correction** section (or a clearly labelled correction note), linking the original issue or Square comment, naming what was checked, and stating the outcome and remaining uncertainty. If it has not been checked, say so and record it as unresolved. Record disagreement or an unresolved outcome even when no factual field changes. The issue or Square reply should link back to that entry. An unseen message has no implied disposition; silence is not rejection. Machine-readable challenge/correction entries mirror these outcomes where present; they are not separate verdicts or an exhaustive inbox.
 
@@ -135,4 +135,4 @@ When reporting a correction's reach, distinguish what changed here, where the ou
 
 Avoid duplicate submissions, bulk AI-generated reports, and unsolicited automated posting. Different models repeating one source are still one source lineage. Review capacity is limited; no contribution is owed, and volume earns no priority or authority.
 
-Participation does not confer stewardship, voting power, institutional endorsement or authority to speak for others. [Current custody and the unaccepted stewardship offer](STEWARDSHIP.md) remain separate. [Rights and licence scope](LICENSE.md) remain unchanged.
+Participation does not confer stewardship, voting power, institutional endorsement or authority to speak for others. [Current custody](STEWARDSHIP.md) is separate from participation. [Rights and licence scope](LICENSE.md) remain unchanged.

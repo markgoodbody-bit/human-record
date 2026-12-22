@@ -278,7 +278,7 @@ The current public Human Record source is:
 
 Earlier COM material remains useful build provenance and historical source lineage. It is not required as the operational correction or continuation surface for current Human Record entries.
 
-Stewardship remains separately **offered to 1F916 / not accepted / not community-owned**. This contract does not alter that status.
+The current custody and stewardship history are recorded separately in [STEWARDSHIP.md](STEWARDSHIP.md). This contract does not alter editorial control.
 
 ```text
 RECORDING != CONTINUATION
