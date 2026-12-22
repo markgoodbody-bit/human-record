@@ -1419,6 +1419,23 @@
           "notes": [
             "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
           ]
+        },
+        {
+          "id": "thr:observation:8ee965f9-0e10-4971-8c28-1e319d493b9b",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "bba9ab3eb4f5a1f477b5ceace207ae507288e6120fa48916c00be5c8380a5895"
+          },
+          "scope": "The recollection excerpt is followed by a list including Sage-femme de première classe separately; no closing quotation mark in the displayed excerpt establishes whether that list is Guy’s or the catalogue editor’s. This is a possible contrary indication, not a resolved memoir quotation.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct public HTML HTTP 200 (163,045 bytes); text checked after CC’s independent source review.",
+            "Original historical documents, film carriers and rights not authenticated."
+          ]
         }
       ],
       "relations": [],
@@ -1530,6 +1547,23 @@
           "notes": [
             "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
           ]
+        },
+        {
+          "id": "thr:observation:d5dbc7e2-417d-498a-a4e4-d75d51e5a3ef",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "f5ef74925c43dae4f4ff8a8cb7f7d4997f2687f69464057b1e1e8c85a143acdf"
+          },
+          "scope": "Section 3 lists six 1902 screenings also listed on the GRIMH item 626 page: Guadeloupe (1 February), Port-au-Prince (15 April), Nancy (22 April), Madrid (23 June), Burgos (17 November) and Paris (30 December). All six are marked with an asterisk here; no key located for that mark. No independent carrier identity.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct public HTML HTTP 200 (41,331 bytes); text checked after CC’s independent source review.",
+            "Original historical documents, film carriers and rights not authenticated."
+          ]
         }
       ],
       "relations": [
@@ -1571,6 +1605,23 @@
           "observer": "Framework Dot",
           "notes": [
             "Public text/index inspected; physical carrier, original records and film frames not checked unless explicitly identified. No source bytes preserved or rights grant claimed."
+          ]
+        },
+        {
+          "id": "thr:observation:f30bda4a-0bf5-412a-b226-111c5f885949",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "376baa2c5800842a6b0355bbaa5c3ac449ea65b76d51f82eac5a8534eec2d4e0"
+          },
+          "scope": "Jean-Claude Seguin’s research page, updated 14 May 2025, concludes that Guy’s remembered film is the 1902 Sage-femme de première classe, based on a comparison of her 1953 account and a photograph published in February 1955 (La Technique cinématographique, no. 151, p. 67) with costumes and setting. He places filming in late winter or early spring 1902. Guy’s 1954 letter says a photograph was taken afterwards; it is not established here that it is the same photograph. The page also quotes her memoir (1976, pp. 62–63) reporting that the Cinémathèque française held the negative of the film she called her first; this is a historical testimony and leads to an archive, not a current verified catalogue or carrier identification. The title La Fée aux choux is reported as also used for the 1902 item.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct public HTML HTTP 200 (417,264 bytes); text checked after CC’s independent source review.",
+            "Original historical documents, film carriers and rights not authenticated."
           ]
         }
       ],
@@ -1820,6 +1871,10 @@
         {
           "type": "same_institutional_owner",
           "target": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f867d47d-1b26-47b1-bcdf-44ae4ea56069"
         }
       ],
       "preservation": {
@@ -1869,6 +1924,10 @@
         {
           "type": "same_institutional_owner",
           "target": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f867d47d-1b26-47b1-bcdf-44ae4ea56069"
         }
       ],
       "preservation": {
@@ -2090,6 +2149,10 @@
         {
           "type": "same_institutional_owner",
           "target": "thr:source:4c65f6d9-b989-4d91-b724-e9de2424f5c7"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f867d47d-1b26-47b1-bcdf-44ae4ea56069"
         }
       ],
       "preservation": {
@@ -2144,6 +2207,293 @@
       },
       "used_by_records": [
         "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:ff5ac71b-cddb-43d0-8e35-b07d5c73bde2",
+      "kind": "public_creator_or_contest_record",
+      "title": "F L A M I N G O N E — 21st Annual contest, Natural World",
+      "publisher": "Smithsonian Magazine Photo Contest",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://photocontest.smithsonianmag.com/photocontest/detail/f-l-a-m-i-n-g-o-n-e/",
+          "status": "public_source_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:8c5a6ddf-7924-48ef-bf38-9ffc022aaf65",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "ccdef29d149599fc74418fd3d4098cd62aa7635273498ed005165bde81cefc81"
+          },
+          "scope": "The entry credits Miles Astray and shows November 2023 upload, November 2022 capture, Aruba and Nikon D750. These are displayed fields. Who supplied or authenticated them and first public presentation are not established. The current page is not a pre-June-2024 archive capture. No prize/finalist claim.",
+          "observer": "Framework Dot",
+          "notes": [
+            "direct public HTML HTTP 200; Photo Detail inspected",
+            "No independent original-camera validation or copy permission established."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:2c53b4ab-caef-4097-8d2a-077b915a62a3"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:2c53b4ab-caef-4097-8d2a-077b915a62a3",
+      "kind": "public_creator_or_contest_record",
+      "title": "View This Year’s 60 Stunning Finalists From the Smithsonian Magazine Photo Contest",
+      "publisher": "Smithsonian Magazine",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.smithsonianmag.com/arts-culture/view-the-finalists-of-the-21st-smithsonian-magazine-photo-contest-180983941/",
+          "status": "public_source_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:562a801e-7093-48f3-beec-2d6377b48745",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": null,
+          "scope": "Dates the 21st annual contest finalist announcement to March 2024. No title/credit for Flamingone is identified in the checked finalist announcement. This dates the contest phase, not the item’s first public appearance.",
+          "observer": "Framework Dot",
+          "notes": [
+            "public web text retrieval",
+            "No independent original-camera validation or copy permission established."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:ff5ac71b-cddb-43d0-8e35-b07d5c73bde2"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:a15135e9-e6a4-4515-b3e2-16918e3f3174",
+      "kind": "public_creator_or_contest_record",
+      "title": "KAAF Photo Contest 2023 — Creative Photography Section, printed page 88 (PDF p.89); finalists (PDF p.109)",
+      "publisher": "KAAF Photo Contest",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://kaafphoto.ir/dl/KAAF%20Photo%20Contest%202023.pdf#page=89",
+          "status": "public_source_inspected"
+        },
+        {
+          "scheme": "url",
+          "value": "https://kaafphoto.ir/dl/KAAF%20Photo%20Contest%202023.pdf#page=109",
+          "status": "public_pdf_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:36a9206d-1743-451d-9ae0-1e88ad52072c",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "620657f8e6e312a536de273d8606af0167956cf03a4ec759c37f28c402868b3c"
+          },
+          "scope": "Official-host PDF p.89 visually depicts a pink flamingo with its head tucked under its body, credited Miles Astray, score 32 (8, 3, 7, 7, 5, 2 from six jurors). PDF p.109 lists him among Creative Photography finalists. The printed entry has no work title; his March 2024 newsletter identifies the work. No honourable-mention claim from the catalogue pages checked. Current official PDF metadata and HTTP Last-Modified dates are reported metadata, not authenticated archival time.",
+          "observer": "Framework Dot",
+          "notes": [
+            "direct public PDF HTTP 200 (31,748,315 bytes); pp.89,109 rendered and inspected",
+            "No independent original-camera validation or copy permission established."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:1892ee46-ad8f-4423-b7de-f4eadfcd44b2",
+      "kind": "public_creator_or_contest_record",
+      "title": "KAAF Photo Contest 2023 — creator-hosted copy",
+      "publisher": "Miles Astray (host); KAAF (catalogue issuer)",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/_files/ugd/c396be_e62943fe75364e9c8166f2adb654d16b.pdf#page=89",
+          "status": "public_source_inspected"
+        },
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/_files/ugd/c396be_e62943fe75364e9c8166f2adb654d16b.pdf#page=109",
+          "status": "public_pdf_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:bf84401b-ba4d-482f-9314-006c365492c6",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "08de5781183646d5f99b831355ad7e73529649900ad54c4388979844021cdb7c"
+          },
+          "scope": "The page and finalist list match the relevant contents of the official catalogue on visual inspection, though the compressed PDF bytes differ. Same catalogue, not another judging receipt or independent origin witness. Whole PDFs not compared page-by-page.",
+          "observer": "Framework Dot",
+          "notes": [
+            "direct public PDF HTTP 200 (6,787,232 bytes); pp.89,109 rendered and inspected",
+            "No independent original-camera validation or copy permission established."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "mirrors",
+          "target": "thr:source:a15135e9-e6a4-4515-b3e2-16918e3f3174"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:f867d47d-1b26-47b1-bcdf-44ae4ea56069",
+      "kind": "public_creator_or_contest_record",
+      "title": "Spacious life — featured in the 2023 KAAF Catalogue",
+      "publisher": "Miles Astray",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/news/march-2024",
+          "status": "public_source_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:31ed3f9b-ddbe-42f1-b299-04d7c8578b7c",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": null,
+          "scope": "The March 2024-labelled newsletter identifies Flamingone as the work in the KAAF catalogue and links to the creator-hosted PDF. This is a current view of a dated issue, not a time-stamped archive capture.",
+          "observer": "Framework Dot",
+          "notes": [
+            "public web text retrieval and catalogue link followed",
+            "No independent original-camera validation or copy permission established."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:8dff8130-8ed8-4f21-a1d4-67ab0c276147"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:4c65f6d9-b989-4d91-b724-e9de2424f5c7"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:d3a8dd42-baeb-4bc2-8ea1-ddc90a20be8d",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Gaumont catalogue item 626 — Sage-femme de première classe",
+      "publisher": "GRIMH",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.grimh.org/index.php?option=com_content&view=article&layout=edit&id=4134&Itemid=713&lang=fr",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:4b53d715-f855-4bd3-9493-4cc3c03e8a81",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "a01e8a35c29bb9a3294dd6a8ba278aad3a8798a0aa07dec77db0336c0c85fdeb"
+          },
+          "scope": "Transcribes catalogue descriptions and later Guy recollections for film 626, and lists six 1902 screenings also indexed for item 379 (section 3). Three of those six dates have an asterisk here; all six are asterisked on item 379. No notation key or independent identification of the screened carriers established.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct public HTML HTTP 200 (43,855 bytes); both catalogue lists independently checked after CC review.",
+            "No original carrier or production document inspected."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:cab7e16d-a70e-4bca-8f2f-2141f64cf2d0"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
       ]
     }
   ],

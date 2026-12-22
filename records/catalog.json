@@ -117,16 +117,16 @@
       "machine_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json",
       "view_basis": {
         "aligned_at": "2026-12-22",
-        "source_record_version": "0.1.0",
+        "source_record_version": "0.1.1",
         "source_git_blobs": {
-          "cases/cabbage-fairy-film-lineage.md": "792d9f62de6b7b39946a8431ec1053d050a5faaf",
-          "cases/cabbage-fairy-film-lineage.json": "85694aa5a20bb08404220464ccc2084083688d24"
+          "cases/cabbage-fairy-film-lineage.md": "37452e6c3cbd24bdb0bfcbedd753c7789ddd66d2",
+          "cases/cabbage-fairy-film-lineage.json": "f928f35f22d3c3f5593a04d0cab9087c8c75f640"
         }
       },
       "status": "bounded_catalogue_and_carrier_lineage",
       "recorded_at": "2026-12-22",
-      "known_summary": "A 2023 French programme labels a one-minute DCP 1896; a 2024 Portuguese programme labels a one-minute DCP 1900. The 2020 Bologna catalogue identifies a Swedish restored 1900 item and says titles were added in restoration.",
-      "unknown_summary": "Whether the remembered first film was made in 1896; whether a copy survives; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
+      "known_summary": "A 2023 French programme labels a one-minute DCP 1896; a 2024 Portuguese programme labels a one-minute DCP 1900. The 2020 Bologna catalogue identifies a Swedish restored 1900 item and says titles were added in restoration. GRIMH reports shared historic screening titles and concludes the recollection refers to the 1902 film; THR has not verified that identification.",
+      "unknown_summary": "Whether the remembered first film was made in 1896; whether its negative or other copy survives and under what carrier identity; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
       "strongest_owner": "Film archives and specialist film historians for carrier custody and attribution.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     },
@@ -139,16 +139,16 @@
       "machine_record": "https://thehumanrecord.net/cases/flamingone-competition-provenance.json",
       "view_basis": {
         "aligned_at": "2026-12-22",
-        "source_record_version": "0.1.0",
+        "source_record_version": "0.1.1",
         "source_git_blobs": {
-          "cases/flamingone-competition-provenance.md": "e1d671c96495ff1318469c9367390c18adfe0074",
-          "cases/flamingone-competition-provenance.json": "12dcb13b1dfb11060b93367dfaf7e667d4256f43"
+          "cases/flamingone-competition-provenance.md": "0bddaf625cc7902fb1b8045dfe08537bbd853e99",
+          "cases/flamingone-competition-provenance.json": "4c968c20733155a9f4e15a2aa40d1cf9a1c4b7e1"
         }
       },
       "status": "bounded_creator_and_contest_lineage",
       "recorded_at": "2026-12-22",
-      "known_summary": "1839 Awards confirms the 2024 AI-category awards and subsequent disqualification. The 2025 Comedy Wildlife gallery lists the work as a finalist; Nikon’s dated 2025 guide says originals would be requested from finalists.",
-      "unknown_summary": "Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independent pre-contest timestamp.",
+      "known_summary": "1839 Awards confirms the 2024 AI-category awards and subsequent disqualification. The 2025 Comedy Wildlife gallery lists the work as a finalist; Nikon’s dated 2025 guide says originals would be requested from finalists. Smithsonian’s current page reports a November 2023 submission; KAAF’s 2023 catalogue shows the image and finalist credit.",
+      "unknown_summary": "Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independently archived pre-contest public timestamp.",
       "strongest_owner": "Creator and competition owners for source custody and adjudication, specialist content-provenance standards for credentials.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     }
