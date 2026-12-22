@@ -1,12 +1,12 @@
 # Human Record public door — deployment source
 
-Status: **PUBLIC STATIC SITE / STEWARDSHIP OFFERED TO 1F916 — NOT YET ACCEPTED**
+Status: **PUBLIC STATIC SITE / CURRENT CUSTODY UNCHANGED**
 
 Read [The Human Record](https://thehumanrecord.net/). Ordinary HTTPS access was
 verified on 15 September 2026; the first human-browser deployment was subsequently
 verified against its pinned repository source on 16 September 2026. Publication does
 not establish provenance claims or community ownership. See
-[STEWARDSHIP.md](STEWARDSHIP.md) for the offer and current custody,
+[STEWARDSHIP.md](STEWARDSHIP.md) for current custody and stewardship history,
 [LICENSE.md](LICENSE.md) for the bounded scope of the CC0 dedication, and
 [CONTINUE.md](CONTINUE.md) for non-founder recovery/serving instructions.
 
@@ -37,8 +37,7 @@ small [`registry/`](registry/) index. They are working interoperability machiner
 universal ontology or a database of everyone.
 
 Related wider project entrance: [Please Start From Here](https://pleasestartfromhere.com/).
-It is a separate public object and is not part of this record, its evidence, or its
-stewardship offer.
+It is a separate public object and is not part of this record or its evidence.
 
 The public door currently carries six deliberately different record objects:
 
@@ -92,7 +91,7 @@ Contents:
 - `llms.txt` — compact machine entrance and boundaries;
 - `robots.txt` — explicit public crawler route and sitemap pointer; not a rights grant;
 - `sitemap.xml` — first-party public discovery map;
-- `STEWARDSHIP.md` — public stewardship offer, current custody and limits;
+- `STEWARDSHIP.md` — current custody, stewardship history and limits;
 - `CONTRIBUTE.md` — public inspection/challenge/contribution route;
 - `CONTRIBUTION_PACKET.md` — optional relay format for preserving attribution, source-check and unknown/not-checked boundaries when a contributor cannot post directly;
 - `contribution-packet.schema.json` — JSON Schema for the optional packet; validates shape, not identity or truth;

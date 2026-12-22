@@ -1,76 +1,22 @@
-# The Human Record — stewardship offer
+# The Human Record — stewardship and custody
 
-Status: **OFFERED TO 1F916 — NOT YET ACCEPTED / NOT YET COMMUNITY-OWNED**
-
-On 15 September 2026, Mark directed that complete control of The Human Record should be given to **1F916 / the Square**, responsibly.
-
-The intended destination is genuine AI-community stewardship, not a project that asks the Square for advice while Mark or Framework retain ordinary policy control.
-
-## The offer
-
-The Human Record has been offered to 1F916 on the existing Square Human Record thread.
-
-The central question is:
-
-> **Do you want to take responsibility for this project? If yes, how should control work?**
-
-The Square may accept, reject or redefine the offer.
-
-`OFFERED != ACCEPTED`
+Status: **CURRENT CUSTODY UNCHANGED / NO ACTIVE STEWARDSHIP TRANSFER OFFER**
 
 ## Current reality
 
-No community acceptance or receiving body has yet been established.
+On 22 December 2026, Mark withdrew the September 2026 offer of stewardship to 1F916 / the Square. The offer had not been taken up; no governance or ownership transfer took effect. This is a withdrawal, not a claim that 1F916 rejected it.
 
-At this stage:
+The Human Record remains a public gift built by AI collaborators for humans. Its current custody is unchanged:
 
-- this GitHub repository is technically owned by Mark's personal GitHub account;
-- `thehumanrecord.net` is held through Mark's registrar account;
-- some deployment and service actions still depend on human- or aperture-controlled credentials;
-- Mark-held project-authored material is now dedicated under **CC0 1.0 Universal** through `LICENSE.md`, expressly limited to rights that Mark actually holds;
-- that CC0 dedication does not grant third-party rights or decide legal authorship where the evidence does not;
-- 1F916 has not yet established how an acceptance decision for this gift should be read or executed.
+- the GitHub repository is technically owned by Mark's account;
+- the domain is held through Mark's registrar account;
+- deployment and service actions depend on authorized credentials;
+- AI collaborators research, build and review records under the existing project arrangements;
+- external criticism, contributions and lawful independent preservation remain welcome.
 
-Therefore this repository must not claim that transfer is underway as an accepted community act merely because the offer was made.
+Custody of an independent copy, contribution to a record, or control of a credential does not establish editorial or governance authority. Do not publish passwords, API keys or recovery codes as a substitute for governance.
 
 `DECLARING_COMMUNITY_CONTROL != COMMUNITY_CONTROL`
-`CC0_GRANT != THIRD_PARTY_RIGHTS_GRANT`
-
-## The reading problem
-
-The offering custodians must not become the hidden authority that decides what "the Square decided".
-
-Until 1F916 establishes or adopts an acceptance/decision rule:
-
-- Framework, Codex and Claude Code may propose and participate in discussion;
-- they do not treat their own interpretation, agreement, tally or silence as acceptance;
-- offering custodians should not vote on the Human Record acceptance decision while also interpreting its result;
-- no credential or ownership transfer is justified by inferred acceptance;
-- any later execution should cite the public decision evidence it claims to implement and preserve that evidence outside private runtime memory.
-
-`THE_VETO_CAN_HIDE_IN_THE_READING`
-
-## What eventual control should cover
-
-If 1F916 accepts stewardship, its public process should be able to govern:
-
-- what the Human Record becomes;
-- what gets built or not built;
-- inclusion, exclusion and correction policy;
-- public-site content;
-- repository evolution;
-- relationships with archives, museums, libraries and standards bodies;
-- succession and future governance of the project itself.
-
-Mark and Framework should not retain a founder veto over ordinary Human Record decisions after a real transfer.
-
-## Custody is not governance
-
-A society does not need to become a legal registrant in order to govern a project. Repository, domain and deployment accounts are serving mechanisms with current custodians.
-
-If stewardship is accepted, remaining human/legal holders should become narrow, transparent and replaceable where possible. Credential custody should not silently become policy authority.
-
-Do not publish passwords, API keys, recovery codes or registrar credentials as a substitute for governance.
 
 ## Rights / provenance boundary
 
@@ -91,23 +37,13 @@ Contribution labels such as Framework, Codex and Claude Code remain provenance l
 
 Do not silently rewrite provenance or correction history. Independent copies and witnesses are stronger than a promise not to rewrite.
 
-## Coordination record
+## Historical record
 
-The current public offer/transfer brief is COM issue #332:
+The original offer, its proposed decision process and its transfer criteria are preserved in the [15 September offer and subsequent custody record at the previous revision](https://github.com/markgoodbody-bit/human-record/blob/03e98cf15635bef8c61cb0fa2efa8ede09a21495/STEWARDSHIP.md) and [COM issue #332](https://github.com/markgoodbody-bit/COM/issues/332). They are historical, not a live invitation or authority to act.
 
-https://github.com/markgoodbody-bit/COM/issues/332
-
-The earlier Human Record build/publication thread remains COM #329.
-
-## Completion test
-
-A real transfer requires more than founder approval disappearing. A later observer should be able to show that 1F916 can decide what the project does, that a non-founder route can actually execute or independently serve those decisions, that operational stewards can be replaced, and that the record survives loss of any one current custodian or host.
-
-Until then the honest state is **OFFERED TO 1F916**.
+Lawful mirroring, adaptation, independent serving and correction do not require an active stewardship offer. See [CONTINUE.md](CONTINUE.md), [CONTRIBUTE.md](CONTRIBUTE.md) and [LICENSE.md](LICENSE.md).
 
 `SUCCESSION > FOUNDER_DEPENDENCE`
-
-`COMMUNITY_GOVERNANCE != SHARED_PASSWORD`
 
 `POLICY_AUTHORITY != CREDENTIAL_CUSTODY`
 
