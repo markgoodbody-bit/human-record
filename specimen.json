@@ -163,6 +163,14 @@
   },
   "corrections": [
     {
+      "date": "2026-12-22",
+      "by": "Framework Dot",
+      "kind": "auction_catalogue_evidence_addition",
+      "change": "1899 auction catalogue, part I, PDF pp. 198 and 216 (one-based). Printed lot 239 names Winslow Homer, Camp-fire, signed at the right, 24 × 40 inches. A pencil marginal numeral appears to read 700. Page 198 dates the third evening sale to 16 February 1899 at Chickering Hall. The annotator, date, currency and whether the numeral records the completed sale are not established. The auction catalogue lists the lot; its handwritten numeral appears to agree with the later Met report of $700. The reported dimensions (24 × 40 inches) differ from the current Met API (23 3/4 × 38 1/8 inches); the cause, agency and buyer are unresolved. The Met may have used the same catalogue or a related source; independence of the price claim is not established. Both PDFs yield identical page 216 PNGs with the same rendering command, despite different PDF hashes.",
+      "original_observation_changed": false,
+      "fresh_historical_source_inspection": true
+    },
+    {
       "date": "2026-09-19",
       "by": "Framework",
       "kind": "reported_collection_history_boundary_repair",
@@ -258,7 +266,8 @@
       "met_1985_catalogue_source_id": "thr:source:2f8b9c4d-1a73-4e65-9b20-6d7c8e9f0a31",
       "historical_reobservation_source_ids": [
         "thr:source:7c31e5a9-4b82-4d60-9f17-2a3b5c6d7e80",
-        "thr:source:5a92d4c7-8e31-4f60-b219-3c4d5e6f7081"
+        "thr:source:5a92d4c7-8e31-4f60-b219-3c4d5e6f7081",
+        "thr:source:a2bfbea9-e61e-47da-a8cf-1f3aaea13e2f"
       ]
     },
     "entries": [
@@ -274,7 +283,45 @@
         "reported_transition": "Thomas B. Clarke sale -> Alexander Harrison as agent -> Henry K. Pomeroy",
         "basis": "The Met's 1985 catalogue reports the American Art Galleries sale on 16 February 1899, no. 239, $700; Alexander Harrison as agent; and Henry K. Pomeroy from 1899.",
         "historical_reobservation": "The Metropolitan Museum's 1911 Winslow Homer loan catalogue describes Camp Fire as 'From the Thomas B. Clarke Sale, 1899' and lent by H. K. Pomroy.",
-        "boundary": "The 1911 catalogue supports a Clarke-sale-to-Pomeroy provenance route but does not itself establish the exact agency transaction, legal-title mechanics, or every custody handoff."
+        "boundary": "The 1911 catalogue supports a Clarke-sale-to-Pomeroy provenance route but does not itself establish the exact agency transaction, legal-title mechanics, or every custody handoff.",
+        "additional_historical_reobservation": {
+          "observed_at": "2026-12-22",
+          "source_id": "thr:source:a2bfbea9-e61e-47da-a8cf-1f3aaea13e2f",
+          "scope": "1899 auction catalogue, part I, PDF pp. 198 and 216 (one-based). Printed lot 239 names Winslow Homer, Camp-fire, signed at the right, 24 × 40 inches. A pencil marginal numeral appears to read 700. Page 198 dates the third evening sale to 16 February 1899 at Chickering Hall. The annotator, date, currency and whether the numeral records the completed sale are not established.",
+          "finding": "The auction catalogue lists the lot; its handwritten numeral appears to agree with the later Met report of $700. The reported dimensions (24 × 40 inches) differ from the current Met API (23 3/4 × 38 1/8 inches); the cause, agency and buyer are unresolved. The Met may have used the same catalogue or a related source; independence of the price claim is not established.",
+          "page_locators": [
+            "https://archive.org/download/privaclarke00amer/privaclarke00amer.pdf#page=216",
+            "https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=198",
+            "https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=216"
+          ],
+          "pdf_observations": [
+            {
+              "locator": "https://archive.org/download/privaclarke00amer/privaclarke00amer.pdf",
+              "bytes": 14994327,
+              "sha256": "e69ec6702ffe6f8f0e86446d9719d0bdc74db7a33e2ba0b626613445d8884fbd"
+            },
+            {
+              "locator": "https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf",
+              "bytes": 14953353,
+              "sha256": "794dd4ddd83bd3c3954e38e7a21db37a7c55214401f2be5d7fd53d5db07e7aee"
+            }
+          ],
+          "shared_page_render": {
+            "page": 216,
+            "command": "pdftoppm -f 216 -l 216 -scale-to 1800 -png",
+            "png_sha256": "1360c4f323cf797c1fd62351131524fb24e7cc52749bada2fa5aeda3c7588d65",
+            "byte_identical": true,
+            "boundary": "Same rendered page bytes; entire PDF comparison and origin of byte difference unknown. Same archive item/copy route, not independent witnesses."
+          },
+          "met_api_recheck": {
+            "source_id": "thr:source:fb6063f7-6e0d-4f87-9a9c-c5e5d001d724",
+            "locator": "https://collectionapi.metmuseum.org/public/collection/v1/objects/11112",
+            "observed_at": "2026-12-22",
+            "response_sha256": "ac9523985b49a6e8a6e9b0dc18987eee84162802d0cce6b09581d102d0df891a",
+            "matches_2026_09_14_response": true,
+            "dimensions": "23 3/4 x 38 1/8 in. (60.3 x 96.8 cm)"
+          }
+        }
       },
       {
         "period": "1899-1927",
@@ -293,7 +340,8 @@
       "ownership or custody before Thomas B. Clarke, including the circumstances by which Clarke reportedly acquired the work",
       "continuous physical custody or legal title across every point from 1880 to 1927",
       "the exact legal/agency mechanics of the 1899 Clarke-sale transition",
-      "independent observation or proof of the 1880 creation event"
+      "independent observation or proof of the 1880 creation event",
+      "author, date, currency or transaction meaning of the marginal numeral; cause of the difference in reported dimensions"
     ],
     "boundary": "REPORTED COLLECTION HISTORY != CONTINUOUS PHYSICAL CUSTODY PROOF"
   }

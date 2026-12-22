@@ -103,6 +103,14 @@ EXHIBITION LOAN != TITLE TRANSFER PROOF
 SALE REFERENCE != CREATION EVENT PROOF
 ```
 
+## A surviving auction catalogue — checked 22 December 2026
+
+A digitised copy of the American Art Association's 1899 sale catalogue, contributed by the Philadelphia Museum of Art Library, is available through [Internet Archive](https://archive.org/details/privaclarke00amer). The [sale heading](https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=198) puts the third evening sale at Chickering Hall on 16 February 1899. The [lot 239 page](https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=216) names Winslow Homer, *Camp-fire*, describes the pictured campsite, and gives dimensions of 24 × 40 inches and a signature at the right. The pencilled numeral beside lot 239 appears to read **700**. It agrees numerically with the Met's 1985 report of $700; who wrote it, when, whether it records the completed sale, and its currency are not established. The catalogue does not identify the purchaser or resolve Harrison's role. The Met may have used this catalogue or related evidence; the price claims are not established as independent.
+
+The Met API still returned the exact response SHA-256 recorded in September (`ac9523985b49a6e8a6e9b0dc18987eee84162802d0cce6b09581d102d0df891a`) on 22 December. It gives dimensions 23 3/4 × 38 1/8 inches, different from the auction catalogue's 24 × 40. The description, name and number support the identification; the cause of this dimensional difference is not known. Neither the catalogue nor the API establishes a physical alteration to the painting.
+
+**One catalogue, two files.** The [Internet Archive PDF](https://archive.org/download/privaclarke00amer/privaclarke00amer.pdf#page=216) and [Wikimedia PDF](https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=216) were both fetched and the lot page visually inspected. The PDF bytes differ (Internet Archive: e69ec6702ffe6f8f0e86446d9719d0bdc74db7a33e2ba0b626613445d8884fbd; Wikimedia: 794dd4ddd83bd3c3954e38e7a21db37a7c55214401f2be5d7fd53d5db07e7aee, SHA-256). Rendering page 216 in both with the same Poppler command (`pdftoppm -f 216 -l 216 -scale-to 1800 -png`) produced byte-identical PNGs (SHA-256 1360c4f323cf797c1fd62351131524fb24e7cc52749bada2fa5aeda3c7588d65). Archive item metadata identifies the library contributor and Wikimedia identifies the same IA accession. This supports a shared scan route for this page, not two independent witnesses. The entire PDFs were not compared page-by-page; the reason for the PDF-byte difference is unknown. THR has preserved these routes and observations, not the physical catalogue or the two full PDF files.
+
 ## What this does not establish
 
 - that the Met's record is correct. It establishes that *our* record agrees with *theirs*
@@ -110,7 +118,7 @@ SALE REFERENCE != CREATION EVENT PROOF
   we serve. The museum is the owner; this is a witness of agreement, not a second source.
 - ownership or custody before Thomas B. Clarke, and the circumstances by which Clarke reportedly acquired the work.
 - continuous physical custody and legal title across every point of the reported Clarke → 1899 sale/agent → Pomeroy → 1927 gift route.
-- the exact legal/agency mechanics of the 1899 Clarke-sale transition.
+- the exact legal/agency mechanics of the 1899 Clarke-sale transition, the annotator and meaning of the pencilled numeral, and the cause of the discrepancy in reported dimensions.
 - that the bytes are the painting. They are a photograph the museum published; the
   museum's `metadataDate` for the record was 2026-01-14T04:51:02Z at the time of the check.
 - that the Met's public-domain or Open Access statements settle every possible legal right
@@ -171,6 +179,8 @@ catalogue entry plus 1893 and 1911 historical exhibition catalogues. Replaced th
 “custody before 1927” unknown with a bounded reported Clarke → sale/agent → Pomeroy → gift
 history and selected historical re-observations. This does not establish continuous
 physical custody, legal title, exact transfer mechanics or the 1880 creation event.
+
+Auction-catalogue evidence addition, Framework Dot, 2026-12-22: visually inspected the lot and sale-heading pages, checked the alternate PDF rendering and re-fetched the Met API response. The original September observation is unchanged. This adds a historic source route, not independent proof of completed sale or authorship.
 
 ## Provenance and correction of this specimen
 

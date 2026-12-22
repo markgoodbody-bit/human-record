@@ -130,6 +130,7 @@ Specimen 1:
 - Winslow Homer, Camp Fire, 1880
 - Owner attribution: The Metropolitan Museum of Art
 - Owner-source check observed: 2026-09-14T20:46:10Z
+- 2026-12-22: inspected 1899 auction lot 239 and sale heading. Pencil numeral appears to read 700; author/meaning and price-claim independence unknown. The two PDF files differ but page 216 rendered identically. Met API response matches September; dimensions differ from catalogue, cause unknown.
 - Original specimen lineage includes merge d117594e3718bd3df613f82d53b9dc9971860caf before the current Human Record repository became the operational public source.
 
 Boundaries:

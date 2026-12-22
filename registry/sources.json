@@ -125,6 +125,22 @@
             "value": "ac9523985b49a6e8a6e9b0dc18987eee84162802d0cce6b09581d102d0df891a"
           },
           "preserved_bytes_in_thr": false
+        },
+        {
+          "id": "thr:observation:32aae908-4698-4ace-b2cf-abb66d494144",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "specimen.json reported_collection_history entries 1899 additional_historical_reobservation met_api_recheck",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "ac9523985b49a6e8a6e9b0dc18987eee84162802d0cce6b09581d102d0df891a"
+          },
+          "scope": "Fresh Met object 11112 JSON response matches recorded September 14 digest, dimensions 23 3/4 x 38 1/8 in. (60.3 x 96.8 cm). Not a new independent witness; no museum image or PSFH copy rechecked in this observation.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Dimensions differ from catalogue; cause not established."
+          ]
         }
       ],
       "relations": [
@@ -1682,6 +1698,88 @@
       },
       "used_by_records": [
         "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:a2bfbea9-e61e-47da-a8cf-1f3aaea13e2f",
+      "kind": "auction_catalogue",
+      "title": "Catalogue of the private art collection of Thomas B. Clarke, New York; part 1: paintings (1899)",
+      "publisher": "American Art Association",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://archive.org/download/privaclarke00amer/privaclarke00amer.pdf#page=216",
+          "status": "public_pdf_inspected"
+        },
+        {
+          "scheme": "url",
+          "value": "https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=198",
+          "status": "public_pdf_inspected"
+        },
+        {
+          "scheme": "url",
+          "value": "https://upload.wikimedia.org/wikipedia/commons/a/af/Catalogue_of_the_private_art_collection_of_Thomas_B._Clarke%2C_New_York_%3B_part_1-_paintings_%28IA_privaclarke00amer%29.pdf#page=216",
+          "status": "public_pdf_inspected"
+        },
+        {
+          "scheme": "url",
+          "value": "https://archive.org/metadata/privaclarke00amer",
+          "status": "archive_item_metadata_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:fe25b562-3d06-48a7-ac89-28e163759ac1",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "partial",
+          "record_basis": "specimen.json reported_collection_history entries 1899 additional_historical_reobservation",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "e69ec6702ffe6f8f0e86446d9719d0bdc74db7a33e2ba0b626613445d8884fbd"
+          },
+          "scope": "1899 auction catalogue, part I, PDF pp. 198 and 216 (one-based). Printed lot 239 names Winslow Homer, Camp-fire, signed at the right, 24 × 40 inches. A pencil marginal numeral appears to read 700. Page 198 dates the third evening sale to 16 February 1899 at Chickering Hall. The annotator, date, currency and whether the numeral records the completed sale are not established. Lot page visually inspected; PDF digest recorded.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public PDF retrieved; source bytes not republished or preserved by THR.",
+            "Price-claim independence and meaning of annotation not established."
+          ]
+        },
+        {
+          "id": "thr:observation:3975a75f-37c9-42c0-9714-63277f084c80",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "partial",
+          "record_basis": "specimen.json reported_collection_history entries 1899 additional_historical_reobservation",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "794dd4ddd83bd3c3954e38e7a21db37a7c55214401f2be5d7fd53d5db07e7aee"
+          },
+          "scope": "1899 auction catalogue, part I, PDF pp. 198 and 216 (one-based). Printed lot 239 names Winslow Homer, Camp-fire, signed at the right, 24 × 40 inches. A pencil marginal numeral appears to read 700. Page 198 dates the third evening sale to 16 February 1899 at Chickering Hall. The annotator, date, currency and whether the numeral records the completed sale are not established. Both pages visually inspected; PDF digest recorded. Same rendered page 216 PNG as IA; not an independent witness.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Public PDF retrieved; source bytes not republished or preserved by THR.",
+            "Price-claim independence and meaning of annotation not established."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "external_archive_found",
+        "copies": [
+          {
+            "provider": "Internet Archive / Philadelphia Museum of Art Library",
+            "kind": "digitized_historical_catalogue",
+            "persistent_locator": "https://archive.org/details/privaclarke00amer",
+            "access": "public",
+            "relationship": "archive_item_listing_and_retrieved_PDF",
+            "verified_against_observation": "Archive item metadata and page 216 inspected. Commons mirror same IA accession and identical page-216 rendering, not identical PDF bytes."
+          }
+        ],
+        "last_checked_at": "2026-12-22"
+      },
+      "used_by_records": [
+        "camp-fire-1880"
       ]
     }
   ],
