@@ -129,6 +129,28 @@
       "unknown_summary": "Whether the remembered first film was made in 1896; whether a copy survives; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
       "strongest_owner": "Film archives and specialist film historians for carrier custody and attribution.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
+    },
+    {
+      "id": "flamingone-competition-provenance",
+      "kind": "contemporary_creation_provenance",
+      "title": "Flamingone: what an award can and cannot tell us",
+      "human_view": "https://thehumanrecord.net/records/flamingone.html",
+      "full_human_record": "https://thehumanrecord.net/cases/flamingone-competition-provenance.md",
+      "machine_record": "https://thehumanrecord.net/cases/flamingone-competition-provenance.json",
+      "view_basis": {
+        "aligned_at": "2026-12-22",
+        "source_record_version": "0.1.0",
+        "source_git_blobs": {
+          "cases/flamingone-competition-provenance.md": "e1d671c96495ff1318469c9367390c18adfe0074",
+          "cases/flamingone-competition-provenance.json": "12dcb13b1dfb11060b93367dfaf7e667d4256f43"
+        }
+      },
+      "status": "bounded_creator_and_contest_lineage",
+      "recorded_at": "2026-12-22",
+      "known_summary": "1839 Awards confirms the 2024 AI-category awards and subsequent disqualification. The 2025 Comedy Wildlife gallery lists the work as a finalist; Nikon’s dated 2025 guide says originals would be requested from finalists.",
+      "unknown_summary": "Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independent pre-contest timestamp.",
+      "strongest_owner": "Creator and competition owners for source custody and adjudication, specialist content-provenance standards for credentials.",
+      "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     }
   ],
   "ceilings": [
