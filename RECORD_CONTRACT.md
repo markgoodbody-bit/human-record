@@ -2,7 +2,7 @@
 
 Status: **WORKING INTEROPERABILITY NOTE / DERIVED FROM CURRENT RECORDS / NOT A UNIVERSAL SCHEMA / NOT CANON**
 
-This document describes the smallest common structure currently earned by the four Human Record entries that exist.
+This document describes the smallest common structure first derived from the original four Human Record entries; the audiovisual lineage case uses these same questions.
 
 It is not a claim that every kind of human knowledge or creativity can be represented in one JSON shape. It is not a certification standard, a truth oracle, an authorship detector, or a requirement that future records use identical field names.
 
@@ -217,13 +217,13 @@ Examples already present:
 - the sieve-and-riddle case needs living-practice status with an explicit external status owner, selection/strongest-owner reasoning, lineage events, source-independence groups, authority/consent boundaries, and a separation between public attention pathways and actual skill transmission;
 - the Hannibal source-survival case needs source-literal mentions, candidate identity links, attributed assertions, explicit source/translation boundaries, incomplete source genealogy, inspection ceilings, and a separation between the historical person and the surviving accounts.
 
-Future records involving oral history, audiovisual carriers, software-dependent works, living creators or community-held knowledge may require carrier condition, environment/dependency capture, consent, access restrictions, community authority, or other fields not earned by the current four records.
+Future records involving oral history, further audiovisual carriers, software-dependent works, living creators or community-held knowledge may require carrier condition, environment/dependency capture, consent, access restrictions, community authority, or other fields not yet earned by the existing records.
 
 Do not add those fields globally until a real record requires them.
 
 ## Current field mapping
 
-The four existing machine records do not use identical field names. That is acceptable if their semantics remain inspectable.
+The original four machine records do not use identical field names; the audiovisual item-lineage case maps its questions through `record_id`, `record_version`, `current_state`, `sources`, `current_findings`, `source_independence`, `unknowns`, `not_checked`, `authority_and_consent` and `correction_route`. That is acceptable if their semantics remain inspectable.
 
 | Common question | Artwork specimen | Flak claim case | Sieve/riddle lineage case | Hannibal source-survival case |
 | --- | --- | --- | --- | --- |

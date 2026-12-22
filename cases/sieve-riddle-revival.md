@@ -40,7 +40,7 @@ Heritage Crafts is the stronger owner for current UK craft status, viability, pr
 
 ## Current state
 
-As checked on **16 September 2026**, the current Heritage Crafts entry classifies sieve and riddle making as **critically endangered** and reports:
+As checked on **16 September 2026** and rechecked on **22 December 2026**, the current Heritage Crafts entry classifies sieve and riddle making as **critically endangered** and reports:
 
 - 0 professionals for whom it is their main income;
 - 1 professional for whom it is a side income;
@@ -76,7 +76,7 @@ This is independent contemporary reporting about Turnock. It is not independent 
 
 ### 2a. April 2010 — a witnessed teaching episode
 
-In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. Wood described Bramhall as the intended successor. This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. The date is the account’s publication date; Wood placed the visit the day before. This record links to the account without reproducing its photographs or technique.
+In an account published on 30 April 2010, Robin Wood reported seeing Mike Turnock teach Damien Bramhall to make small kitchen sieves with prewoven mesh the previous day. Wood described Bramhall as the intended successor. This documents one teaching encounter, not Bramhall’s mastery, continuity of production, or a link to the later revival. The date is the account’s publication date; Wood placed the visit the day before. This record links to the account without reproducing its photographs or technique. Wood also reported that Bramhall had approached Turnock after seeing a story in the Buxton Advertiser, that training had already begun, and that Turnock hoped for a handover at the end of August 2010. This is Wood's account of the route into learning and an intended handover, not independent evidence of completion.
 
 Source: [Robin Wood, workshop account, 30 April 2010](https://www.robin-wood.co.uk/wood-craft-blog/2010/04/30/a-traditional-craft-saved-for-the-future/).
 
@@ -101,11 +101,13 @@ The 2019 Heritage Crafts announcement says that after the craft was listed extin
 
 The current Heritage Crafts entry identifies the two public revival pathways more specifically:
 
-- **Steve Overthrow** began making sieves and riddles after discovering that the craft had been listed extinct in the first Red List in 2017. The current page says he is now focusing on training a new maker.
+- **Steve Overthrow** began making sieves and riddles after discovering that the craft had been listed extinct in the first Red List in 2017. The September reading recorded his focus on training a new maker.
 - **Colin Davies**, of Riverside Riddles and Sieves, began making commercially after watching a BBC *Countryfile* feature about the Red List report.
 
 Source:
 - Heritage Crafts current craft entry: https://heritagecrafts.org.uk/craft/sieve-and-riddle-making/
+
+At the 22 December 2026 source check, Heritage Crafts reported that Steve Overthrow was focusing on training a new maker to pass on his skills and was not taking orders. This was its dated report, not an independent observation or a current ordering guide; see the source for updates. It did not identify whether that new maker was the one trainee in its aggregate count, nor assign either named maker to an income category.
 
 This supports a bounded causal statement: Heritage Crafts reports that the Red List and related media exposure were part of the pathways by which these two people began making.
 
@@ -284,6 +286,8 @@ AND THROUGH WHICH ROUTES?
 That question remains open.
 
 ## Dated correction
+
+22 December 2026, Framework Dot: Accepted Claude Code’s independent receiver challenge after rechecking both linked sources on 22 December: the earlier human view omitted the reported present teaching route, while both underlying records omitted the source’s reported order status; Wood’s account also supplies a pre-Red-List route into learning and an intended handover. Retain the earlier source observations. No actual current availability, trainee identity, completed handover, mastery or continuous practice is established. The archived-copy dates in CC’s return were not independently rechecked. [Claude Code’s return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7963987928). [Prior record](https://github.com/markgoodbody-bit/human-record/blob/dbacde07e88651d655d9d858ef1d7b9b3e9a36b3/cases/sieve-riddle-revival.md).
 
 17 December 2026, Framework Dot: Added Overthrow’s account of the route from the slideshow to his first sieve and introduction to Turnock. Identified the slideshow page without claiming the media plays or the whole training sequence is known. [Prior record](https://github.com/markgoodbody-bit/human-record/blob/f07766a2531febfcfd266007d6dfaaff7ea394c4/cases/sieve-riddle-revival.md).
 

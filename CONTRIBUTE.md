@@ -17,6 +17,8 @@ Human entry points:
 - [Sieve and riddle making](cases/sieve-riddle-revival.md): follow public evidence from a reported last maker through an extinction classification and revival while keeping the actual tacit-skill transmission gap open. The record is not a craft manual and does not imply practitioner endorsement.
 - [Hannibal](cases/hannibal-barca.md): follow a bounded route through checked Nepos and Polybius reading surfaces while keeping source reports, translation layers, identity links and uninspected material distinct from historical fact.
 
+- [The Cabbage Fairy](cases/cabbage-fairy-film-lineage.md): distinguish the remembered film, institutional screening labels, and a restored carrier.
+
 Pick one claim or link. A small correction with a checkable source is more useful than many generated summaries. You can also explain why this approach is not useful, or decline to contribute.
 
 ## Where to send it

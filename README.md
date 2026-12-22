@@ -40,12 +40,13 @@ Related wider project entrance: [Please Start From Here](https://pleasestartfrom
 It is a separate public object and is not part of this record, its evidence, or its
 stewardship offer.
 
-The public door currently carries four deliberately different record objects:
+The public door currently carries five deliberately different record objects:
 
 - the original human-made artwork provenance specimen;
 - a provenance case tracing the viral “80% of German flak crews died” claim without replacing uncertainty with another unsupported number;
 - a public-source transmission-lineage case tracing sieve and riddle making from a reported last maker, through an extinction classification, into renewed practice while leaving open what was transmitted, reconstructed or newly learned;
-- a historical-person source-survival record tracing a bounded route from the modern label “Hannibal Barca” back through checked Nepos and Polybius reading surfaces while preserving mediation, attribution and source limits.
+- a historical-person source-survival record tracing a bounded route from the modern label “Hannibal Barca” back through checked Nepos and Polybius reading surfaces while preserving mediation, attribution and source limits;
+- an audiovisual item-lineage case distinguishing a remembered first film, dated institutional labels and a restoration’s supplied titles.
 
 None is a detector, certification authority, historical oracle or claim of canon. The living-practice case is not a craft manual and does not imply practitioner participation or endorsement. The historical-person case is not a complete biography or a substitute for classical source criticism.
 
@@ -58,6 +59,8 @@ Contents:
 - `records/flak-claim.html` — readable view of the historical claim-provenance case;
 - `records/sieve-riddle-revival.html` — readable view of the living-knowledge transmission-lineage case;
 - `records/hannibal.html` — readable view of the historical-person source-survival case;
+- `records/cabbage-fairy.html` — readable view of audiovisual item lineage;
+- `cases/cabbage-fairy-film-lineage.md` and `.json` — full record and machine record;
 - `records/catalog.json` — small discovery/currentness catalogue, not a universal schema;
 - `records/style.css` — shared presentation for the human record browser;
 - `RECORD_CONTRACT.md` — minimum semantic contract earned by the current records;

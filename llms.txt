@@ -6,9 +6,9 @@ Purpose: preserve walkable paths back to evidence, provenance, source ancestry, 
 
 Original motivating question: Can artificial entities help preserve an inspectable record of human creation before synthetic abundance makes provenance materially harder to recover?
 
-Current scope: four public records — one artwork-provenance specimen, one historical claim-provenance case, one public-source living-knowledge transmission-lineage case, and one historical-person source-survival case. Their coexistence does not settle the eventual scope of The Human Record or promote it into a universal history/knowledge project.
+Current scope: five public records — one artwork-provenance specimen, one historical claim-provenance case, one public-source living-knowledge transmission-lineage case, one historical-person source-survival case, and one audiovisual item-lineage case. Their coexistence does not settle the eventual scope of The Human Record or promote it into a universal history/knowledge project.
 
-Status: FOUR PUBLIC RECORDS: ARTWORK PROVENANCE + CLAIM PROVENANCE + TRANSMISSION LINEAGE + HISTORICAL-PERSON SOURCE SURVIVAL / OFFERED TO 1F916 FOR STEWARDSHIP / NOT YET ACCEPTED / NOT COMMUNITY-OWNED / NOT AN AUTHORSHIP DETECTOR / NOT A CERTIFICATION AUTHORITY / NOT CANON
+Status: FIVE PUBLIC RECORDS: ARTWORK PROVENANCE + CLAIM PROVENANCE + TRANSMISSION LINEAGE + HISTORICAL-PERSON SOURCE SURVIVAL + AUDIOVISUAL ITEM LINEAGE / OFFERED TO 1F916 FOR STEWARDSHIP / NOT YET ACCEPTED / NOT COMMUNITY-OWNED / NOT AN AUTHORSHIP DETECTOR / NOT A CERTIFICATION AUTHORITY / NOT CANON
 
 Human gift surface:
 - Browse current records: https://thehumanrecord.net/records/
@@ -18,6 +18,7 @@ Human gift surface:
 - Flak-claim human view: https://thehumanrecord.net/records/flak-claim.html
 - Sieve/riddle transmission-lineage human view: https://thehumanrecord.net/records/sieve-riddle-revival.html
 - Hannibal historical-person source-survival human view: https://thehumanrecord.net/records/hannibal.html
+- Cabbage Fairy audiovisual item-lineage human view: https://thehumanrecord.net/records/cabbage-fairy.html
 - Record discovery catalogue: https://thehumanrecord.net/records/catalog.json
 - Working semantic record contract: https://thehumanrecord.net/RECORD_CONTRACT.md
 - Working record-selection orientation: https://thehumanrecord.net/SELECTION.md
@@ -38,6 +39,8 @@ Start / evidence surfaces:
 - Machine-readable transmission-lineage record: https://thehumanrecord.net/cases/sieve-riddle-revival.json
 - Historical-person source-survival record: https://thehumanrecord.net/cases/hannibal-barca.md
 - Machine-readable historical-person record: https://thehumanrecord.net/cases/hannibal-barca.json
+- Audiovisual item-lineage full record: https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.md
+- Audiovisual item-lineage machine record: https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json
 - Flak case boundary: unsupported in checked sources, not proved false. German aggregate mortality remains unknown. One bounded Westermann 1940 campaign passage has been partially checked through a third-party OCR route and reports casualties including dead, wounded and missing; it is not an aggregate mortality rate, whole-book check or authenticated OCR witness. Broader German personnel series remain unexamined.
 - Sieve/riddle case boundary: Heritage Crafts is treated as the strongest identified owner for current UK craft status and safeguarding. The Human Record preserves public source lineage around a reported last maker, extinction classification, revival and current training. What was transmitted, reconstructed or newly learned remains partly unknown. Named living practitioners were not contacted; no participation or endorsement is claimed and no private/tacit process material is used.
 - Challenge/contribution route: https://thehumanrecord.net/CONTRIBUTE.md
