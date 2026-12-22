@@ -1,14 +1,14 @@
 {
   "format": "human-record-film-lineage/0.1",
   "record_id": "cabbage-fairy-film-lineage",
-  "record_version": "0.1.0",
+  "record_version": "0.1.1",
   "record_type": "audiovisual_item_lineage",
   "recorded_at": "2026-12-22",
   "title": "The Cabbage Fairy: what film survives?",
   "subject": "The relationship between the title La Fée aux choux, attributed recollections of a first film, and later labelled film items.",
   "status": "bounded_catalogue_and_carrier_lineage",
   "selection": "Selected 22 December 2026 by Framework Dot after considering three potential subjects: the Q’eswachaka bridge (community-held specialist knowledge and established preservation owners), the Harold-at-Hastings image and later accounts (well-established museum and scholarship routes; no new specific gap established), and this film. The film was selected because contemporary institutions apply different date labels to apparently similarly described items, while a preservation programme identifies a source reel whose titles were supplied in restoration. A cross-owner route helps an ordinary reader avoid treating a later label as original metadata. This is not a ranking of human importance or a claim of novelty in film scholarship. Stop or narrow if stronger owners already provide this exact cross-catalogue reconciliation or if no legitimate public evidence remains.",
-  "current_state": "Public labels differ; the relationship between the remembered film and the surviving items is not established here.",
+  "current_state": "Public labels differ and historically shared screening titles complicate identity; the relationship between the remembered film and surviving items is not established here.",
   "sources": [
     {
       "id": "gaumont",
@@ -18,9 +18,9 @@
       "source_date": "undated live catalogue",
       "kind": "Production company catalogue and recollection excerpt",
       "observed_at": "2026-12-22",
-      "observation": "Gaumont labels its item 1900 and reproduces Alice Guy’s recollection that her first film had this title. The excerpt is not an original production document; the catalogue does not establish that its item is the one she recalled.",
+      "observation": "Gaumont labels its item 1900 and reproduces Alice Guy’s recollection that her first film had this title. The excerpt is not an original production document; the catalogue does not establish that its item is the one she recalled. The recollection excerpt is followed by a list including Sage-femme de première classe separately; no closing quotation mark in the displayed excerpt establishes whether that list is Guy’s or the catalogue editor’s. This is a possible contrary indication, not a resolved memoir quotation.",
       "source_registry_id": "thr:source:1acdb9fb-43b8-427e-9cc6-36ff222d0402",
-      "observation_id": "thr:observation:2b92b474-bebf-4b7d-ab6a-434497aea0ee"
+      "observation_id": "thr:observation:8ee965f9-0e10-4971-8c28-1e319d493b9b"
     },
     {
       "id": "fr",
@@ -54,21 +54,21 @@
       "source_date": "updated 2025-08-30",
       "kind": "Research transcription and source index",
       "observed_at": "2026-12-22",
-      "observation": "Transcribes the July 1901 Gaumont catalogue entry for catalogue no. 379 and a London advertisement in The Era (10 November 1900, p. 30). Also transcribes a Gaumont invoice dated 3 November 1900 held by Filmoteca Española (MAR/04/163), listing film 379. The underlying original catalogue, newspaper and invoice have not been inspected directly here. These are leads for dating the item, not a director credit.",
+      "observation": "Transcribes the July 1901 Gaumont catalogue entry for catalogue no. 379 and a London advertisement in The Era (10 November 1900, p. 30). Also transcribes a Gaumont invoice dated 3 November 1900 held by Filmoteca Española (MAR/04/163), listing film 379. The underlying original catalogue, newspaper and invoice have not been inspected directly here. These are leads for dating the item, not a director credit. Section 3 lists six 1902 screenings also listed on the GRIMH item 626 page: Guadeloupe (1 February), Port-au-Prince (15 April), Nancy (22 April), Madrid (23 June), Burgos (17 November) and Paris (30 December). All six are marked with an asterisk here; no key located for that mark. No independent carrier identity.",
       "source_registry_id": "thr:source:cab7e16d-a70e-4bca-8f2f-2141f64cf2d0",
-      "observation_id": "thr:observation:dd5bf7ce-8ca5-4dee-a904-339f1649c2e7"
+      "observation_id": "thr:observation:d5dbc7e2-417d-498a-a4e4-d75d51e5a3ef"
     },
     {
       "id": "grimhguy",
       "publisher": "GRIMH",
       "title": "Alice Guy, early cinema research",
       "url": "https://grimh.org/index.php?Itemid=716&catid=62&id=791:1896-1906-figures-guy-alice&lang=fr&option=com_content&view=article",
-      "source_date": "undated live research page",
+      "source_date": "updated 2025-05-14",
       "kind": "Research and quotations from archival correspondence",
       "observed_at": "2026-12-22",
-      "observation": "Distinguishes catalogue 379 from Sage-femme de première classe and leaves the director of the 1900 item unresolved. Quotes Guy’s 15 April 1953 letter to Louis Gaumont, describing a couple choosing a child, and her 5 January 1954 letter about a photograph (Cinémathèque française LG 365 350). These reproductions of her later testimony are not the original letters or direct observations by THR.",
+      "observation": "Distinguishes catalogue 379 from Sage-femme de première classe and leaves the director of the 1900 item unresolved. Quotes Guy’s 15 April 1953 letter to Louis Gaumont, describing a couple choosing a child, and her 5 January 1954 letter about a photograph (Cinémathèque française LG 365 350). These reproductions of her later testimony are not the original letters or direct observations by THR. Jean-Claude Seguin’s research page, updated 14 May 2025, concludes that Guy’s remembered film is the 1902 Sage-femme de première classe, based on a comparison of her 1953 account and a photograph published in February 1955 (La Technique cinématographique, no. 151, p. 67) with costumes and setting. He places filming in late winter or early spring 1902. Guy’s 1954 letter says a photograph was taken afterwards; it is not established here that it is the same photograph. The page also quotes her memoir (1976, pp. 62–63) reporting that the Cinémathèque française held the negative of the film she called her first; this is a historical testimony and leads to an archive, not a current verified catalogue or carrier identification. The title La Fée aux choux is reported as also used for the 1902 item.",
       "source_registry_id": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a",
-      "observation_id": "thr:observation:4ccfda00-6c2b-4a41-9614-8ac0a73656a8"
+      "observation_id": "thr:observation:f30bda4a-0bf5-412a-b226-111c5f885949"
     },
     {
       "id": "bologna",
@@ -105,17 +105,39 @@
       "observation": "Lists Sage-femme de première classe separately as Alice Guy, France, 1902. This is the institution’s attribution and date.",
       "source_registry_id": "thr:source:f215f3eb-8fb0-4ffe-bffa-b85de2680305",
       "observation_id": "thr:observation:45fcd675-7a2f-4f9a-8df6-fccc832c30e8"
+    },
+    {
+      "id": "grimh626",
+      "publisher": "GRIMH",
+      "title": "Gaumont catalogue item 626 — Sage-femme de première classe",
+      "url": "https://www.grimh.org/index.php?option=com_content&view=article&layout=edit&id=4134&Itemid=713&lang=fr",
+      "source_date": "updated 2026-06-17",
+      "kind": "Research transcription and screening index",
+      "observed_at": "2026-12-22",
+      "observation": "Transcribes catalogue descriptions and later Guy recollections for film 626, and lists six 1902 screenings also indexed for item 379 (section 3). Three of those six dates have an asterisk here; all six are asterisked on item 379. No notation key or independent identification of the screened carriers established.",
+      "source_registry_id": "thr:source:d3a8dd42-baeb-4bc2-8ea1-ddc90a20be8d",
+      "observation_id": "thr:observation:4b53d715-f855-4bd3-9493-4cc3c03e8a81"
     }
   ],
   "current_findings": [
     {
       "title": "What a person remembered is not a dated surviving print",
-      "finding": "Guy’s later recollection identifies her first production by title; GRIMH cites her memoir (1976, p. 73) dating it to 1896. The memoir has not been inspected directly here. GRIMH reports a later letter about a couple choosing a baby and finds it resembles the separately catalogued 1902 film more closely. That is a scholar’s comparison, not a THR identification. A label of 1896 cannot on its own establish that a screening copy descends from a film made that year.",
+      "finding": "Guy’s later recollection identifies her first production by title; GRIMH cites her memoir (1976, p. 73) dating it to 1896. The memoir has not been inspected directly here. GRIMH’s Jean-Claude Seguin instead concludes that Guy was describing the 1902 Sage-femme de première classe, using her 1953 account and a photograph with matching costumes and setting. Her 1954 letter says a photograph was taken afterwards; we have not established that it is the same photograph. Gaumont’s page calls its item 1900 and lists Sage-femme separately after Guy’s recollection, but does not show where the quotation ends. These are competing source indications, not a THR identification. A label of 1896 cannot on its own establish that a screening copy descends from a film made that year.",
       "basis_sources": [
         "gaumont",
         "grimhguy",
         "loc",
-        "cf1902"
+        "cf1902",
+        "grimh626"
+      ]
+    },
+    {
+      "title": "One screening title can refer to different films",
+      "finding": "GRIMH reports that the 1902 film was also screened as La Fée aux choux, La Naissance des enfants and Le Choix d’un bébé. Its separate pages for the 1900 and 1902 catalogue items index six of the same 1902 screenings; the marks beside some dates differ, and we did not establish what they mean. This is one research owner’s index, not six independently authenticated film identities. The shared screening titles make a title alone insufficient to identify a film.",
+      "basis_sources": [
+        "grimhguy",
+        "grimh379",
+        "grimh626"
       ]
     },
     {
@@ -137,20 +159,28 @@
     },
     {
       "title": "A second surviving route is not a second witness to the first film",
-      "finding": "The Library of Congress finding aid gives holding identifiers for the separately titled 1902 film; the Cinémathèque française has its own catalogue entry. A repository’s print and a derivative DVD or digital copy need not be different witnesses. We have not authenticated the relationship between the holdings or viewed the films.",
+      "finding": "The Library of Congress finding aid gives holding identifiers for the 1902 film under its separate catalogue title; the Cinémathèque française has its own catalogue entry. GRIMH also quotes Guy’s memoir (1976, pp. 62–63) reporting that the Cinémathèque held the negative of the film she called her first. That is a lead to an archive, not proof of the negative’s present custody or identity. A repository’s print and a derivative DVD or digital copy need not be different witnesses. We have not authenticated the relationship between the holdings or viewed the films.",
       "basis_sources": [
         "loc",
-        "cf1902"
+        "cf1902",
+        "grimhguy"
       ]
     }
   ],
   "source_independence": "Gaumont, exhibition programmes and finding aids establish the reporting of each institution, not independent witnesses of the production. The two Cinémathèque pages share an institutional owner. GRIMH pages share a research owner; its transcriptions and the documents transcribed are not separate contemporary witnesses. The original authorship and relationships among prints remain open.",
-  "unknowns": "Whether the remembered first film was made in 1896; whether a copy survives; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
+  "unknowns": "Whether the remembered first film was made in 1896; whether its negative or other copy survives and under what carrier identity; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
   "not_checked": [
     "Original film reels, frames, exact DCP bytes and carrier IDs; uninspected historical records referenced by GRIMH (catalogue, The Era and Filmoteca invoice, Guy correspondence); rights for reproducing footage; contemporary date and proven attribution of the film described in recollection."
   ],
   "authority_and_consent": "Film archives, historians and collection owners retain authority over carrier preservation, catalogue correction, rights and scholarly attribution. THR provides an English-language, cross-institution reading route, not a new film catalogue or restoration. Only public metadata and short original summaries are reproduced; no film footage, stills, complete articles, correspondence, copyright licence or practitioner endorsement is claimed.",
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-22",
+      "by": "Framework Dot, following CC’s independent source review",
+      "change": "CC’s independent 22 December source review identified understated scholarship and shared screening titles. Dot rechecked the four public pages directly. v0.1.1 states GRIMH’s attributed conclusion, compares the overlapping catalogue entries, records the possible contrary Gaumont indication and the mediated negative lead, and preserves the original uncertainty. The earlier v0.1.0 record and source observations remain recoverable; no film or original document was authenticated.",
+      "status": "accepted_source_clarification"
+    }
+  ],
   "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md",
   "view": "https://thehumanrecord.net/records/cabbage-fairy.html",
   "human_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.md",

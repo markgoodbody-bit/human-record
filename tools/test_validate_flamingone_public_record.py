@@ -14,7 +14,7 @@ class FlamingonePublicRecordTests(unittest.TestCase):
 
     def test_sources_resolve_and_findings_align(self):
         sources = {s['id']:s for s in self.machine['sources']}
-        self.assertEqual(len(sources),8)
+        self.assertEqual(len(sources),13)
         for s in sources.values():
             r = self.registry[s['source_registry_id']]
             self.assertIn(RID,r['used_by_records'])
@@ -33,7 +33,11 @@ class FlamingonePublicRecordTests(unittest.TestCase):
             self.assertIn('No camera RAW',surface)
             self.assertIn('The photographer’s authorship claim is not refuted by that gap.',surface)
             self.assertIn('does not infer whether awards were directly reassigned',surface)
-        self.assertFalse(self.machine['corrections'])
+        self.assertTrue(self.machine['corrections'])
+        for surface in (self.full,self.view):
+            self.assertIn('not an authenticated pre-June-2024 public snapshot',surface)
+            self.assertIn('November 2023',surface)
+            self.assertIn('PDF page 89',surface)
         self.assertIn('NO_PUBLIC_RECEIPT != NO_CHECK',self.machine['ceilings'])
 
     def test_no_artist_image_reproduction(self):

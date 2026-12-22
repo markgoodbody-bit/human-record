@@ -15,7 +15,7 @@ class FilmLineagePublicRecordTests(unittest.TestCase):
     def test_sources_are_distinct_observations_and_findings_resolve(self):
         sources = {r['id']: r for r in self.record['sources']}
         reg = {s['id']: s for s in self.registry}
-        self.assertEqual(len(sources), 8)
+        self.assertEqual(len(sources), 9)
         for source in sources.values():
             rs = reg[source['source_registry_id']]
             self.assertIn(self.record['record_id'], rs['used_by_records'])
@@ -35,7 +35,22 @@ class FilmLineagePublicRecordTests(unittest.TestCase):
             self.assertIn('memoir (1976, p. 73)', surface)
             self.assertIn('has not been inspected directly here', surface)
             self.assertIn('director of catalogue item 379', surface)
-        self.assertFalse(self.record['corrections'])
+        self.assertEqual(self.record['record_version'], '0.1.1')
+        self.assertTrue(self.record['corrections'])
+
+    def test_shared_title_and_negative_lead_are_not_identification(self):
+        for surface in (self.full, self.view):
+            self.assertIn('concludes that Guy was describing the 1902', surface)
+            self.assertIn('six of the same 1902 screenings', surface)
+            self.assertIn('not six independently authenticated film identities', surface)
+            self.assertIn('not proof of the negative’s present custody or identity', surface)
+            self.assertIn('does not show where the quotation ends', surface)
+        sources = {s['id']: s for s in self.record['sources']}
+        self.assertIn('grimh626', sources)
+        self.assertIn('No notation key', sources['grimh626']['observation'])
+        for key in ('gaumont', 'grimh379', 'grimhguy'):
+            source = next(s for s in self.registry if s['id'] == sources[key]['source_registry_id'])
+            self.assertGreaterEqual(len(source['observations']), 2)
 
     def test_selection_and_rights_boundary(self):
         self.assertIn('community-held specialist knowledge', self.record['selection'])

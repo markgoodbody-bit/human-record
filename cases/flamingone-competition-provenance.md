@@ -1,7 +1,7 @@
 # Flamingone: what an award can and cannot tell us
 
 Record ID: `flamingone-competition-provenance`  
-Record version: **0.1.0**  
+Record version: **0.1.1**<br>
 Recorded and checked: 2026-12-22
 
 Status: **PUBLIC SOURCE LINEAGE / NOT AN AUTHORSHIP CERTIFICATE / OPEN TO CORRECTION**
@@ -12,7 +12,13 @@ The publicly credited work F L A M I N G O N E and its 2024 AI-category award, d
 
 1839 Awards confirms the 2024 AI-category awards and subsequent disqualification. The 2025 Comedy Wildlife gallery lists the work as a finalist; Nikon’s dated 2025 guide says originals would be requested from finalists.
 
-Public contest decisions and an original-file request policy are documented; direct camera-origin verification is unestablished.
+Earlier contest submission and catalogue routes, later award decisions and original-file request policy are documented; direct camera-origin verification is unestablished.
+
+## Two earlier contest routes, not two camera-origin witnesses
+
+Smithsonian’s entry page reports an upload in November 2023 and capture in November 2022 in Aruba with a Nikon D750. Its March 2024 finalist announcement dates the competition phase, not this entry’s public appearance. KAAF’s 2023 catalogue on the organiser’s site, printed page 88 (PDF page 89), presents the flamingo image with Astray’s professional credit and a total jury score of 32. PDF page 109 lists him as a Creative Photography finalist. His March 2024-labelled newsletter identifies it as Flamingone and links to the catalogue. The organiser’s PDF and the artist-hosted copy have different file hashes but the relevant pages match on visual inspection. The organiser’s response reports Last-Modified 14 March 2024 and the PDF metadata reports creation on 11 March 2024. This is consistent earlier submission and catalogue evidence, not an authenticated pre-June-2024 public snapshot or proof of camera origin, edit history, identical files or an honourable mention. The 2025 verification receipt remains unknown.
+
+[Smithsonian Magazine Photo Contest: F L A M I N G O N E — 21st Annual contest, Natural World](https://photocontest.smithsonianmag.com/photocontest/detail/f-l-a-m-i-n-g-o-n-e/) · [Smithsonian Magazine: View This Year’s 60 Stunning Finalists From the Smithsonian Magazine Photo Contest](https://www.smithsonianmag.com/arts-culture/view-the-finalists-of-the-21st-smithsonian-magazine-photo-contest-180983941/) · [KAAF Photo Contest: KAAF Photo Contest 2023 — Creative Photography Section, printed page 88 (PDF p.89); finalists (PDF p.109)](https://kaafphoto.ir/dl/KAAF%20Photo%20Contest%202023.pdf#page=89) · [Miles Astray (host); KAAF (catalogue issuer): KAAF Photo Contest 2023 — creator-hosted copy](https://www.milesastray.com/_files/ugd/c396be_e62943fe75364e9c8166f2adb654d16b.pdf#page=89) · [Miles Astray: Spacious life — featured in the 2023 KAAF Catalogue](https://www.milesastray.com/news/march-2024)
 
 ## The award changed, not the object
 
@@ -46,13 +52,13 @@ This is a public work-and-decision record, not a profile of the living people. U
 
 ## What remains unknown
 
-- Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independent pre-contest timestamp.
+- Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independently archived pre-contest public timestamp.
 - The 2024 judges’ individual classification beliefs and source-check process; the truth of the general claim that other entries were entirely machine-made. No general detection accuracy follows.
-- No camera RAW, neighbouring frames, exact contest submission files, image bytes or signed capture/verification receipt inspected. No independently dated pre-contest publication recovered. No full archived 2025 rules; the dated sponsor guide is distinct from the later 2026 terms. No attempt to identify a private person behind the credit or contact the creator.
+- No camera RAW, neighbouring frames, exact contest submission files, image bytes or signed capture/verification receipt inspected. Earlier reported upload/catalogue dates now documented; no authenticated pre-June-2024 public snapshot recovered. No full archived 2025 rules; the dated sponsor guide is distinct from the later 2026 terms. No attempt to identify a private person behind the credit or contact the creator.
 
 ## Source ancestry
 
-The creator’s disclosure underlies the 1839 organiser’s account of origin; they independently describe their own roles, not two independent witnesses of capture. The hybrid entry embeds the credited maker’s description; the award is a separate status claim. Nikon is the contest sponsor, not an independent reviewer of the item. The wildlife gallery and rules share an organiser.
+The creator’s disclosure underlies the 1839 organiser’s account of origin; they independently describe their own roles, not two independent witnesses of capture. The hybrid entry embeds the credited maker’s description; the award is a separate status claim. Nikon is the contest sponsor, not an independent reviewer of the item. The wildlife gallery and rules share an organiser. Smithsonian’s two pages share a publisher; KAAF’s two PDF routes share the catalogue issuer.
 
 ## Checked source register
 
@@ -72,9 +78,15 @@ The creator’s disclosure underlies the 1839 organiser’s account of origin; t
 
 - **Comedy Wildlife Photography Awards — [Rules, Terms and Conditions 2026](https://www.comedywildlifephoto.com/competition/terms-and-conditions.php)** (2026 rules as observed 2026-12-22; checked 2026-12-22). Rules 5 and 9 specify original/RAW or source file and surrounding frames for finalists, and rule 9 says a declaration may be requested; the rules exclude AI editing and allow limited basic corrections. This is the 2026 rule text, not a 2025 verification receipt or proof those details applied in 2025. Observed HTML SHA-256: `24ed7a1bd3199daa01c9ad9b24c558a545409d7c02e3d6fa8441b96d65e33969`. Hash identifies response bytes only.
 
+- **Smithsonian Magazine Photo Contest — [F L A M I N G O N E — 21st Annual contest, Natural World](https://photocontest.smithsonianmag.com/photocontest/detail/f-l-a-m-i-n-g-o-n-e/)** (21st annual contest; reported uploaded 11.2023; reported taken 11.2022; checked 2026-12-22). The entry credits Miles Astray and shows November 2023 upload, November 2022 capture, Aruba and Nikon D750. These are displayed fields. Who supplied or authenticated them and first public presentation are not established. The current page is not a pre-June-2024 archive capture. No prize/finalist claim. Observed response SHA-256: `ccdef29d149599fc74418fd3d4098cd62aa7635273498ed005165bde81cefc81`. Hash identifies the retrieved bytes, not their history.
+- **Smithsonian Magazine — [View This Year’s 60 Stunning Finalists From the Smithsonian Magazine Photo Contest](https://www.smithsonianmag.com/arts-culture/view-the-finalists-of-the-21st-smithsonian-magazine-photo-contest-180983941/)** (2024-03-13; checked 2026-12-22). Dates the 21st annual contest finalist announcement to March 2024. No title/credit for Flamingone is identified in the checked finalist announcement. This dates the contest phase, not the item’s first public appearance. Public text retrieval, no content hash.
+- **KAAF Photo Contest — [KAAF Photo Contest 2023 — Creative Photography Section, printed page 88 (PDF p.89); finalists (PDF p.109)](https://kaafphoto.ir/dl/KAAF%20Photo%20Contest%202023.pdf#page=89)** (2023 contest catalogue; server reports Last-Modified 14 March 2024 22:17:47 UTC; PDF metadata says created 11 March 2024; checked 2026-12-22). Official-host PDF p.89 visually depicts a pink flamingo with its head tucked under its body, credited Miles Astray, score 32 (8, 3, 7, 7, 5, 2 from six jurors). PDF p.109 lists him among Creative Photography finalists. The printed entry has no work title; his March 2024 newsletter identifies the work. No honourable-mention claim from the catalogue pages checked. Current official PDF metadata and HTTP Last-Modified dates are reported metadata, not authenticated archival time. Observed response SHA-256: `620657f8e6e312a536de273d8606af0167956cf03a4ec759c37f28c402868b3c`. Hash identifies the retrieved bytes, not their history.
+- **Miles Astray (host); KAAF (catalogue issuer) — [KAAF Photo Contest 2023 — creator-hosted copy](https://www.milesastray.com/_files/ugd/c396be_e62943fe75364e9c8166f2adb654d16b.pdf#page=89)** (Catalogue labelled 2023; PDF metadata created 11 March 2024 and modified 23 March 2024; checked 2026-12-22). The page and finalist list match the relevant contents of the official catalogue on visual inspection, though the compressed PDF bytes differ. Same catalogue, not another judging receipt or independent origin witness. Whole PDFs not compared page-by-page. Observed response SHA-256: `08de5781183646d5f99b831355ad7e73529649900ad54c4388979844021cdb7c`. Hash identifies the retrieved bytes, not their history.
+- **Miles Astray — [Spacious life — featured in the 2023 KAAF Catalogue](https://www.milesastray.com/news/march-2024)** (March 2024 newsletter label; checked 2026-12-22). The March 2024-labelled newsletter identifies Flamingone as the work in the KAAF catalogue and links to the creator-hosted PDF. This is a current view of a dated issue, not a time-stamped archive capture. Public text retrieval, no content hash.
+
 ## Challenge or correct
 
-[Correction route](https://thehumanrecord.net/CONTRIBUTE.md). No earlier corrections yet. A new receipt can narrow the record; absence of a public receipt is not a negative finding about the artist. No private files should be posted to the public correction route.
+[Correction route](https://thehumanrecord.net/CONTRIBUTE.md). 22 December 2026: new evidence of earlier submissions/catalogue listing added following source-finding review; the 2025 item-specific verification gap is unchanged. A new receipt can narrow the record; absence of a public receipt is not a negative finding about the artist. No private files should be posted to the public correction route.
 
 ```text
 AWARD != ORIGIN_VERIFICATION

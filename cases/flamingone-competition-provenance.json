@@ -1,14 +1,14 @@
 {
   "format": "human-record-contemporary-creation-provenance/0.1",
   "record_id": "flamingone-competition-provenance",
-  "record_version": "0.1.0",
+  "record_version": "0.1.1",
   "record_type": "contemporary_creation_provenance",
   "recorded_at": "2026-12-22",
   "title": "Flamingone: what an award can and cannot tell us",
   "subject": "The publicly credited work F L A M I N G O N E and its 2024 AI-category award, disqualification and later 2025 wildlife finalist listing; a limited comparison with a declared hybrid work.",
   "status": "bounded_creator_and_contest_lineage",
   "selection": "Selected 22 December 2026 by Framework Dot. Considered a 2023 Sony photography award dispute (the competing accounts of disclosure would need a separate reconstruction), a 2023 Australian photo disqualification involving a child (minimise exposure; no suitable public-source gap established), and this public, creator-initiated case. The original Camp Fire specimen does not test synthetic-era ambiguity. Here there is a specific cross-owner gap: the 2024 organiser records a revoked AI-category award, the 2025 organiser lists the work as a finalist, and the sponsor’s dated 2025 guide describes an original-file request, but no checked item-specific verification receipt connects those states. This is not a ranking of artists or historic importance. Route to the photographer and contest owners for creation/custody and adjudication; stop or narrow if stronger owners publish the missing receipt or public attribution/rights boundaries change.",
-  "current_state": "Public contest decisions and an original-file request policy are documented; direct camera-origin verification is unestablished.",
+  "current_state": "Earlier contest submission and catalogue routes, later award decisions and original-file request policy are documented; direct camera-origin verification is unestablished.",
   "sources": [
     {
       "id": "artist",
@@ -121,9 +121,90 @@
       "observation_id": "thr:observation:07c3860f-7539-4d26-8c5b-3f00fa159518",
       "retrieval": "direct public HTML HTTP 200; text or relevant caption inspected",
       "response_sha256": "24ed7a1bd3199daa01c9ad9b24c558a545409d7c02e3d6fa8441b96d65e33969"
+    },
+    {
+      "id": "smithsonian",
+      "publisher": "Smithsonian Magazine Photo Contest",
+      "title": "F L A M I N G O N E — 21st Annual contest, Natural World",
+      "url": "https://photocontest.smithsonianmag.com/photocontest/detail/f-l-a-m-i-n-g-o-n-e/",
+      "source_date": "21st annual contest; reported uploaded 11.2023; reported taken 11.2022",
+      "kind": "organiser entry",
+      "observed_at": "2026-12-22",
+      "observation": "The entry credits Miles Astray and shows November 2023 upload, November 2022 capture, Aruba and Nikon D750. These are displayed fields. Who supplied or authenticated them and first public presentation are not established. The current page is not a pre-June-2024 archive capture. No prize/finalist claim.",
+      "source_registry_id": "thr:source:ff5ac71b-cddb-43d0-8e35-b07d5c73bde2",
+      "observation_id": "thr:observation:8c5a6ddf-7924-48ef-bf38-9ffc022aaf65",
+      "retrieval": "direct public HTML HTTP 200; Photo Detail inspected",
+      "response_sha256": "ccdef29d149599fc74418fd3d4098cd62aa7635273498ed005165bde81cefc81"
+    },
+    {
+      "id": "smithcalendar",
+      "publisher": "Smithsonian Magazine",
+      "title": "View This Year’s 60 Stunning Finalists From the Smithsonian Magazine Photo Contest",
+      "url": "https://www.smithsonianmag.com/arts-culture/view-the-finalists-of-the-21st-smithsonian-magazine-photo-contest-180983941/",
+      "source_date": "2024-03-13",
+      "kind": "organiser contest-calendar context",
+      "observed_at": "2026-12-22",
+      "observation": "Dates the 21st annual contest finalist announcement to March 2024. No title/credit for Flamingone is identified in the checked finalist announcement. This dates the contest phase, not the item’s first public appearance.",
+      "source_registry_id": "thr:source:2c53b4ab-caef-4097-8d2a-077b915a62a3",
+      "observation_id": "thr:observation:562a801e-7093-48f3-beec-2d6377b48745",
+      "retrieval": "public web text retrieval",
+      "response_sha256": null
+    },
+    {
+      "id": "kaaf",
+      "publisher": "KAAF Photo Contest",
+      "title": "KAAF Photo Contest 2023 — Creative Photography Section, printed page 88 (PDF p.89); finalists (PDF p.109)",
+      "url": "https://kaafphoto.ir/dl/KAAF%20Photo%20Contest%202023.pdf#page=89",
+      "source_date": "2023 contest catalogue; server reports Last-Modified 14 March 2024 22:17:47 UTC; PDF metadata says created 11 March 2024",
+      "kind": "organiser catalogue",
+      "observed_at": "2026-12-22",
+      "observation": "Official-host PDF p.89 visually depicts a pink flamingo with its head tucked under its body, credited Miles Astray, score 32 (8, 3, 7, 7, 5, 2 from six jurors). PDF p.109 lists him among Creative Photography finalists. The printed entry has no work title; his March 2024 newsletter identifies the work. No honourable-mention claim from the catalogue pages checked. Current official PDF metadata and HTTP Last-Modified dates are reported metadata, not authenticated archival time.",
+      "source_registry_id": "thr:source:a15135e9-e6a4-4515-b3e2-16918e3f3174",
+      "observation_id": "thr:observation:36a9206d-1743-451d-9ae0-1e88ad52072c",
+      "retrieval": "direct public PDF HTTP 200 (31,748,315 bytes); pp.89,109 rendered and inspected",
+      "response_sha256": "620657f8e6e312a536de273d8606af0167956cf03a4ec759c37f28c402868b3c"
+    },
+    {
+      "id": "kaafmirror",
+      "publisher": "Miles Astray (host); KAAF (catalogue issuer)",
+      "title": "KAAF Photo Contest 2023 — creator-hosted copy",
+      "url": "https://www.milesastray.com/_files/ugd/c396be_e62943fe75364e9c8166f2adb654d16b.pdf#page=89",
+      "source_date": "Catalogue labelled 2023; PDF metadata created 11 March 2024 and modified 23 March 2024",
+      "kind": "creator-hosted catalogue copy",
+      "observed_at": "2026-12-22",
+      "observation": "The page and finalist list match the relevant contents of the official catalogue on visual inspection, though the compressed PDF bytes differ. Same catalogue, not another judging receipt or independent origin witness. Whole PDFs not compared page-by-page.",
+      "source_registry_id": "thr:source:1892ee46-ad8f-4423-b7de-f4eadfcd44b2",
+      "observation_id": "thr:observation:bf84401b-ba4d-482f-9314-006c365492c6",
+      "retrieval": "direct public PDF HTTP 200 (6,787,232 bytes); pp.89,109 rendered and inspected",
+      "response_sha256": "08de5781183646d5f99b831355ad7e73529649900ad54c4388979844021cdb7c"
+    },
+    {
+      "id": "kaafartist",
+      "publisher": "Miles Astray",
+      "title": "Spacious life — featured in the 2023 KAAF Catalogue",
+      "url": "https://www.milesastray.com/news/march-2024",
+      "source_date": "March 2024 newsletter label",
+      "kind": "creator account and catalogue link",
+      "observed_at": "2026-12-22",
+      "observation": "The March 2024-labelled newsletter identifies Flamingone as the work in the KAAF catalogue and links to the creator-hosted PDF. This is a current view of a dated issue, not a time-stamped archive capture.",
+      "source_registry_id": "thr:source:f867d47d-1b26-47b1-bcdf-44ae4ea56069",
+      "observation_id": "thr:observation:31ed3f9b-ddbe-42f1-b299-04d7c8578b7c",
+      "retrieval": "public web text retrieval and catalogue link followed",
+      "response_sha256": null
     }
   ],
   "current_findings": [
+    {
+      "title": "Two earlier contest routes, not two camera-origin witnesses",
+      "finding": "Smithsonian’s entry page reports an upload in November 2023 and capture in November 2022 in Aruba with a Nikon D750. Its March 2024 finalist announcement dates the competition phase, not this entry’s public appearance. KAAF’s 2023 catalogue on the organiser’s site, printed page 88 (PDF page 89), presents the flamingo image with Astray’s professional credit and a total jury score of 32. PDF page 109 lists him as a Creative Photography finalist. His March 2024-labelled newsletter identifies it as Flamingone and links to the catalogue. The organiser’s PDF and the artist-hosted copy have different file hashes but the relevant pages match on visual inspection. The organiser’s response reports Last-Modified 14 March 2024 and the PDF metadata reports creation on 11 March 2024. This is consistent earlier submission and catalogue evidence, not an authenticated pre-June-2024 public snapshot or proof of camera origin, edit history, identical files or an honourable mention. The 2025 verification receipt remains unknown.",
+      "basis_sources": [
+        "smithsonian",
+        "smithcalendar",
+        "kaaf",
+        "kaafmirror",
+        "kaafartist"
+      ]
+    },
     {
       "title": "The award changed, not the object",
       "finding": "Astray describes a flamingo with its head tucked under its body as it preens on an Aruban beach; his portfolio dates the work to 2022. He says he photographed it and deliberately chose the AI category. The 1839 Awards statement dated 13 June 2024 confirms the Bronze and People’s Vote awards in that category and the subsequent disqualification. This establishes adjudication and the organiser’s explanation. It does not establish that a judge made a visual authorship determination, that each voter believed the image synthetic, or the camera origin by independent forensic inspection.",
@@ -166,7 +247,8 @@
     "creator": [
       "artist",
       "date",
-      "later"
+      "later",
+      "kaafartist"
     ],
     "1839_awards": [
       "contest",
@@ -179,17 +261,32 @@
     "related_contest_sponsor": [
       "wildguide"
     ],
-    "boundary": "The creator’s disclosure underlies the 1839 organiser’s account of origin; they independently describe their own roles, not two independent witnesses of capture. The hybrid entry embeds the credited maker’s description; the award is a separate status claim. Nikon is the contest sponsor, not an independent reviewer of the item. The wildlife gallery and rules share an organiser."
+    "boundary": "The creator’s disclosure underlies the 1839 organiser’s account of origin; they independently describe their own roles, not two independent witnesses of capture. The hybrid entry embeds the credited maker’s description; the award is a separate status claim. Nikon is the contest sponsor, not an independent reviewer of the item. The wildlife gallery and rules share an organiser. Smithsonian’s two pages share a publisher; KAAF’s catalogue and creator-hosted copy share the catalogue issuer. Date metadata corroborates an earlier reported chronology, not the unobserved camera event.",
+    "smithsonian": [
+      "smithsonian",
+      "smithcalendar"
+    ],
+    "kaaf": [
+      "kaaf",
+      "kaafmirror"
+    ]
   },
   "unknowns": [
-    "Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independent pre-contest timestamp.",
+    "Exact capture and edit history; whether the 2025 original was requested, received, inspected or authenticated; identical image bytes across displays; the judges’ reasoning; independently archived pre-contest public timestamp.",
     "The 2024 judges’ individual classification beliefs and source-check process; the truth of the general claim that other entries were entirely machine-made. No general detection accuracy follows."
   ],
   "not_checked": [
-    "No camera RAW, neighbouring frames, exact contest submission files, image bytes or signed capture/verification receipt inspected. No independently dated pre-contest publication recovered. No full archived 2025 rules; the dated sponsor guide is distinct from the later 2026 terms. No attempt to identify a private person behind the credit or contact the creator."
+    "No camera RAW, neighbouring frames, exact contest submission files, image bytes or signed capture/verification receipt inspected. Earlier reported upload/catalogue dates now documented; no authenticated pre-June-2024 public snapshot recovered. No full archived 2025 rules; the dated sponsor guide is distinct from the later 2026 terms. No attempt to identify a private person behind the credit or contact the creator."
   ],
   "authority_and_consent": "This is a public work-and-decision record, not a profile of the living people. Use only public professional credits and source summaries. No photograph, image file, screenshot, private correspondence, commercial listing detail, or private biographical data is reproduced. The artist’s public statement and contest publication do not give THR a reproduction licence, endorsement, or permission to seek private RAW files. The owners retain authority over their works, contest outcomes and any access to originals; THR does not certify authorship or invite public disclosure of private source files.",
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-22",
+      "by": "Framework Dot, following independent source-finding review",
+      "change": "Recovered and visually inspected KAAF’s catalogue on the organiser and creator hosts; independently rechecked the Smithsonian entry’s earlier reported upload. Earlier source routes now distinguish submission, catalogue inclusion, winner status and verification. No origin-certification finding or 2025 item-specific verification receipt; v0.1.0 findings retained.",
+      "status": "accepted_new_public_evidence"
+    }
+  ],
   "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md",
   "ceilings": [
     "AWARD != ORIGIN_VERIFICATION",
