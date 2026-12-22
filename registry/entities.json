@@ -1,6 +1,6 @@
 {
   "format": "human-record-entity-registry/0.1",
-  "updated": "2026-09-18",
+  "updated": "2026-12-22",
   "purpose": "Cross-record opaque identifiers for persistent subjects. Labels are correctable metadata, not primary keys or proof of identity.",
   "model": "https://thehumanrecord.net/IDENTITY_MODEL.md",
   "entities": [
@@ -102,8 +102,8 @@
       "external_identifiers": [],
       "notes": [
         "Thin routing anchor for the historical human conventionally called Hannibal Barca; exact dates, appearance, routes and biographical details are not identity-key material.",
-        "The checked Nepos Latin passage attests the literal string 'Hannibal'. The checked Polybius English reading surface renders the name as 'Hannibal'; a separate Perseus passage-vocabulary index associates 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. Framework did not directly inspect the inflected Greek source-text spelling in those sections. The fuller modern display label remains conventional.",
-        "Two public source-literal mentions remain candidate-linked rather than silently upgraded into identity certainty."
+        "The checked Nepos Latin passage attests the literal string 'Hannibal'. The checked Polybius English reading surface renders the name as 'Hannibal'; a separate Perseus passage-vocabulary index associates 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. The Greek edition reads Ἀννίβου in both sections. The fuller modern display label remains conventional.",
+        "All four source mentions retain candidate links to this anchor."
       ]
     }
   ],
