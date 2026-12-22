@@ -1,6 +1,6 @@
 {
   "format": "human-record-source-registry/0.1",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "purpose": "Cross-record source identity, observation and preservation-status index. A source ID is not a truth certificate and a URL is not the source identity.",
   "model": "https://thehumanrecord.net/SOURCE_MODEL.md",
   "sources": [
@@ -1305,6 +1305,44 @@
         "rights_boundary": "Links only. The library holds the papyrus; THR does not rehost its photograph or assert preservation of the exact catalogue PDF.",
         "last_checked_at": null
       }
+    },
+    {
+      "id": "thr:source:624689f5-cde3-453b-bee1-c50e932cb11e",
+      "kind": "digital_text_edition",
+      "title": "Polybius, Histories 3.33.17–18, Greek text (ed. Theodor Büttner-Wobst, Teubner)",
+      "publisher": "Perseus Digital Library",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://github.com/PerseusDL/canonical-greekLit/blob/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml#L14725-L14736",
+          "status": "passage_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:1249b359-3a57-4da0-b718-5a543567ee4c",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/hannibal-barca.json Greek name at 3.33.17–18",
+          "digest": null,
+          "scope": "Polybius, Histories 3.33.17 and 3.33.18 each read ὑπʼ Ἀννίβου in the Perseus Greek XML. The genitive appears on lines 14726 and 14734 respectively.",
+          "observer": "Dot / Framework-Lab",
+          "notes": [
+            "This is the wording of a digital edition of Polybius. It does not establish the wording of the tablet, a manuscript reading, Hannibal's own usage or a Punic spelling.",
+            "Perseus Digital Library https://www.perseus.tufts.edu/ (perseus-grc2). XML encoding CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "hannibal-source-survival"
+      ]
     }
   ],
   "ceilings": [

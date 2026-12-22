@@ -1,6 +1,6 @@
 {
   "format": "human-record-catalog/0.6",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "purpose": "Discovery catalogue for current Human Record entries. This is routing metadata, not a universal record schema, evidence upgrade or certification surface.",
   "record_contract": "https://thehumanrecord.net/RECORD_CONTRACT.md",
   "human_explanation": "https://thehumanrecord.net/records/about.html",
@@ -93,18 +93,18 @@
       "full_human_record": "https://thehumanrecord.net/cases/hannibal-barca.md",
       "machine_record": "https://thehumanrecord.net/cases/hannibal-barca.json",
       "view_basis": {
-        "aligned_at": "2026-12-19",
-        "source_record_version": "0.1.4",
+        "aligned_at": "2026-12-22",
+        "source_record_version": "0.1.5",
         "source_git_blobs": {
-          "cases/hannibal-barca.md": "acc9d8fe3b9e0e46e02dc411a4cf12957a2865f0",
-          "cases/hannibal-barca.json": "fcb3679327b0afd951a21cc6fef79d3e31947e3b"
+          "cases/hannibal-barca.md": "ad9fcf1cf101334cdf12c19d6ffb1e5909ef1df3",
+          "cases/hannibal-barca.json": "556af4e6fccd7bf665f960b82259c361255fa2db"
         }
       },
       "status": "public_bounded_source_survival_record",
       "historical_truth_status": "attributed_source_reports_not_global_adjudication",
       "recorded_at": "2026-09-18",
-      "known_summary": "Two ancient works remain bounded through modern reading surfaces; a separate Perseus passage-vocabulary index associates Polybius 3.33.17 and 3.33.18 with lemma 'Ἀννίβας' without treating that lemma as the exact inflected source-text spelling, the surviving accounts as the historical person, or repeated accounts as independent corroboration. Würzburg provides a separate route to one fragment of Sosylus’s book four; no additional narrative passage or eyewitness claim is established.",
-      "unknown_summary": "Complete source genealogy, much Carthaginian/Punic evidence, direct inspection of the inflected Greek source-text spelling at 3.33.17-18, manuscript-level verification, full Greek passage inspection, the exact Alpine pass and many biographical disputes remain outside this bounded record.",
+      "known_summary": "The Perseus Greek text reads Ἀννίβου twice at Polybius 3.33.17–18. Its vocabulary index gives the lemma Ἀννίβας. The English translation conveys the same account. Würzburg provides a separate route to one fragment of Sosylus’s book four; no additional narrative passage or eyewitness claim is established.",
+      "unknown_summary": "Complete source genealogy, much Carthaginian/Punic evidence, manuscript-level verification, a full Greek critical comparison, the exact Alpine pass and many biographical disputes remain outside this bounded record.",
       "strongest_owner": "Classical source criticism, critical editions and specialist ancient-history scholarship own historical reconstruction; THR preserves a cross-record evidence route and correction surface only.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
     }

@@ -3,7 +3,7 @@
 Status: **PUBLIC RECORD 4 / HISTORICAL-PERSON SOURCE-SURVIVAL / PUBLIC SOURCES / NOT BIOGRAPHICAL CANON / OPEN TO CORRECTION**
 
 Record ID: `hannibal-source-survival`  
-Record version: **0.1.4**<br>
+Record version: **0.1.5**<br>
 Recorded: 18 September 2026.
 
 ## Purpose
@@ -36,9 +36,8 @@ The full display string **Hannibal Barca** is used here as a conventional modern
 routing label. The checked Nepos Latin passage attests the literal name **Hannibal**.
 The checked Polybius English surface renders the name as **Hannibal**. A separate
 Perseus passage-vocabulary index for **3.33.17–18** associates both sections with
-the lemma **Ἀννίβας**. That is lemma-level indexing, not direct inspection of the
-inflected Greek source-text spelling. It therefore does not by itself narrow the
-literal spelling to a particular form, establish identity, or inspect a manuscript witness.
+the lemma **Ἀννίβας**. The separate Greek text check below found **Ἀννίβου**
+in both sections. Neither form establishes identity.
 
 ```text
 CONVENTIONAL_DISPLAY_LABEL != SOURCE_ATTESTED_STRING
@@ -111,6 +110,19 @@ LEMMA ASSOCIATION != HISTORICAL IDENTITY PROVED
 PASSAGE INDEX != MANUSCRIPT WITNESS
 ONE INDEX CHECK != WHOLE BOOK VERIFIED
 ```
+
+#### Greek text at 3.33.17–18 · 22 December 2026
+
+The vocabulary lists give the dictionary form **Ἀννίβας**. In the
+[pinned Greek edition of Polybius, *Histories*](https://github.com/PerseusDL/canonical-greekLit/blob/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml#L14725-L14736),
+both sections read **ὑπʼ Ἀννίβου**. The name is in the genitive on lines
+14726 and 14734. The second phrase crosses a line break.
+
+This is the wording of a digital edition of Polybius. It does not establish the wording of the tablet, a manuscript reading, Hannibal's own usage or a Punic spelling.
+The English translation and the Greek edition represent the same account.
+
+Theodor Büttner-Wobst, ed., Teubner. [Perseus Digital Library](https://www.perseus.tufts.edu/),
+`perseus-grc2`, XML encoding [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Cornelius Nepos, *Life of Hannibal* 13.3
 
@@ -229,10 +241,9 @@ The public machine record is:
 
 `https://thehumanrecord.net/cases/hannibal-barca.json`
 
-It keeps two source-literal `Hannibal` mentions separate — one from Nepos and one
-from Polybius — and candidate-links both to the same thin entity anchor. That
-allows later evidence to split or revise the mappings without rewriting either
-source literal.
+The four candidate mentions distinguish the Latin and English occurrences of
+`Hannibal` from the two occurrences of `Ἀννίβου` in the Greek edition.
+Each can be reassessed separately.
 
 ```text
 SAME_LITERAL_ACROSS_SOURCES != IDENTITY_PROVED

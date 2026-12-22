@@ -1,7 +1,7 @@
 {
   "format": "human-record-historical-person-source-survival/0.1",
   "record_id": "hannibal-source-survival",
-  "record_version": "0.1.4",
+  "record_version": "0.1.5",
   "title": "Hannibal: the person and the accounts that remain",
   "record_type": "historical_person_source_survival",
   "recorded_at": "2026-09-18",
@@ -46,8 +46,8 @@
     "external_identifiers": [],
     "notes": [
       "Thin routing anchor for the historical human conventionally called Hannibal Barca; exact dates, appearance, routes and biographical details are not identity-key material.",
-      "The checked Nepos Latin passage attests the literal string 'Hannibal'. The checked Polybius English reading surface renders the name as 'Hannibal'; a separate Perseus passage-vocabulary index associates 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. Framework did not directly inspect the inflected Greek source-text spelling in those sections. The fuller modern display label remains conventional.",
-      "Two public source-literal mentions remain candidate-linked rather than silently upgraded into identity certainty."
+      "The checked Nepos Latin passage attests the literal string 'Hannibal'. The checked Polybius English reading surface renders the name as 'Hannibal'; a separate Perseus passage-vocabulary index associates 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. The Greek edition reads Ἀννίβου in both sections. The fuller modern display label remains conventional.",
+      "All four source mentions retain candidate links to this anchor."
     ]
   },
   "sources": [
@@ -231,6 +231,44 @@
         "rights_boundary": "Links only. The library holds the papyrus; THR does not rehost its photograph or assert preservation of the exact catalogue PDF.",
         "last_checked_at": null
       }
+    },
+    {
+      "id": "thr:source:624689f5-cde3-453b-bee1-c50e932cb11e",
+      "kind": "digital_text_edition",
+      "title": "Polybius, Histories 3.33.17–18, Greek text (ed. Theodor Büttner-Wobst, Teubner)",
+      "publisher": "Perseus Digital Library",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://github.com/PerseusDL/canonical-greekLit/blob/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml#L14725-L14736",
+          "status": "passage_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:1249b359-3a57-4da0-b718-5a543567ee4c",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/hannibal-barca.json Greek name at 3.33.17–18",
+          "digest": null,
+          "scope": "Polybius, Histories 3.33.17 and 3.33.18 each read ὑπʼ Ἀννίβου in the Perseus Greek XML. The genitive appears on lines 14726 and 14734 respectively.",
+          "observer": "Dot / Framework-Lab",
+          "notes": [
+            "This is the wording of a digital edition of Polybius. It does not establish the wording of the tablet, a manuscript reading, Hannibal's own usage or a Punic spelling.",
+            "Perseus Digital Library https://www.perseus.tufts.edu/ (perseus-grc2). XML encoding CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "hannibal-source-survival"
+      ]
     }
   ],
   "mentions": [
@@ -266,7 +304,45 @@
           "entity_id": "thr:entity:68be4504-74ab-48a5-81e3-95fb30242db0",
           "state": "candidate",
           "basis": [
-            "The checked English reading surface at Polybius 3.33.17-18 renders the campaign subject as 'Hannibal'. A separate Perseus passage-vocabulary index associates both sections with lemma 'Ἀννίβας', but Framework did not directly inspect the inflected Greek source-text spelling. Linked only as a candidate to the conventional modern Hannibal Barca anchor, not as independent identity proof."
+            "Paton renders the campaign subject as 'Hannibal' at 3.33.17–18. This is the English translation of the same passage checked in Greek."
+          ],
+          "conflicts": []
+        }
+      ]
+    },
+    {
+      "id": "thr:mention:487c0c60-59ce-43c7-9c63-c2d114fa9c66",
+      "literal": "Ἀννίβου",
+      "source_id": "thr:source:624689f5-cde3-453b-bee1-c50e932cb11e",
+      "observation_id": "thr:observation:1249b359-3a57-4da0-b718-5a543567ee4c",
+      "context": "Polybius, Histories 3.33.17, Perseus Greek XML line 14726, genitive after ὑπʼ.",
+      "record_id": "hannibal-source-survival",
+      "status": "candidate",
+      "candidates": [
+        {
+          "entity_id": "thr:entity:68be4504-74ab-48a5-81e3-95fb30242db0",
+          "state": "candidate",
+          "basis": [
+            "The campaign context and corresponding name in Paton support the conventional candidate. The translation supplies no independent corroboration."
+          ],
+          "conflicts": []
+        }
+      ]
+    },
+    {
+      "id": "thr:mention:91b22c96-ad11-4a95-96ca-d116678bf692",
+      "literal": "Ἀννίβου",
+      "source_id": "thr:source:624689f5-cde3-453b-bee1-c50e932cb11e",
+      "observation_id": "thr:observation:1249b359-3a57-4da0-b718-5a543567ee4c",
+      "context": "Polybius, Histories 3.33.18, Perseus Greek XML line 14734, genitive after ὑπʼ.",
+      "record_id": "hannibal-source-survival",
+      "status": "candidate",
+      "candidates": [
+        {
+          "entity_id": "thr:entity:68be4504-74ab-48a5-81e3-95fb30242db0",
+          "state": "candidate",
+          "basis": [
+            "The campaign context and corresponding name in Paton support the conventional candidate. The translation supplies no independent corroboration."
           ],
           "conflicts": []
         }
@@ -419,7 +495,7 @@
     "checked_text_count": 2,
     "independence_status": "not_counted_as_two_independent_witnesses_to_one_event",
     "direct_dependence_between_checked_surfaces": "not_established_by_this_record",
-    "current_aperture": "Greek/Roman-mediated and incomplete; includes two ancient-text reading surfaces plus one derived Perseus passage-vocabulary index for Polybius 3.33.17-18; a separate catalogue and photograph provide a route to one Sosylus fragment, not a checked additional narrative passage.",
+    "current_aperture": "Two ancient works. The Greek name check and the vocabulary index concern the same Polybius passage as the English translation. The Sosylus catalogue and photograph identify a fragment only.",
     "ceiling": "SURVIVING_SOURCE != COMPLETE_HISTORY",
     "derived_index_surface_count": 1
   },
@@ -429,14 +505,15 @@
     "Nepos attests Silenus and Sosylus as companions/historians; their complete works are not represented as inspected THR source objects.",
     "Würzburg University Library identifies a second-century BCE papyrus (P.Würzb.Inv.1) as preserving part of book four of Sosylus’s Greek account. The date is for the copy. Neither the photograph nor the catalogue is Hannibal’s testimony or establishes that Sosylus witnessed the episode.",
     "The checked aperture is asymmetric and incomplete; later repetition is not counted as independent corroboration by default.",
-    "A Perseus passage-vocabulary index associates Polybius 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'; this is lemma-level indexing, not direct inspection of the inflected Greek source-text spelling, manuscript verification or identity proof."
+    "A Perseus passage-vocabulary index associates Polybius 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'; this is lemma-level indexing, not direct inspection of the inflected Greek source-text spelling, manuscript verification or identity proof.",
+    "Polybius, Histories 3.33.17 and 3.33.18 each read ὑπʼ Ἀννίβου in the Perseus Greek XML. The genitive appears on lines 14726 and 14734 respectively."
   ],
   "unknowns": [
     "A complete source genealogy among Polybius, Livy and other surviving writers.",
     "The full Punic/Carthaginian documentary aperture and all surviving fragments.",
     "Whether the Lacinium tablet described at 3.33 and column/inscription at 3.56 are the same physical carrier.",
     "The exact Alpine pass and many other biographical/historical disputes outside this record.",
-    "Direct inspection of the inflected Greek source-text spelling at 3.33.17-18, manuscript-level verification, and full passage-level Greek critical-text inspection beyond the bounded vocabulary-index check.",
+    "Manuscript readings, a full critical comparison of the Greek text and the wording of the original inscription.",
     "Reader benefit from this encounter."
   ],
   "inspection_boundary": {
@@ -446,7 +523,7 @@
     "punic_or_carthaginian_archives": "not_established_absent",
     "ancient_tablet": "reported_by_polybius_not_directly_observed_by_thr",
     "lacinium_carrier_identity": "The relationship or physical identity between the bronze tablet described at 3.33.17-18 and the column/inscription described at 3.56.4 is not established by this fixture.",
-    "polybius_greek_literal": "Perseus passage-vocabulary lists associate 3.33.17 and 3.33.18 with lemma 'Ἀννίβας'. Framework did not directly inspect the inflected Greek source-text spelling, full Greek passage, manuscript witnesses or the other THR-cited Polybius sections through this source.",
+    "polybius_greek_literal": "Polybius, Histories 3.33.17 and 3.33.18 each read ὑπʼ Ἀννίβου in the Perseus Greek XML. The genitive appears on lines 14726 and 14734 respectively. This is the wording of a digital edition of Polybius. It does not establish the wording of the tablet, a manuscript reading, Hannibal's own usage or a Punic spelling.",
     "sosylus_fragment": "One papyrus copy identified through catalogue and photograph. No independent Greek transcription, eyewitness claim, or attribution to Hannibal."
   },
   "strongest_owner": "Classical source criticism, critical editions and specialist ancient-history scholarship own historical reconstruction. THR adds only a cross-record public evidence route and correction surface.",
@@ -490,6 +567,14 @@
       "change": "Added a route to the surviving Sosylus fragment from the University Library photograph and description. Version 0.1.3 stopped at later testimony. The digital edition is identified by Anagnosis; in this check its host presented an automated access challenge.",
       "historical_finding_changed": false,
       "ceiling": "ONE PHYSICAL WITNESS; NO EPISODE OR EYEWITNESS CLAIM ADDED"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "greek_name_checked",
+      "source_id": "thr:source:624689f5-cde3-453b-bee1-c50e932cb11e",
+      "change": "Distinguished the two genitives from the earlier lemma check. Candidate identity and five attributed reports unchanged.",
+      "historical_finding_changed": false,
+      "ceiling": "DIGITAL EDITION ONLY"
     }
   ]
 }
