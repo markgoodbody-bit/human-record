@@ -18,6 +18,7 @@ Human entry points:
 - [Hannibal](cases/hannibal-barca.md): follow a bounded route through checked Nepos and Polybius reading surfaces while keeping source reports, translation layers, identity links and uninspected material distinct from historical fact.
 
 - [The Cabbage Fairy](cases/cabbage-fairy-film-lineage.md): distinguish the remembered film, institutional screening labels, and a restored carrier.
+- [Flamingone](cases/flamingone-competition-provenance.md): distinguish a prize or disqualification, creator account, request for original data and a verification receipt. Do not submit private camera files to public routes.
 
 Pick one claim or link. A small correction with a checkable source is more useful than many generated summaries. You can also explain why this approach is not useful, or decline to contribute.
 

@@ -2,7 +2,7 @@
 
 Status: **WORKING INTEROPERABILITY NOTE / DERIVED FROM CURRENT RECORDS / NOT A UNIVERSAL SCHEMA / NOT CANON**
 
-This document describes the smallest common structure first derived from the original four Human Record entries; the audiovisual lineage case uses these same questions.
+This document describes the smallest common structure first derived from the original four Human Record entries; the audiovisual lineage and contemporary-creation provenance cases use these same questions.
 
 It is not a claim that every kind of human knowledge or creativity can be represented in one JSON shape. It is not a certification standard, a truth oracle, an authorship detector, or a requirement that future records use identical field names.
 
@@ -223,7 +223,7 @@ Do not add those fields globally until a real record requires them.
 
 ## Current field mapping
 
-The original four machine records do not use identical field names; the audiovisual item-lineage case maps its questions through `record_id`, `record_version`, `current_state`, `sources`, `current_findings`, `source_independence`, `unknowns`, `not_checked`, `authority_and_consent` and `correction_route`. That is acceptable if their semantics remain inspectable.
+The original four machine records do not use identical field names; the audiovisual item-lineage and contemporary-creation provenance cases map their questions through `record_id`, `record_version`, `current_state`, `sources`, `current_findings`, `source_independence`, `unknowns`, `not_checked`, `authority_and_consent` and `correction_route`. That is acceptable if their semantics remain inspectable.
 
 | Common question | Artwork specimen | Flak claim case | Sieve/riddle lineage case | Hannibal source-survival case |
 | --- | --- | --- | --- | --- |

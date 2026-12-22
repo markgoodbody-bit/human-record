@@ -1781,6 +1781,370 @@
       "used_by_records": [
         "camp-fire-1880"
       ]
+    },
+    {
+      "id": "thr:source:8dff8130-8ed8-4f21-a1d4-67ab0c276147",
+      "kind": "public_creator_or_contest_record",
+      "title": "Reclaiming the brAIn",
+      "publisher": "Miles Astray",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/news/newsflash-reclaiming-the-brain",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:c6364125-5f68-4261-b16a-e5cf3d30472f",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "05e204e70fba2dc280b46dbfb7bca737fb106c3ab6522f19610f14cf2369ccc7"
+          },
+          "scope": "The credited creator says he photographed a flamingo preening on a beach in Aruba, entered the AI category deliberately and accepted disqualification after disclosure. This is his account of creation and intent, not inspected capture data.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:4c65f6d9-b989-4d91-b724-e9de2424f5c7"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:4c65f6d9-b989-4d91-b724-e9de2424f5c7",
+      "kind": "public_creator_or_contest_record",
+      "title": "F L A M I N G O N E — artwork listing",
+      "publisher": "Miles Astray",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/product-page/f-l-a-m-i-n-g-o-n-e-fine-art",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:1d8bfa88-e93f-4c86-8acf-aa9e31e3addd",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "c6c1d943407bf72c90a0fa5b7f6f0d2c41f525eba3d4468fbe96aa6d70d24947"
+          },
+          "scope": "The creator labels the work Aruba, 2022, and recounts the prizes. The year is a creator attribution, not a verified upload or capture timestamp. No purchase or endorsement is implied.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:8dff8130-8ed8-4f21-a1d4-67ab0c276147"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:314f4b3f-e07c-4238-b15c-83a31905cddb",
+      "kind": "public_creator_or_contest_record",
+      "title": "A Note On Our 2024 Color Photography Awards",
+      "publisher": "Creative Resource Collective / 1839 Awards",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.1839awards.com/blog/A-note-on-our-2024CCAwards",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:991acd0b-b02d-4a20-9497-1ad1e4ad6389",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "5b785989478609e1e9dfb67508bb7a5d2cc434d6646d15b5a409456349d017d1"
+          },
+          "scope": "The organiser says the entry took Bronze and People’s Vote awards in the AI category, then was disqualified when Astray told them the image was a photograph. The organiser endorses the discussion but explains the category was for AI-image makers; it does not publish a camera-file verification receipt.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:13ecab0d-8b8d-46ec-8d8f-7919e7841e7f"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:13ecab0d-8b8d-46ec-8d8f-7919e7841e7f",
+      "kind": "public_creator_or_contest_record",
+      "title": "AI Self02 — credited award entry",
+      "publisher": "1839 Awards / Josh New",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://1839awards.com/entry/ai-self02",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:4dfc5442-cacc-4434-b972-7c89554508d6",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "7adc1b506a2c7d0fa8633565656f38e08c878c90cb4a0d92aef3c44fd7048ff6"
+          },
+          "scope": "The entry lists Josh New for the 2024 AI People’s Vote Award and honourable mention. Its credited maker describes Midjourney generating candidate images and his own photographed face being composited into the chosen one. This is a self-description of a hybrid workflow, not inspected source files or proof of a direct reassignment of Astray’s award.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:314f4b3f-e07c-4238-b15c-83a31905cddb"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:ed27d677-71a0-43be-9610-2a5118e78f5c",
+      "kind": "public_creator_or_contest_record",
+      "title": "Last call! All you need to know to enter the Nikon Comedy Wildlife Photography Awards",
+      "publisher": "Nikon Team",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/all-you-need-to-know-to-enter-the-nikon-comedy-wildlife-awards",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:e8c38632-9c02-4036-89e4-3d86b18c7caa",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": null,
+          "scope": "The 2025 guide excludes AI editing, permits basic corrections and says finalists would be asked for the original image. The sponsor’s guidance establishes the stated procedure, not this entrant’s actual submission or review. Text retrieved through the public web text surface; no live content bytes hashed.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:72009965-3af1-4177-b4a4-cb0429c2676b",
+      "kind": "public_creator_or_contest_record",
+      "title": "Gallery of Winners and Finalists — 2025 Finalists",
+      "publisher": "Comedy Wildlife Photography Awards",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.comedywildlifephoto.com/gallery/finalists/2025_finalists.php",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:b938a204-08ce-4fb8-8370-99d7c32cb78a",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "8a3b163155d1a07500e2d7e602b73584cd9f8d1b623af11645f3d308d7abc331"
+          },
+          "scope": "The page records Miles Astray with the caption “F lamingone” in its 2025 finalists gallery. The named work and creator link to the 2024 account; exact image files were not compared. The HTML caption confirms listing, not a specific camera-file review.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:53950242-59a7-4bde-b26e-99b06dad6d90"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:f070e698-7bbe-4129-ab19-60c388de2279",
+      "kind": "public_creator_or_contest_record",
+      "title": "February 2026 news",
+      "publisher": "Miles Astray",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.milesastray.com/news-february-2026",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:72df49c1-6794-403c-b965-f147c0844e6e",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "58d688fe6f6ed5144dc285923c08fad4e8a1fbea3855813fd8922209a80fd64a"
+          },
+          "scope": "The creator connects the previously revoked People’s Vote award with the work’s later Nikon Comedy Wildlife contest public vote. It corroborates the intended work link as his account, not proof that the two submission files are byte-identical or that the later vote was won.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:8dff8130-8ed8-4f21-a1d4-67ab0c276147"
+        },
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:4c65f6d9-b989-4d91-b724-e9de2424f5c7"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
+    },
+    {
+      "id": "thr:source:53950242-59a7-4bde-b26e-99b06dad6d90",
+      "kind": "public_creator_or_contest_record",
+      "title": "Rules, Terms and Conditions 2026",
+      "publisher": "Comedy Wildlife Photography Awards",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.comedywildlifephoto.com/competition/terms-and-conditions.php",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:07c3860f-7539-4d26-8c5b-3f00fa159518",
+          "observed_at": "2026-12-22",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/flamingone-competition-provenance.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "24ed7a1bd3199daa01c9ad9b24c558a545409d7c02e3d6fa8441b96d65e33969"
+          },
+          "scope": "Rules 5 and 9 specify original/RAW or source file and surrounding frames for finalists, and rule 9 says a declaration may be requested; the rules exclude AI editing and allow limited basic corrections. This is the 2026 rule text, not a 2025 verification receipt or proof those details applied in 2025.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Only public text/caption inspected, not original camera bytes or image provenance credentials. Source page not archived or redistributed by THR."
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "same_institutional_owner",
+          "target": "thr:source:72009965-3af1-4177-b4a4-cb0429c2676b"
+        }
+      ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "flamingone-competition-provenance"
+      ]
     }
   ],
   "ceilings": [
