@@ -1,7 +1,7 @@
 {
   "format": "human-record-film-lineage/0.1",
   "record_id": "cabbage-fairy-film-lineage",
-  "record_version": "0.1.1",
+  "record_version": "0.1.2",
   "record_type": "audiovisual_item_lineage",
   "recorded_at": "2026-12-22",
   "title": "The Cabbage Fairy: what film survives?",
@@ -117,6 +117,54 @@
       "observation": "Transcribes catalogue descriptions and later Guy recollections for film 626, and lists six 1902 screenings also indexed for item 379 (section 3). Three of those six dates have an asterisk here; all six are asterisked on item 379. No notation key or independent identification of the screened carriers established.",
       "source_registry_id": "thr:source:d3a8dd42-baeb-4bc2-8ea1-ddc90a20be8d",
       "observation_id": "thr:observation:4b53d715-f855-4bd3-9493-4cc3c03e8a81"
+    },
+    {
+      "id": "bnfina",
+      "publisher": "Bibliothèque nationale de France",
+      "title": "Salle Ovale reading guide: Alice Guy",
+      "url": "https://salleovale.bnf.fr/fr/selections-thematiques/la-premiere-femme-cineaste-le-journal-dalice-guy-sandrine-beau-aline-bureau",
+      "source_date": "undated reading guide",
+      "kind": "institutional reading guide",
+      "observed_at": "2026-12-23",
+      "observation": "The reading guide identifies and links an INA interview with Alice Guy, dated 1957. This is a route to her recorded recollection, not an authenticated production date.",
+      "source_registry_id": "thr:source:38d77640-fc7d-4f22-9ef7-a2ea94d4c071",
+      "observation_id": "thr:observation:7cb18d01-564d-4928-b96b-556157de6462"
+    },
+    {
+      "id": "inameta",
+      "publisher": "INA Culture / YouTube",
+      "title": "Archive INA: Alice Guy interview (metadata)",
+      "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=_0SHuseACTY&format=json",
+      "source_date": "1957 interview as dated by BnF; publication date not established by oEmbed",
+      "kind": "platform metadata for archival recording",
+      "observed_at": "2026-12-23",
+      "observation": "The oEmbed endpoint returned the French title, INA Culture channel name and matching video identifier _0SHuseACTY. The audio and editing were not inspected; no transcription, film date, or carrier identification follows from the metadata.",
+      "source_registry_id": "thr:source:9cf79ee6-1e2c-47f9-b088-06f06cedcde1",
+      "observation_id": "thr:observation:bb4ed099-af3c-4dbf-989f-5b5bb3a7e2e5"
+    },
+    {
+      "id": "loc2020",
+      "publisher": "Library of Congress, interview with Kim Tomadjoglou",
+      "title": "Part 2: The First Woman Director and the Beginning of Cinema",
+      "url": "https://blogs.loc.gov/kluge/2020/05/part-2-the-first-woman-director-and-the-beginning-of-cinema/",
+      "source_date": "2020-05-01",
+      "kind": "published interview with audiovisual curator-archivist",
+      "observed_at": "2026-12-23",
+      "observation": "Tomadjoglou identifies Sage-femme de première classe (1902) as Guy’s first film. This is the interviewee’s historical interpretation, not a direct production document.",
+      "source_registry_id": "thr:source:f7093fa7-3049-42c4-937c-5506902b7624",
+      "observation_id": "thr:observation:b771128b-1e0d-41d1-914d-4e1fd9a376f4"
+    },
+    {
+      "id": "loc2022",
+      "publisher": "Library of Congress, Headlines & Heroes",
+      "title": "Alice Guy-Blaché: Cinema’s First Woman Director in Newspapers",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2022/01/alice-guy-blache/",
+      "source_date": "2022-01",
+      "kind": "institutional historical blog article",
+      "observed_at": "2026-12-23",
+      "observation": "The article identifies La Fée aux Choux (1896) as Guy’s first film. This is the article’s account, not an independent contemporary witness. It differs from the 2020 interview hosted by the same institution.",
+      "source_registry_id": "thr:source:1ee8fd99-2f3b-4cde-8d8b-a17b4c2c6aa9",
+      "observation_id": "thr:observation:8689713e-0c7d-4f8e-9d56-4b5c2a2b0df1"
     }
   ],
   "current_findings": [
@@ -129,6 +177,16 @@
         "loc",
         "cf1902",
         "grimh626"
+      ]
+    },
+    {
+      "title": "A recorded recollection is not a production record",
+      "finding": "BnF’s reading guide points to an INA recording dated 1957, where Guy recounts her career. The archive video’s metadata was retrieved; its audio has not been inspected. This gives a reader a more direct route to her later testimony, not evidence of which film was first. The Library of Congress itself hosts two different accounts: in a 2020 interview, audiovisual curator-archivist Kim Tomadjoglou calls the 1902 Sage-femme de première classe her first film; a 2022 newspaper-history article calls La Fée aux Choux (1896) her first. These are differing attributed accounts, not two independent witnesses to production or a settled institutional verdict.",
+      "basis_sources": [
+        "bnfina",
+        "inameta",
+        "loc2020",
+        "loc2022"
       ]
     },
     {
@@ -167,10 +225,11 @@
       ]
     }
   ],
-  "source_independence": "Gaumont, exhibition programmes and finding aids establish the reporting of each institution, not independent witnesses of the production. The two Cinémathèque pages share an institutional owner. GRIMH pages share a research owner; its transcriptions and the documents transcribed are not separate contemporary witnesses. The original authorship and relationships among prints remain open.",
+  "source_independence": "Gaumont, exhibition programmes and finding aids establish the reporting of each institution, not independent witnesses of the production. The two Cinémathèque pages share an institutional owner. GRIMH pages share a research owner; its transcriptions and the documents transcribed are not separate contemporary witnesses. The original authorship and relationships among prints remain open. BnF points to the INA recording rather than supplying another witness; the oEmbed metadata is not the recording. The two Library of Congress blog pieces share a host but differ in author and interpretation; their evidentiary dependence beyond the displayed articles is unestablished.",
   "unknowns": "Whether the remembered first film was made in 1896; whether its negative or other copy survives and under what carrier identity; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
   "not_checked": [
-    "Original film reels, frames, exact DCP bytes and carrier IDs; uninspected historical records referenced by GRIMH (catalogue, The Era and Filmoteca invoice, Guy correspondence); rights for reproducing footage; contemporary date and proven attribution of the film described in recollection."
+    "Original film reels, frames, exact DCP bytes and carrier IDs; uninspected historical records referenced by GRIMH (catalogue, The Era and Filmoteca invoice, Guy correspondence); rights for reproducing footage; contemporary date and proven attribution of the film described in recollection.",
+    "INA interview audio/playback, transcript, editing, original broadcast carrier and the dating or film descriptions given by Guy in that audio."
   ],
   "authority_and_consent": "Film archives, historians and collection owners retain authority over carrier preservation, catalogue correction, rights and scholarly attribution. THR provides an English-language, cross-institution reading route, not a new film catalogue or restoration. Only public metadata and short original summaries are reproduced; no film footage, stills, complete articles, correspondence, copyright licence or practitioner endorsement is claimed.",
   "corrections": [
@@ -178,6 +237,12 @@
       "date": "2026-12-22",
       "by": "Framework Dot, following CC’s independent source review",
       "change": "CC’s independent 22 December source review identified understated scholarship and shared screening titles. Dot rechecked the four public pages directly. v0.1.1 states GRIMH’s attributed conclusion, compares the overlapping catalogue entries, records the possible contrary Gaumont indication and the mediated negative lead, and preserves the original uncertainty. The earlier v0.1.0 record and source observations remain recoverable; no film or original document was authenticated.",
+      "status": "accepted_source_clarification"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Framework Dot",
+      "change": "Added a verified route to Guy’s 1957 INA interview via BnF and its video metadata, plus two differing first-film accounts hosted by the Library of Congress. No audio or original film/production document authenticated; prior observations and uncertainty remain unchanged.",
       "status": "accepted_source_clarification"
     }
   ],

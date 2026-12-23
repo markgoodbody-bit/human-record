@@ -15,7 +15,7 @@ class FilmLineagePublicRecordTests(unittest.TestCase):
     def test_sources_are_distinct_observations_and_findings_resolve(self):
         sources = {r['id']: r for r in self.record['sources']}
         reg = {s['id']: s for s in self.registry}
-        self.assertEqual(len(sources), 9)
+        self.assertEqual(len(sources), 13)
         for source in sources.values():
             rs = reg[source['source_registry_id']]
             self.assertIn(self.record['record_id'], rs['used_by_records'])
@@ -35,7 +35,7 @@ class FilmLineagePublicRecordTests(unittest.TestCase):
             self.assertIn('memoir (1976, p. 73)', surface)
             self.assertIn('has not been inspected directly here', surface)
             self.assertIn('director of catalogue item 379', surface)
-        self.assertEqual(self.record['record_version'], '0.1.1')
+        self.assertEqual(self.record['record_version'], '0.1.2')
         self.assertTrue(self.record['corrections'])
 
     def test_shared_title_and_negative_lead_are_not_identification(self):
@@ -51,6 +51,16 @@ class FilmLineagePublicRecordTests(unittest.TestCase):
         for key in ('gaumont', 'grimh379', 'grimhguy'):
             source = next(s for s in self.registry if s['id'] == sources[key]['source_registry_id'])
             self.assertGreaterEqual(len(source['observations']), 2)
+
+    def test_recollection_route_and_conflicting_accounts(self):
+        for surface in (self.full, self.view):
+            self.assertIn('A recorded recollection is not a production record', surface)
+            self.assertIn('its audio has not been inspected', surface)
+            self.assertIn('Kim Tomadjoglou', surface)
+            self.assertIn('https://www.youtube.com/watch?v=_0SHuseACTY', surface)
+            self.assertIn('not two independent witnesses', surface)
+        sources = {s['id']: s for s in self.record['sources']}
+        self.assertTrue({'bnfina', 'inameta', 'loc2020', 'loc2022'} <= sources.keys())
 
     def test_selection_and_rights_boundary(self):
         self.assertIn('community-held specialist knowledge', self.record['selection'])
