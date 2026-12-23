@@ -1,6 +1,6 @@
 {
   "format": "human-record-source-registry/0.1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "purpose": "Cross-record source identity, observation and preservation-status index. A source ID is not a truth certificate and a URL is not the source identity.",
   "model": "https://thehumanrecord.net/SOURCE_MODEL.md",
   "sources": [
@@ -2487,6 +2487,166 @@
           "target": "thr:source:fb400042-3300-4faa-a022-fd2e54cc7a5a"
         }
       ],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:38d77640-fc7d-4f22-9ef7-a2ea94d4c071",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Salle Ovale reading guide: Alice Guy",
+      "publisher": "Bibliothèque nationale de France",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://salleovale.bnf.fr/fr/selections-thematiques/la-premiere-femme-cineaste-le-journal-dalice-guy-sandrine-beau-aline-bureau",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:7cb18d01-564d-4928-b96b-556157de6462",
+          "observed_at": "2026-12-23",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "b4c3310d96a70f4233d9922997a197756f096c9f067cf896222b787388c616ac"
+          },
+          "scope": "The reading guide identifies and links an INA interview with Alice Guy, dated 1957. This is a route to her recorded recollection, not an authenticated production date.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct HTTP 200; 90,752 bytes; public text/metadata inspected, original audio, film or production documents not authenticated."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:9cf79ee6-1e2c-47f9-b088-06f06cedcde1",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Archive INA: Alice Guy interview (metadata)",
+      "publisher": "INA Culture / YouTube",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=_0SHuseACTY&format=json",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:bb4ed099-af3c-4dbf-989f-5b5bb3a7e2e5",
+          "observed_at": "2026-12-23",
+          "precision": "date",
+          "outcome": "metadata_only",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "4b643ba9de507a97d1c09f1a71984b8042569e519649b2909cc55008a379a30e"
+          },
+          "scope": "The oEmbed endpoint returned the French title, INA Culture channel name and matching video identifier _0SHuseACTY. The audio and editing were not inspected; no transcription, film date, or carrier identification follows from the metadata.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct HTTP 200; 914 bytes; public text/metadata inspected, original audio, film or production documents not authenticated."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:f7093fa7-3049-42c4-937c-5506902b7624",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Part 2: The First Woman Director and the Beginning of Cinema",
+      "publisher": "Library of Congress, interview with Kim Tomadjoglou",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://blogs.loc.gov/kluge/2020/05/part-2-the-first-woman-director-and-the-beginning-of-cinema/",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:b771128b-1e0d-41d1-914d-4e1fd9a376f4",
+          "observed_at": "2026-12-23",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "af89b6f6a62c135e4b77fe509712d9c64e36f28cfff768dba35ea6e13011f067"
+          },
+          "scope": "Tomadjoglou identifies Sage-femme de première classe (1902) as Guy’s first film. This is the interviewee’s historical interpretation, not a direct production document.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct HTTP 200; 70,605 bytes; public text/metadata inspected, original audio, film or production documents not authenticated."
+          ]
+        }
+      ],
+      "relations": [],
+      "preservation": {
+        "status": "not_yet_checked",
+        "copies": [],
+        "last_checked_at": null
+      },
+      "used_by_records": [
+        "cabbage-fairy-film-lineage"
+      ]
+    },
+    {
+      "id": "thr:source:1ee8fd99-2f3b-4cde-8d8b-a17b4c2c6aa9",
+      "kind": "institutional_catalogue_or_research_record",
+      "title": "Alice Guy-Blaché: Cinema’s First Woman Director in Newspapers",
+      "publisher": "Library of Congress, Headlines & Heroes",
+      "locators": [
+        {
+          "scheme": "url",
+          "value": "https://blogs.loc.gov/headlinesandheroes/2022/01/alice-guy-blache/",
+          "status": "public_text_inspected"
+        }
+      ],
+      "observations": [
+        {
+          "id": "thr:observation:8689713e-0c7d-4f8e-9d56-4b5c2a2b0df1",
+          "observed_at": "2026-12-23",
+          "precision": "date",
+          "outcome": "retrieved",
+          "record_basis": "cases/cabbage-fairy-film-lineage.json",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "a955e11e62bf8e4f179e3746b7bbf7a921ddbc73056a4d99c292a93d046f3c35"
+          },
+          "scope": "The article identifies La Fée aux Choux (1896) as Guy’s first film. This is the article’s account, not an independent contemporary witness. It differs from the 2020 interview hosted by the same institution.",
+          "observer": "Framework Dot",
+          "notes": [
+            "Direct HTTP 200; 83,063 bytes; public text/metadata inspected, original audio, film or production documents not authenticated."
+          ]
+        }
+      ],
+      "relations": [],
       "preservation": {
         "status": "not_yet_checked",
         "copies": [],

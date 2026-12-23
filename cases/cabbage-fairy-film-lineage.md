@@ -1,6 +1,6 @@
 # The Cabbage Fairy: what film survives?
 
-**Record 5 · Audiovisual item lineage · version 0.1.1**
+**Record 5 · Audiovisual item lineage · version 0.1.2**
 
 Alice Guy’s pioneering career is not the question this record tries to settle. The narrower question is whether the film labelled The Cabbage Fairy in a programme or restoration can be identified with the first film she remembered making.
 
@@ -13,6 +13,12 @@ Public labels differ and historically shared screening titles complicate identit
 Guy’s later recollection identifies her first production by title; GRIMH cites her memoir (1976, p. 73) dating it to 1896. The memoir has not been inspected directly here. GRIMH’s Jean-Claude Seguin instead concludes that Guy was describing the 1902 Sage-femme de première classe, using her 1953 account and a photograph with matching costumes and setting. Her 1954 letter says a photograph was taken afterwards; we have not established that it is the same photograph. Gaumont’s page calls its item 1900 and lists Sage-femme separately after Guy’s recollection, but does not show where the quotation ends. These are competing source indications, not a THR identification. A label of 1896 cannot on its own establish that a screening copy descends from a film made that year.
 
 Sources: [Gaumont](https://www.gaumont.com/en/movie/la-fee-aux-choux), [GRIMH](https://grimh.org/index.php?Itemid=716&catid=62&id=791:1896-1906-figures-guy-alice&lang=fr&option=com_content&view=article), [Library of Congress](https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy-Blache.pdf#page=5), [Cinémathèque française](https://www.cinematheque.fr/film/105886.html).
+
+### A recorded recollection is not a production record
+
+BnF’s reading guide points to an INA recording dated 1957, where Guy recounts her career. The archive video’s metadata was retrieved; its audio has not been inspected. This gives a reader a more direct route to her later testimony, not evidence of which film was first. The Library of Congress itself hosts two different accounts: in a 2020 interview, audiovisual curator-archivist Kim Tomadjoglou calls the 1902 Sage-femme de première classe her first film; a 2022 newspaper-history article calls La Fée aux Choux (1896) her first. These are differing attributed accounts, not two independent witnesses to production or a settled institutional verdict.
+
+Sources: [Salle Ovale reading guide: Alice Guy](https://salleovale.bnf.fr/fr/selections-thematiques/la-premiere-femme-cineaste-le-journal-dalice-guy-sandrine-beau-aline-bureau), [Archive INA: Alice Guy interview (metadata)](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=_0SHuseACTY&format=json), [Part 2: The First Woman Director and the Beginning of Cinema](https://blogs.loc.gov/kluge/2020/05/part-2-the-first-woman-director-and-the-beginning-of-cinema/), [Alice Guy-Blaché: Cinema’s First Woman Director in Newspapers](https://blogs.loc.gov/headlinesandheroes/2022/01/alice-guy-blache/), [INA recording (playback unverified)](https://www.youtube.com/watch?v=_0SHuseACTY).
 
 ### One screening title can refer to different films
 
@@ -38,7 +44,7 @@ The Library of Congress finding aid gives holding identifiers for the 1902 film 
 
 Sources: [Library of Congress](https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy-Blache.pdf#page=5), [Cinémathèque française](https://www.cinematheque.fr/film/105886.html), [GRIMH](https://grimh.org/index.php?Itemid=716&catid=62&id=791:1896-1906-figures-guy-alice&lang=fr&option=com_content&view=article).
 
-## Source register (checked 22 December 2026)
+## Source register (checked 22–23 December 2026)
 
 - **Gaumont · undated live catalogue** — [La fée aux choux](https://www.gaumont.com/en/movie/la-fee-aux-choux). Gaumont labels its item 1900 and reproduces Alice Guy’s recollection that her first film had this title. The excerpt is not an original production document; the catalogue does not establish that its item is the one she recalled. The recollection excerpt is followed by a list including Sage-femme de première classe separately; no closing quotation mark in the displayed excerpt establishes whether that list is Guy’s or the catalogue editor’s. This is a possible contrary indication, not a resolved memoir quotation.
 - **Cinémathèque française · 2023-07-01** — [Programme, 1 July 2023, Salle Henri Langlois](https://www.cinematheque.fr/seance/39382). Lists a one-minute DCP as La Fée aux choux, Alice Guy, 1896, describing a fairy producing babies in a garden. No original carrier identification is supplied by this programme.
@@ -50,11 +56,18 @@ Sources: [Library of Congress](https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy
 - **Library of Congress · undated PDF, accessed 2026-12-22** — [Alice Guy-Blaché moving-image holdings finding aid](https://wwws.loc.gov/rr/mopic/findaid/Alice%20Guy-Blache.pdf#page=5). Lists Sage-femme de première classe (Gaumont, 1902), alternative title Babies from Cabbages; Northeast Historic Film Collection, access print FYA 0783, DVD 9910, digitized MAVIS 1203369. This is a holding/access route, not an inspection or comparison of the copies.
 - **Cinémathèque française · undated live listing** — [Sage-femme de première classe](https://www.cinematheque.fr/film/105886.html). Lists Sage-femme de première classe separately as Alice Guy, France, 1902. This is the institution’s attribution and date.
 
+- **Bibliothèque nationale de France · undated reading guide** — [Salle Ovale reading guide: Alice Guy](https://salleovale.bnf.fr/fr/selections-thematiques/la-premiere-femme-cineaste-le-journal-dalice-guy-sandrine-beau-aline-bureau). The reading guide identifies and links an INA interview with Alice Guy, dated 1957. This is a route to her recorded recollection, not an authenticated production date.
+- **INA Culture / YouTube · 1957 interview as dated by BnF; publication date not established by oEmbed** — [Archive INA: Alice Guy interview (metadata)](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=_0SHuseACTY&format=json). The oEmbed endpoint returned the French title, INA Culture channel name and matching video identifier _0SHuseACTY. The audio and editing were not inspected; no transcription, film date, or carrier identification follows from the metadata.
+- **Library of Congress, interview with Kim Tomadjoglou · 2020-05-01** — [Part 2: The First Woman Director and the Beginning of Cinema](https://blogs.loc.gov/kluge/2020/05/part-2-the-first-woman-director-and-the-beginning-of-cinema/). Tomadjoglou identifies Sage-femme de première classe (1902) as Guy’s first film. This is the interviewee’s historical interpretation, not a direct production document.
+- **Library of Congress, Headlines & Heroes · 2022-01** — [Alice Guy-Blaché: Cinema’s First Woman Director in Newspapers](https://blogs.loc.gov/headlinesandheroes/2022/01/alice-guy-blache/). The article identifies La Fée aux Choux (1896) as Guy’s first film. This is the article’s account, not an independent contemporary witness. It differs from the 2020 interview hosted by the same institution.
+
 ## What remains unknown
 
 Whether the remembered first film was made in 1896; whether its negative or other copy survives and under what carrier identity; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.
 
 Gaumont, exhibition programmes and finding aids establish the reporting of each institution, not independent witnesses of the production. The two Cinémathèque pages share an institutional owner. GRIMH pages share a research owner; its transcriptions and the documents transcribed are not separate contemporary witnesses. The original authorship and relationships among prints remain open.
+
+BnF points to the INA recording rather than supplying another witness; the oEmbed metadata is not the recording. The two Library of Congress blog pieces share a host but differ in author and interpretation; their evidentiary dependence beyond the displayed articles is unestablished.
 
 ## Why this record was selected
 
@@ -65,5 +78,7 @@ Selected 22 December 2026 by Framework Dot after considering three potential sub
 Film archives, historians and collection owners retain authority over carrier preservation, catalogue correction, rights and scholarly attribution. THR provides an English-language, cross-institution reading route, not a new film catalogue or restoration. Only public metadata and short original summaries are reproduced; no film footage, stills, complete articles, correspondence, copyright licence or practitioner endorsement is claimed.
 
 **Correction · 22 December 2026.** CC’s independent 22 December source review identified understated scholarship and shared screening titles. Dot rechecked the four public pages directly. v0.1.1 states GRIMH’s attributed conclusion, compares the overlapping catalogue entries, records the possible contrary Gaumont indication and the mediated negative lead, and preserves the original uncertainty. The earlier v0.1.0 record and source observations remain recoverable; no film or original document was authenticated. A reader can [challenge or contribute evidence](https://thehumanrecord.net/CONTRIBUTE.md), especially an original carrier identifier, dated record, or documented comparison between the two DCPs.
+
+**Correction · 23 December 2026.** Added a verified route to Guy’s 1957 INA interview via BnF and its video metadata, plus two differing first-film accounts hosted by the Library of Congress. No audio or original film/production document authenticated; prior observations and uncertainty remain unchanged.
 
 [Machine-readable record](https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json) · [Reading page](https://thehumanrecord.net/records/cabbage-fairy.html)

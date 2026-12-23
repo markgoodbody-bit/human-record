@@ -1,6 +1,6 @@
 {
   "format": "human-record-catalog/0.6",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "purpose": "Discovery catalogue for current Human Record entries. This is routing metadata, not a universal record schema, evidence upgrade or certification surface.",
   "record_contract": "https://thehumanrecord.net/RECORD_CONTRACT.md",
   "human_explanation": "https://thehumanrecord.net/records/about.html",
@@ -116,16 +116,16 @@
       "full_human_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.md",
       "machine_record": "https://thehumanrecord.net/cases/cabbage-fairy-film-lineage.json",
       "view_basis": {
-        "aligned_at": "2026-12-22",
-        "source_record_version": "0.1.1",
+        "aligned_at": "2026-12-23",
+        "source_record_version": "0.1.2",
         "source_git_blobs": {
-          "cases/cabbage-fairy-film-lineage.md": "37452e6c3cbd24bdb0bfcbedd753c7789ddd66d2",
-          "cases/cabbage-fairy-film-lineage.json": "f928f35f22d3c3f5593a04d0cab9087c8c75f640"
+          "cases/cabbage-fairy-film-lineage.md": "f68379922f8759473167d585ab11df3d8581d185",
+          "cases/cabbage-fairy-film-lineage.json": "289f755f26978d13fc590991201f5bf95261a2ec"
         }
       },
       "status": "bounded_catalogue_and_carrier_lineage",
       "recorded_at": "2026-12-22",
-      "known_summary": "A 2023 French programme labels a one-minute DCP 1896; a 2024 Portuguese programme labels a one-minute DCP 1900. The 2020 Bologna catalogue identifies a Swedish restored 1900 item and says titles were added in restoration. GRIMH reports shared historic screening titles and concludes the recollection refers to the 1902 film; THR has not verified that identification.",
+      "known_summary": "A 2023 French programme labels a one-minute DCP 1896; a 2024 Portuguese programme labels a one-minute DCP 1900. The 2020 Bologna catalogue identifies a Swedish restored 1900 item and says titles were added in restoration. GRIMH reports shared historic screening titles and concludes the recollection refers to the 1902 film; THR has not verified that identification. BnF links a 1957 INA recording (metadata inspected; audio not checked). Two Library of Congress articles give differing first-film accounts, not independent production evidence.",
       "unknown_summary": "Whether the remembered first film was made in 1896; whether its negative or other copy survives and under what carrier identity; the director of catalogue item 379; whether the 2023 and 2024 DCPs contain the same print lineage; and how all surviving versions relate.",
       "strongest_owner": "Film archives and specialist film historians for carrier custody and attribution.",
       "correction_route": "https://thehumanrecord.net/CONTRIBUTE.md"
